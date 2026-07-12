@@ -97,3 +97,6 @@ date,home_team,away_team,canonical_home_score,canonical_away_score,source_home_s
 5/23/2026,Reds,Moana Pasifika,,,33.0,31.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
 5/9/2026,Moana Pasifika,Hurricanes,,,50.0,17.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
 5/9/2026,Force,Brumbies,,,15.0,32.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+11/17/2007,Montpellier,Bayonne,,,18.0,12.0,historical-stats.epcrugby.com (challenge-cup) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+12/7/2012,Grenoble,London Welsh,,,0.0,28.0,historical-stats.epcrugby.com (challenge-cup) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+4/6/2024,Ospreys,Sale Sharks,,,20.0,15.0,historical-stats.epcrugby.com (challenge-cup) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources

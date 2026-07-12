@@ -206,6 +206,39 @@ def load_rugbypy_team_stats():
     return out
 
 
+def _load_epcr_comp(comp_key: str, source_label: str):
+    """Shared loader for one EPCR competition slice of processed/epcr_matches.csv
+    (see raw/epcr/parse_epcr.py for how that intermediate is built, and
+    raw/epcr/fetch_epcr.py for how the site's season-widget JSONP endpoint
+    was reverse-engineered). Split into two loaders (one per competition) so
+    each gets its own fixed source label for team-map/conflict logging,
+    matching the one-loader-per-source-file convention used elsewhere in
+    this script."""
+    path = os.path.join(PROCESSED, "epcr_matches.csv")
+    if not os.path.exists(path):
+        return pd.DataFrame(columns=["date_iso", "home_raw", "away_raw", "home_score", "away_score", "competition", "source"])
+    df = pd.read_csv(path)
+    df = df[df["competition_key"] == comp_key]
+    out = pd.DataFrame({
+        "date_iso": df["date_iso"],
+        "home_raw": df["home_team_raw"],
+        "away_raw": df["away_team_raw"],
+        "home_score": df["home_score"],
+        "away_score": df["away_score"],
+        "competition": df["competition_raw"],
+        "source": source_label,
+    })
+    return out
+
+
+def load_epcr_champions_cup():
+    return _load_epcr_comp("champions_cup", "historical-stats.epcrugby.com (champions-cup)")
+
+
+def load_epcr_challenge_cup():
+    return _load_epcr_comp("challenge_cup", "historical-stats.epcrugby.com (challenge-cup)")
+
+
 SOURCE_LOADERS = [
     load_transientlunatic,
     load_kaggle_lylebegbie,
@@ -213,6 +246,8 @@ SOURCE_LOADERS = [
     load_rugby_elo_matches,
     load_rugby_elo_investec,
     load_rugbypy_team_stats,
+    load_epcr_champions_cup,
+    load_epcr_challenge_cup,
 ]
 
 

@@ -55,5 +55,9 @@ rugby_data/raw/kaggle/*/
 !rugby_data/raw/kaggle/_fetch_kaggle.py
 # rugbypy per-player/per-team raw pulls -- large, reproducible via raw/rugbypy/fetch_*.py
 rugby_data/raw/rugbypy/*.csv
+# EPCR historical-stats.epcrugby.com raw JSON season pulls (~24MB, 59 files) --
+# large, reproducible via raw/epcr/fetch_epcr.py; scripts themselves stay tracked
+rugby_data/raw/epcr/champions_cup/
+rugby_data/raw/epcr/challenge_cup/
 # Temp/scratch scripts used only during exploration
 rugby_data/_tmp_*.py

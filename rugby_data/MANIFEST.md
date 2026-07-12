@@ -267,3 +267,115 @@ via the scripts/commands documented in each source's section above.
 - Six Nations "All player stats" and related Kaggle sheets are aggregate/career-level and were
   kept in their native wide shape rather than forced into the long `stat_name/stat_value`
   schema — see `six_nations_historical/all_player_stats.csv` directly if you need those fields.
+
+---
+
+## 6. Follow-up pass (2026-07-11, second session) — EPCR Historical Stats Archive
+
+`robots.txt` at `historical-stats.epcrugby.com/robots.txt` was checked first: `Disallow:` is
+empty for `User-agent: *` (only `/wp/wp-admin/` is disallowed, which was never touched) —
+unrestricted. Proceeded.
+
+**Site structure, reverse-engineered:** the fixtures-and-results pages
+(`/champions-cup/matches/fixtures-and-results/`, `/challenge-cup/matches/fixtures-and-results/`)
+don't server-render match data directly — the season `<select>` dropdown fires a client-side
+JSONP request against a separate widget host (`livewidgets.sotic.net`) whenever it changes,
+passing a base64-encoded `&CompId=<season_id>` params string. Found this by reading the theme's
+own `wp-content/themes/epcr/assets/js/widget-reloader.js` and
+`cdn.soticservers.net/libs/jquery-soticwidgets/1.2.1/jquery.soticwidgets.min.js` (both served
+in plain JS, no build step to reverse). Replicated the request directly with `requests` —
+`https://livewidgets.sotic.net/epcr/en/<widget_admin_id>?params=<base64("&CompId=<id>")>` —
+one call per (competition, season), 1.5s delay between calls, no headless browser needed.
+Widget admin IDs: Champions Cup `5a0afd908c27e0bf197b23c6`, Challenge Cup
+`5a2024ce7fbfa124007b2436`. Season-id lists (30 Champions Cup seasons 1995-96..2024-25, 29
+Challenge Cup seasons 1996-97..2024-25) were scraped once from each page's `<option>` list and
+hardcoded into `raw/epcr/fetch_epcr.py` (they only gain one new value per year going forward).
+
+**Pulled:** `raw/epcr/fetch_epcr.py` (fetch) + `raw/epcr/parse_epcr.py` (parse). 59 raw JSON
+files saved to `raw/epcr/champions_cup/<season>.json` and `raw/epcr/challenge_cup/<season>.json`
+(~24MB total — gitignored, reproducible via `fetch_epcr.py`; the two scripts themselves stay
+tracked). Each fixture element carries `data-status` (`Res`=result, `Fix`=upcoming, `Live`=in
+progress at whatever moment EPCR's own cache last generated it, `Can`=cancelled). Across all
+59 pages: 3,996 `Res`, 40 `Can`, 6 `Fix`, 2 `Live` (the 2 `Live` rows are inside the already-
+finished 2024-25 season — an artifact of EPCR's own data, not our scrape, since fetching in
+2026 for a season that ended in 2025 should show every match as `Res`; logged, not "fixed").
+
+**Parsed** (`processed/epcr_matches.csv`, intermediate — analogous to
+`transientlunatic_matches.csv`): only `status=="Res"` rows with two parseable integer scores
+kept — **3,995 match results** (1 `Res` row had an unparseable/missing score, dropped).
+Champions Cup: 2,067 rows. Challenge Cup: 1,928 rows. Date range: 1995-10-31 to 2025-04-13.
+
+**Ran through the existing dedup/matching pipeline** — extended `normalize_matches.py` (not a
+separate companion script; the existing loader-list pattern made this a clean fit) with two new
+loaders, `load_epcr_champions_cup()` and `load_epcr_challenge_cup()`, each reading
+`epcr_matches.csv` filtered to its competition and each keeping its own fixed source label (so
+per-source stats/logging stay attributable — a single combined loader would have mis-attributed
+every row to whichever competition happened to sort first). Re-running the full script
+reproduced byte-identical output for all 6 pre-existing sources (all their raw inputs are still
+on disk, so this is deterministic) and appended EPCR on top:
+
+| Source | Total rows | Matched existing (canonical) | New candidates | Conflicts vs canonical | Dropped (unmapped team) |
+|---|---|---|---|---|---|
+| historical-stats.epcrugby.com (champions-cup) | 2,067 | 195 | 1,387 | 0 | 485 |
+| historical-stats.epcrugby.com (challenge-cup) | 1,928 | 17 | 1,005 | 0 | 906 |
+
+Zero score conflicts against canonical `fixtures.csv` for either competition — where EPCR
+matches were already in `fixtures.csv`, the scores agreed. The overwhelming majority of EPCR
+rows are genuinely new coverage (`fixtures.csv` doesn't track Champions/Challenge Cup club
+matches in depth, same finding as the `dirknbr/rugby-elo` investec file in section 1D).
+
+**Combined outputs after this run** (`matches_normalized.csv` **4,846** new candidates, up from
+2,605 — of the 2,392 raw EPCR new-candidate rows, 151 were deduped away as already reported by
+another new source, e.g. `rugby-elo`'s `investec_20251102.csv`, leaving **2,241** EPCR rows in
+the final file; `data_conflicts.csv` **101**, up from 98 — 3 new conflicts, all
+`score_mismatch_between_new_sources` i.e. EPCR disagreeing with another new-source pull on the
+same not-yet-canonical match, not a canonical-vs-EPCR disagreement; `team_name_map.csv` **739**
+raw-name/source pairs, up from 470 — 269 new EPCR pairs, 170 mapped (mostly exact matches on
+still-current club names), 99 unmapped and logged rather than guessed: overwhelmingly old/
+defunct/foreign-spelling club names not in the canonical set from the competition's early
+years (Bourgoin, RC Toulon, Dinamo Bucharest, Farul Constanta, Petrarca Padova, Rugby Calvisano,
+Bristol Shoguns, Orrell, Manchester Sale, Caledonia, "The Borders", several Rovigo/Prato/Parma
+Italian-club name variants, etc. — see `team_name_map.csv` rows with `source` containing
+`epcrugby` for the full list).
+
+No blocks encountered, no ToS issue — straightforward JSONP replication once the widget
+mechanism was found.
+
+---
+
+## 7. Follow-up pass (2026-07-11, second session) — SCORE Network URC player profiles
+
+`robots.txt` at `data.scorenetwork.org/robots.txt` has no `Disallow` rules at all (just a
+`Sitemap:` line) — unrestricted.
+
+The target page (`https://data.scorenetwork.org/rugby/URC_players_profiles.html`) is a static
+Quarto-rendered page (SCORE Sports Data Repository, author Phoebe Jones, published 2025-06-26).
+It doesn't render the data into an HTML table itself — it links directly to a plain CSV,
+`https://data.scorenetwork.org/data/rugby_player_profiles_2024-25.csv`, which was fetched with
+a single `requests.get` (1.5s after the page fetch). Saved both to `raw/score_network/`
+(`URC_players_profiles.html`, `rugby_player_profiles_2024-25.csv` — small enough to track
+directly, not gitignored) via `raw/score_network/fetch_score_network.py`.
+
+**723 rows, 7 columns** (`Name, Position, Age, Birthdate, Height, Weight, Team`), all 16 URC
+clubs, 2024-25 season — matches prior research exactly. Team values in the raw CSV are
+lowercase short club names (`connacht`, `lions`, `sharks`, ...); all 16 resolved to the
+canonical team set via the existing `_team_normalizer.py` titlecase fallback with zero
+unmapped (`connacht`→`Connacht`, `lions`→`Lions`, etc. — verified these bare names don't
+collide with any other canonical entry, e.g. South Africa's franchise `Bulls`/`Sharks`/`Lions`/
+`Stormers` bare names are each unambiguous single exact matches in `fixtures.csv`, distinct
+from qualified variants like `Blue Bulls`/`Vodacom Bulls`/`Emirates Lions`). Some accented
+names in the source render oddly in a plain-ASCII terminal (e.g. "Oisín" / "Eoin de Buitléar")
+but are correctly stored as UTF-8 in the actual CSV bytes — verified at the byte level, not a
+data or encoding bug in this pipeline.
+
+Normalized via new script `scripts/normalize_score_network.py` →
+`processed/urc_players_biographical_2024_25.csv` (**723 rows**): `Name, Team, Team_raw,
+Team_match_type, Position, Age, Birthdate, Height_m, Weight_kg, source, retrieved_at` — overlaps
+`players_biographical.csv`'s `Name/Team/Position/source/retrieved_at` columns directly; `Age`,
+`Birthdate`, `Height_m`, `Weight_kg` are new fields this source adds that the existing file
+doesn't have, kept as extra columns rather than dropped or forced into an unrelated schema.
+Missing-value counts preserved as-is from source (7 rows missing `Age`, 27 missing
+`Birthdate`, 2 missing `Height`/`Weight` — not fabricated). Unmapped-team log
+(`processed/score_network_unmapped_teams.csv`) is empty — 0 of 16 clubs unmapped.
+
+No blocks, no gaps. Straightforward pull.
