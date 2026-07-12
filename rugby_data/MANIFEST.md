@@ -52,16 +52,17 @@ Pulled to `raw/rugbypy/` (all as CSV, converted from parquet):
 | `competition_registry.csv` | 22 | |
 | `venue_registry.csv` | 116 | |
 | `team_stats_all.csv` | 1,363 rows (131/131 teams fetched, 0 failures) | Per-team-per-match advanced stats (carries, tackles, rucks, line breaks, etc.) **plus** score/team_vs_score — this doubles as a match-result candidate (each match appears twice, once per team's perspective; deduplicated by `match_id` in processing). rugbypy does not label home/away, so "team" was treated as home by convention; the dedup/matching logic checks both team orders so this doesn't create false negatives. |
-| `player_stats_all.csv` | ~5,276 players attempted, checkpointed every 50 (resumable) | See below — this was the long pole. |
+| `player_stats_all.csv` | 5,276/5,276 players attempted, 4,370 with data (906 failed — no stats available for that player, not an error), checkpointed every 50 (resumable) | See below — this was the long pole, now complete. |
 
 **Player stats fetch status:** started as a full run (not a sample) since a timing test showed
 ~0.4s/player (~35 min for all 5,276), well within budget — no need for the doc's suggested
 "batch a subset" fallback. Ran via `raw/rugbypy/fetch_player_stats.py`, which checkpoints to
 `raw/rugbypy/player_stats_all.csv` every 50 players and skips already-fetched IDs, so it's
-safely resumable with `python fetch_player_stats.py` (no args) if interrupted. See the "Run
-status at report time" section at the bottom of this file for the exact count completed
-before this manifest was written. A one-off bug (empty `*_failed.csv` checkpoint files
-crashing `pd.read_csv` with `EmptyDataError` on resume) was hit and fixed early on.
+safely resumable with `python fetch_player_stats.py` (no args) if interrupted. **Completed:**
+all 5,276 players attempted; 4,370 returned at least one stat row, 906 returned none (players
+with no recorded match-level stats in the upstream source — not fetch failures). A one-off bug
+(empty `*_failed.csv` checkpoint files crashing `pd.read_csv` with `EmptyDataError` on resume)
+was hit and fixed early on.
 
 **Bug fixed:** `rugbypy` package itself has an empty `__init__.py`; you must `import
 rugbypy.match`, `rugbypy.team`, etc. directly — `import rugbypy; rugbypy.fetch_all_matches()`
@@ -222,7 +223,7 @@ sources on the same not-yet-canonical match. None of these were auto-resolved.
 | `matches_normalized.csv` | 2,605 | New match candidates, canonical schema (`Year,Home_Team,Home_Score,Away_Score,Away_Team,Date`) + `source`,`retrieved_at`. Deduplicated against `fixtures.csv` and across sources. Ready for manual review before appending. |
 | `team_name_map.csv` | 470 | `raw_name, source, canonical_name, match_type` for every raw team name encountered across all new sources. |
 | `data_conflicts.csv` | 98 | Score/date disagreements — canonical-vs-new and new-vs-new. |
-| `players_stats_normalized.csv` | 1,083,167 | `player_id, player_name, team, date, competition, stat_name, stat_value, source, retrieved_at` (+ `date_is_season_only` flag where only a season/year was available). Combines rugbypy per-match stats, transientlunatic scoring events, and Kaggle its-rugby-player-data. |
+| `players_stats_normalized.csv` | 1,091,791 | `player_id, player_name, team, date, competition, stat_name, stat_value, source, retrieved_at` (+ `date_is_season_only` flag where only a season/year was available). Combines rugbypy per-match stats (449,416 events, full 5,276-player run), transientlunatic scoring events (135,875), and Kaggle its-rugby-player-data (506,500). |
 | `players_biographical.csv` | 13,338 | Career-level bio (debut year, career W/L/D, birthplace) from Rugby-Wanderers, not melted (doesn't fit the per-match stat schema). |
 | `teams_stats_normalized.csv` | 17,133 | Per-match team advanced stats (rugbypy), long format. |
 | `teams_elo_ratings.csv` | 43 | Static Elo snapshot (15 nations + 28 Investec clubs), Nov 2025, from dirknbr/rugby-elo. |
