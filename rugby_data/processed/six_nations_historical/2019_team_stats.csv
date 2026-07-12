@@ -1,0 +1,7 @@
+Country,Points,Tries,Conversions,Penalty Goals,Drop Goals,Metres Gained,Carries,Defenders Beaten,Clean Breaks,Interceptions,Passes Made,Off Loads Made,Tackles Made,Missed Tackles,Turnovers Won,Turnovers Conceded,Penalties Conceded,Successful Lineout Takes,Stolen Lineouts,Yellow,Red cards,Metres per carry,source,retrieved_at
+England,184,24,19,8,0,2279,627,112,67,5,730,33,908,134,31,79,29,49,4,1,0,3.6347687400318978,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+France ,93,12,6,5,2,2094,629,140,53,1,666,59,816,118,40,76,47,46,6,4,0,3.329093799682035,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland ,101,14,11,3,0,1811,740,134,32,2,931,15,631,91,23,80,37,68,6,0,0,2.4472972972972973,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Italy ,79,10,4,7,0,1994,677,108,35,2,774,35,760,126,20,67,41,55,9,0,0,2.945347119645495,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Scotland ,105,14,10,5,0,2292,696,145,56,5,924,35,874,144,25,59,45,56,1,1,0,3.293103448275862,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Wales ,114,10,8,16,0,1480,569,69,29,4,621,30,837,95,37,66,41,38,1,0,0,2.601054481546573,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

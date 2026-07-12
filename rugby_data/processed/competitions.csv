@@ -1,0 +1,183 @@
+competition_id,competition_name,season_start,season_end,n_matches,source,retrieved_at
+d0f3c9d2,Top 14,,,,rugbypy (competition_registry.csv),2026-07-11
+14e5c252,Internationals,,,,rugbypy (competition_registry.csv),2026-07-11
+25c90071,U20 Six Nations,,,,rugbypy (competition_registry.csv),2026-07-11
+5aa5983c,Japan Rugby League One,,,,rugbypy (competition_registry.csv),2026-07-11
+690eb70a,Premiership Womens Rugby,,,,rugbypy (competition_registry.csv),2026-07-11
+91f4b76e,Pro D2,,,,rugbypy (competition_registry.csv),2026-07-11
+cacc1678,Super Rugby,,,,rugbypy (competition_registry.csv),2026-07-11
+ab1bbd78,United Rugby Championship,,,,rugbypy (competition_registry.csv),2026-07-11
+1b875d20,Premiership,,,,rugbypy (competition_registry.csv),2026-07-11
+f5b03bf0,Womens Internationals,,,,rugbypy (competition_registry.csv),2026-07-11
+38d2154f,European Champions Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+deb277b2,Challenge Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+15d56a95,Premiership Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+7e010b9d,Premiership Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+bb375c1f,Premiership Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+8832026e,Premiership Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+23728032,Premiership Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+eb5e37d0,Sevens,,,,rugbypy (competition_registry.csv),2026-07-11
+62772efd,Currie Cup,,,,rugbypy (competition_registry.csv),2026-07-11
+05d59524,Rugby Europe Championship,,,,rugbypy (competition_registry.csv),2026-07-11
+ba493361,Pacific Four Series,,,,rugbypy (competition_registry.csv),2026-07-11
+5903b8d4,Major League Rugby,,,,rugbypy (competition_registry.csv),2026-07-11
+,celtic,2002,2003,1,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2003,2004,132,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2004,2005,110,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2005,2006,110,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2006,2007,69,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2007,2008,90,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2008,2009,90,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2009,2010,93,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2010,2011,135,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2011,2012,135,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2012,2013,185,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2013,2014,87,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2014,2015,84,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2015,2016,134,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2016,2017,135,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2017,2018,153,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2018,2019,149,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2019,2020,147,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2020,2021,168,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2021,2022,151,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2022,2023,151,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2023,2024,151,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2024,2025,151,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2025,2026,151,transientlunatic/Rugby-Data,2026-07-11
+,celtic,2026,2027,151,transientlunatic/Rugby-Data,2026-07-11
+,championship,2019,2020,91,transientlunatic/Rugby-Data,2026-07-11
+,championship,2020,2021,55,transientlunatic/Rugby-Data,2026-07-11
+,championship,2021,2022,119,transientlunatic/Rugby-Data,2026-07-11
+,championship,2022,2023,137,transientlunatic/Rugby-Data,2026-07-11
+,championship,2025,2026,119,transientlunatic/Rugby-Data,2026-07-11
+,currie-cup,2024,2025,39,transientlunatic/Rugby-Data,2026-07-11
+,currie-cup,2025,2026,28,transientlunatic/Rugby-Data,2026-07-11
+,end-of-year-internationals,2020,2021,11,transientlunatic/Rugby-Data,2026-07-11
+,end-of-year-internationals,2021,2022,42,transientlunatic/Rugby-Data,2026-07-11
+,end-of-year-internationals,2022,2023,36,transientlunatic/Rugby-Data,2026-07-11
+,end-of-year-internationals,2024,2025,48,transientlunatic/Rugby-Data,2026-07-11
+,end-of-year-internationals,2025,2026,40,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2006,2007,53,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2007,2008,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2008,2009,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2009,2010,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2010,2011,65,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2011,2012,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2012,2013,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2013,2014,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2014,2015,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2015,2016,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2016,2017,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2017,2018,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2018,2019,66,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2019,2020,42,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2020,2021,79,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2021,2022,45,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2022,2023,55,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2023,2024,51,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2024,2025,51,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2025,2026,51,transientlunatic/Rugby-Data,2026-07-11
+,euro-challenge,2026,2027,51,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2006,2007,59,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2007,2008,59,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2008,2009,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2009,2010,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2010,2011,64,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2011,2012,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2012,2013,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2013,2014,69,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2014,2015,69,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2015,2016,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2016,2017,70,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2017,2018,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2018,2019,67,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2019,2020,61,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2020,2021,87,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2021,2022,71,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2022,2023,63,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2023,2024,63,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2024,2025,63,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2025,2026,63,transientlunatic/Rugby-Data,2026-07-11
+,euro-champions,2026,2027,63,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2020,2021,23,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2021,2022,36,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2022,2023,37,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2023,2024,44,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2024,2025,41,transientlunatic/Rugby-Data,2026-07-11
+,mid-year-internationals,2025,2026,40,transientlunatic/Rugby-Data,2026-07-11
+,npc,2024,2025,70,transientlunatic/Rugby-Data,2026-07-11
+,npc,2025,2026,70,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2006,2007,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2007,2008,134,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2008,2009,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2009,2010,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2010,2011,133,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2011,2012,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2012,2013,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2013,2014,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2014,2015,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2015,2016,134,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2016,2017,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2017,2018,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2018,2019,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2019,2020,156,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2020,2021,135,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2021,2022,158,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2022,2023,120,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2023,2024,93,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2024,2025,93,transientlunatic/Rugby-Data,2026-07-11
+,premiership,2025,2026,93,transientlunatic/Rugby-Data,2026-07-11
+,pro-d2,2022,2023,200,transientlunatic/Rugby-Data,2026-07-11
+,pro-d2,2023,2024,200,transientlunatic/Rugby-Data,2026-07-11
+,pro-d2,2024,2025,200,transientlunatic/Rugby-Data,2026-07-11
+,pro-d2,2025,2026,160,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2020,2021,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2021,2022,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2022,2023,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2023,2024,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2024,2025,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2025,2026,15,transientlunatic/Rugby-Data,2026-07-11
+,six-nations,2026,2027,15,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,1996,1997,2,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,1997,1998,2,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,1998,1999,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,1999,2000,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2000,2001,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2001,2002,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2002,2003,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2003,2004,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2004,2005,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2005,2006,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2006,2007,91,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2007,2008,91,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2008,2009,91,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2009,2010,91,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2010,2011,91,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2011,2012,120,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2012,2013,125,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2013,2014,125,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2014,2015,120,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2015,2016,125,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2016,2017,7,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2017,2018,7,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2018,2019,7,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2019,2020,7,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2020,2021,120,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2022,2023,78,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2023,2024,78,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2024,2025,66,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2025,2026,62,transientlunatic/Rugby-Data,2026-07-11
+,super-rugby,2026,2027,67,transientlunatic/Rugby-Data,2026-07-11
+,top14,2011,2010,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2012,2011,186,transientlunatic/Rugby-Data,2026-07-11
+,top14,2013,2014,186,transientlunatic/Rugby-Data,2026-07-11
+,top14,2014,2015,180,transientlunatic/Rugby-Data,2026-07-11
+,top14,2015,2016,88,transientlunatic/Rugby-Data,2026-07-11
+,top14,2017,2018,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2018,2019,186,transientlunatic/Rugby-Data,2026-07-11
+,top14,2021,2022,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2022,2023,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2023,2024,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2024,2025,187,transientlunatic/Rugby-Data,2026-07-11
+,top14,2025,2026,118,transientlunatic/Rugby-Data,2026-07-11

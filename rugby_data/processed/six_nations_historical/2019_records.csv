@@ -1,0 +1,18 @@
+Country,Player,2019 Record,Value,source,retrieved_at
+England,Owen Farrell,Most Points,59,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Johny May,Most Tries,6,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Scotland,Finn Russell,Most Try Assists,4,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Owen Farrell,Most conversions,15,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Wales,Gareth Anscombe,Most penalties scored,11,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland,Connor Murray,Most passes,443,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Billy Vunipola,Most carries,71,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland,Jacob Stockdale,Most Metres Gained,395,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Henry Slade,Most clean Breaks,12,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland,Jacob Stockdale,Most defenders Beaten,23,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Tom Curry,Most tackles,86,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+France,Mathieu Bastareaud,Most Turnovers won,7,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+France,Mathieu Bastareaud,Most offloads,9,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+England,Ben Youngs,Most kicks from hand,70,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland,Peter O'Mahoney,Most Lineouts Won,30,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Wales,,Fewest Points conceded,65,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Wales,,Fewest Tries Conceded,7,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

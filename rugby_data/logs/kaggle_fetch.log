@@ -1,0 +1,29 @@
+[OK] lylebegbie/international-rugby-union-results-from-18712022 -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\international-rugby-union-results-from-18712022 (1 files: ['results.csv'])
+Downloading to C:\Users\mthui\.cache\kagglehub\datasets\patricknaylor\its-rugby-player-data\1.archive...
+  0%|          | 0.00/726k [00:00<?, ?B/s]100%|##########| 726k/726k [00:00<00:00, 18.2MB/s]
+Extracting files...
+[OK] patricknaylor/its-rugby-player-data -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\its-rugby-player-data (1 files: ['itsrugby_players.csv'])
+Downloading to C:\Users\mthui\.cache\kagglehub\datasets\cianmcgovernleahy\six-nations-historical-data\1.archive...
+  0%|          | 0.00/129k [00:00<?, ?B/s]100%|##########| 129k/129k [00:00<00:00, 3.43MB/s]
+Extracting files...
+[OK] cianmcgovernleahy/six-nations-historical-data -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\six-nations-historical-data (1 files: ['Kaggle Six Nations.xlsx'])
+Downloading to C:\Users\mthui\.cache\kagglehub\datasets\simfour\rugby-6-nations-results-2000-2024\2.archive...
+  0%|          | 0.00/3.96k [00:00<?, ?B/s]100%|##########| 3.96k/3.96k [00:00<00:00, 2.13MB/s]
+Extracting files...
+[OK] simfour/rugby-6-nations-results-2000-2024 -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\rugby-6-nations-results-2000-2024 (1 files: ['rugby_six_nations.csv'])
+Downloading to C:\Users\mthui\.cache\kagglehub\datasets\danieljorna\6-nations-rugby-files\4.archive...
+  0%|          | 0.00/7.51k [00:00<?, ?B/s]100%|##########| 7.51k/7.51k [00:00<00:00, 5.20MB/s]
+Extracting files...
+[OK] danieljorna/6-nations-rugby-files -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\6-nations-rugby-files (4 files: ['HomeData.csv', 'home_matches_with_weather.csv', 'RugbyStats.csv', 'target.csv'])
+Downloading to C:\Users\mthui\.cache\kagglehub\datasets\oliviersportsdata\sample-world-rugby-master\1.archive...
+  0%|          | 0.00/4.12k [00:00<?, ?B/s]100%|##########| 4.12k/4.12k [00:00<00:00, 2.67MB/s]
+Extracting files...
+[OK] oliviersportsdata/sample-world-rugby-master -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\kaggle\sample-world-rugby-master (1 files: ['Sample_World_Rugby.csv'])
+
+Summary:
+  lylebegbie/international-rugby-union-results-from-18712022: OK
+  patricknaylor/its-rugby-player-data: OK
+  cianmcgovernleahy/six-nations-historical-data: OK
+  simfour/rugby-6-nations-results-2000-2024: OK
+  danieljorna/6-nations-rugby-files: OK
+  oliviersportsdata/sample-world-rugby-master: OK

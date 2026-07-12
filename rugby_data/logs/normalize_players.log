@@ -1,0 +1,7 @@
+Building players_stats_normalized.csv from:
+  rugbypy player stats: 20036 player-match rows -> 440792 stat events
+  transientlunatic scoring events: 135875 rows
+  kaggle its-rugby-player-data: 51211 player-season rows -> 506500 stat events
+
+Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\players_stats_normalized.csv: 1083167 total stat-event rows
+Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\players_biographical.csv: 13338 player biography rows

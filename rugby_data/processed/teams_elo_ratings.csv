@@ -1,0 +1,44 @@
+scope,team_raw,team,elo_rating,as_of,source,retrieved_at
+national_team,New Zealand,New Zealand,608.1,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Ireland,Ireland,604.6,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,South Africa,South Africa,602.0,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,France,France,531.9,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,England,England,485.9,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Scotland,Scotland,432.3,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Fiji,Fiji,420.2,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Australia,Australia,388.2,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Argentina,Argentina,365.4,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Italy,Italy,280.0,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Samoa,Samoa,277.4,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Wales,Wales,272.8,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Georgia,Georgia,269.9,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Japan,Japan,250.8,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+national_team,Tonga,Tonga,210.5,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Toulouse,Toulouse,507.82225904383023,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Leinster,Leinster,492.5070181519389,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Bordeaux,Bordeaux,490.0828582844572,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Northampton,Northampton,475.86512197478555,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Castres,Castres,421.16476949020034,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Harlequins,Harlequins,417.27988260562864,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Stormers,Stormers,402.3458055220044,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Bayonne,Bayonne,401.1144929189108,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Bulls,Bulls,399.4722478417764,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Glasgow,Glasgow,392.32633837224716,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Clermont,Clermont,392.260591865061,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Rochelle,Rochelle,392.0298221526318,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Bath,Bath,390.62972141630223,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Benetton,Benetton,390.45978202135103,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Lyon,Lyon,390.01741764269366,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Toulon,Toulon,387.83105998400464,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Sharks,Sharks,383.2910597529287,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Connacht,Connacht,381.14907129541183,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Saracens,Saracens,380.108027555811,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Exeter,Exeter,379.98813504429313,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Munster,Munster,379.0108163058288,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Sale,Sale,376.00400344259936,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Racing,Racing,375.87201984507846,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Leicester,Leicester,368.12494939153885,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Bristol,Bristol,364.33817543316053,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Cardiff,Cardiff,361.1334211249548,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Ulster,Ulster,359.0442930240105,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11
+investec_club,Paris,Paris,348.72683849655994,2025-11 (per repo readme),github/dirknbr/rugby-elo (readme.md),2026-07-11

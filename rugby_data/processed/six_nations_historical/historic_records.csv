@@ -1,0 +1,28 @@
+Player,Country,Record Name,Record Value,Years,Year Start,Year End,source,retrieved_at
+Ronan O'Gara,Ireland,Career scoring record points,557,2000-2013,2000,2013,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Jonny Wilkinson ,England,Individual points in one match,35,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Jonny Wilkinson ,England,Individual points in one season ,89,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+George Lindsay,Scotland,Tries in a match,12,1887,1887,1887,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Italy,Fewest tries scored in one season,2,2009,2009,2009,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Most Tries scored in one season,29,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Italy,Most Tries conceded in one season,29,2016,2016,2016,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Brian O'Driscoll,Ireland,Total Career tries,26,2000-2014,2000,2014,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Sergio Parisse,Italy,Match appearances,69,2004-2019,2004,2019,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Most points scored in one match,80,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,France,Most points by a losing team,35,2015,2015,2015,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England/Italy,Most points in one match,103,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Most points in a season,229,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Italy,Most points conceded in a season,228,2000,2000,2000,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Fewwest points conceded in a season,46,2003,2003,2003,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Italy,Fewest points scored in a season,42,2004,2004,2004,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England/Scotland,Most points in a drawn match,76,2019,2019,2019,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Biggest winning margin,57,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Ireland,Biggest away winning margin,53,2017,2017,2017,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Wales,Fewest tries conceded in a six nations season,2,2008,2008,2008,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Wales,Longest time without conceding a try(minutes),358,2013,2013,2013,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Johny Wilkinson/Paddy Jackson,England/Ireland,Most conversions in a match,9,2001-2017,2001,2017,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Johny Wilkinson,England,Most conversions in a Season,24,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Johny Wilkinson,England,Most conversions in a career,89,1991-2011,1991,2011,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,,Most tries in a season for all teams,84,2019,2019,2019,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,England,Biggest points difference in a season,149,2001,2001,2001,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+,Italy,Weakest points difference in a season ,-151,2017,2017,2017,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

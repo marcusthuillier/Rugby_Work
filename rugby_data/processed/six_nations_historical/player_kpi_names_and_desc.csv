@@ -1,0 +1,19 @@
+KPI Name ,KPI Decription,source,retrieved_at
+RPI,"RPI score is a rating system for players based on ELO system for chess. RPI score focuses on individual skills and match winning moments. Using a combination of demand forecasting, survival analysis and and concepts freom statistical process control we can quantify the impact of a players moments on the overall outcome of a match
+",kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Influence,Influence measure the impact of a player 2 minutes prior to a winning moment. If they are involved in a play 2 minutes prior to a winning moment then this rating climbs,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Attacking,"Attacking Measures Line Breaks, beaten defenders, won penalties and successful offloads",kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Territorial Kick Meters,Territorial Kick Meters measures territory gained from a kick,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Try Saver,Try Saver Measures last defender tackles made by the fullback,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Scrum Score,"Scrum score measures scrums won, attributed to each player involved",kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Lineout Score,Lineout score measures lineouts won attributed to those involved in the lineout,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Jackal,Jackal measures possesion won from tackled player,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Lineout Take,LineOut Take measures Lineouts thrown by a jumpers own team and attributed to the jumper that successfully takes the ball,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Lineout Steal,Lineout steal measures lineouts thrown by the opposition and attributed to the jumper that steals possession ,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Tackle Turnover,"Tackle Turnover measures  possesion turned over from a tackle, attributed to the flanker that made the tackle",kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Snaffle,Snaffle measures loose balls collected from open play,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Pass Complete,Pass complete measures success passes,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Mark,Mark measures the 'mark' call made by a fullback following a catch behind the 22 metre line,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Defensive Catch,Defensive catch measures balls caught from an opposition kick,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Goal Success,Goal success measures successful conversions and penalty kicks,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Break,Break measures line breaks specifically,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

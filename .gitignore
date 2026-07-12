@@ -41,3 +41,19 @@ Betting Model/spread_predictions.csv
 Betting Model/spread_summary.csv
 ELOR/Datasets/fixtures_api.csv
 ELOR/Datasets/results.csv
+
+# Rugby data collection (rugby_data_collection_instructions.md)
+# Python venv used for the collection scripts -- reproducible via requirements, not tracked
+rugby_data_venv/
+# Third-party repos cloned as raw sources -- reproducible via `git clone` (see MANIFEST.md),
+# and each has its own nested .git which must not be committed as a subdirectory of this repo
+rugby_data/raw/transientlunatic/
+rugby_data/raw/rugby-elo/
+rugby_data/raw/rugby-wanderers/
+# Kaggle raw downloads -- reproducible via kagglehub (see MANIFEST.md), some are large/binary
+rugby_data/raw/kaggle/*/
+!rugby_data/raw/kaggle/_fetch_kaggle.py
+# rugbypy per-player/per-team raw pulls -- large, reproducible via raw/rugbypy/fetch_*.py
+rugby_data/raw/rugbypy/*.csv
+# Temp/scratch scripts used only during exploration
+rugby_data/_tmp_*.py

@@ -1,0 +1,21 @@
+Year,Player of the tournament,POT Matches Played,POT Starts,POT Subs,POT Points,POT Tries,POT Conversions,POT Penalty goals scored,POT Drop goals scored,POT Won,POT Lost,POT Draw,POT % win,POT Position,POT Country,Player of the tournament height in metres,Player of the tournament Weight in KG,source,retrieved_at
+2000,,,,,,,,,,,,,,,,,,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2001,,,,,,,,,,,,,,,,,,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2002,,,,,,,,,,,,,,,,,,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2003,,,,,,,,,,,,,,,,,,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2004,Gordon D'arcy,5.0,5.0,0.0,10.0,2.0,0.0,0.0,0.0,4.0,1.0,0.0,80.0,Inside Centre,Ireland,1.8,91.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2005,Martyn Williams,5.0,5.0,0.0,15.0,3.0,0.0,0.0,0.0,5.0,0.0,0.0,100.0,Flanker,Wales,1.85,97.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2006,Brian O'Driscoll,5.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1.0,0.0,80.0,Outside Centre,Ireland,1.78,93.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2007,Brian O'Driscoll,4.0,4.0,0.0,5.0,1.0,0.0,0.0,0.0,4.0,0.0,0.0,100.0,Outside Centre,Ireland,1.78,93.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2008,Shane Williams,5.0,5.0,0.0,30.0,6.0,0.0,0.0,0.0,5.0,0.0,0.0,100.0,Wing,Wales,1.7,80.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2009,Brian O'Driscoll,5.0,5.0,0.0,23.0,4.0,0.0,0.0,1.0,5.0,0.0,0.0,100.0,Outside Centre,Ireland,1.78,93.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2010,Tommy Bowe,5.0,5.0,0.0,15.0,3.0,0.0,0.0,0.0,3.0,2.0,0.0,60.0,Wing,Ireland,1.91,98.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2011,Andrea Masi,5.0,5.0,0.0,10.0,2.0,0.0,0.0,0.0,1.0,4.0,0.0,20.0,Right Wing,Italy,1.85,101.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2012,Dan Lydiate,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,100.0,Flanker,Wales,1.93,109.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2013,Leigh Halfpenny,5.0,5.0,0.0,74.0,1.0,6.0,19.0,0.0,4.0,1.0,0.0,80.0,Fullback,Wales,1.78,81.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2014,Mike Brown,5.0,5.0,0.0,20.0,4.0,0.0,0.0,0.0,4.0,1.0,0.0,80.0,Fullback ,England,1.83,93.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2015,Paul O'Connell,5.0,5.0,0.0,5.0,1.0,0.0,0.0,0.0,4.0,1.0,0.0,80.0,Lock,Ireland,1.98,112.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2016,Stuart Hogg,5.0,5.0,0.0,13.0,2.0,0.0,1.0,0.0,2.0,3.0,0.0,40.0,Fullback ,Scotland,1.83,88.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2017,Stuart Hogg,5.0,5.0,0.0,18.0,3.0,0.0,1.0,0.0,3.0,2.0,0.0,60.0,Fullback ,Scotland,1.83,88.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2018,Jacob Stockdale,5.0,5.0,0.0,35.0,7.0,0.0,0.0,0.0,5.0,0.0,0.0,100.0,Wing,Ireland,1.91,103.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+2019,Alun Wyn Jones,5.0,4.0,1.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,100.0,Lock,Wales,1.98,122.0,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

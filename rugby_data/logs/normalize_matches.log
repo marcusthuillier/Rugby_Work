@@ -1,0 +1,15 @@
+Canonical fixtures.csv: 25612 matches, 1082 unique team names, date range 1/7/1893 .. 7/4/2026
+
+Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\matches_normalized.csv: 2605 new match candidates (deduplicated)
+Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\team_name_map.csv: 470 raw team-name entries (362 mapped, 108 unmapped)
+Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\data_conflicts.csv: 98 conflicts logged
+
+Dropped rows (unmapped team name or bad date): 1333
+
+Per-source summary:
+  transientlunatic/Rugby-Data: {'total_rows': 14066, 'matched_existing': 10971, 'new_candidates': 2139, 'conflicts_vs_canonical': 14, 'dropped_unmapped_team': 942}
+  kaggle/lylebegbie/international-rugby-union-results-from-18712022: {'total_rows': 2783, 'matched_existing': 2580, 'new_candidates': 197, 'conflicts_vs_canonical': 6, 'dropped_unmapped_team': 0}
+  kaggle/simfour/rugby-6-nations-results-2000-2024: {'total_rows': 390, 'matched_existing': 390, 'new_candidates': 0, 'conflicts_vs_canonical': 0, 'dropped_unmapped_team': 0}
+  github/dirknbr/rugby-elo (match_data_20251102.csv): {'total_rows': 373, 'matched_existing': 368, 'new_candidates': 3, 'conflicts_vs_canonical': 2, 'dropped_unmapped_team': 0}
+  github/dirknbr/rugby-elo (investec_20251102.csv): {'total_rows': 126, 'matched_existing': 9, 'new_candidates': 84, 'conflicts_vs_canonical': 0, 'dropped_unmapped_team': 33}
+  rugbypy (team_stats_all.csv): {'total_rows': 681, 'matched_existing': 61, 'new_candidates': 198, 'conflicts_vs_canonical': 64, 'dropped_unmapped_team': 358}

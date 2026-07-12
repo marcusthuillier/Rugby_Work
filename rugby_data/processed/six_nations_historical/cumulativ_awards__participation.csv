@@ -1,0 +1,7 @@
+Country,Outright Wins,Grand Slams,Triple Crowns,Wooden Spoons,Heineken Cup Wins,Heineken Cup Runner Ups,Population,Total players,Registered Players,% of population registered for World Rugby,% of population that play rugby,Points For Last Year,Points Against Last Year,source,retrieved_at
+England,6,2,4,0,8,5,55270000,2139604,382154,0.6914311561425728,3.8711850913696404,184,101,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+France,5,3,0,1,6,14,66600000,634028,542242,0.8141771771771772,0.951993993993994,93,118,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Ireland,4,2,5,0,6,4,4726000,190422,101922,2.156622936944562,4.029242488362252,101,100,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Italy,0,0,0,14,0,0,60670000,88232,87211,0.14374649744519533,0.1454293720125268,79,167,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Scotland,0,0,0,4,0,0,5405000,164191,49265,0.9114708603145236,3.0377613320999077,105,125,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11
+Wales,5,4,4,1,0,1,3113000,83120,83120,2.670093157725667,2.670093157725667,114,65,kaggle/cianmcgovernleahy/six-nations-historical-data,2026-07-11

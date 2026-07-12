@@ -1,0 +1,99 @@
+date,home_team,away_team,canonical_home_score,canonical_away_score,source_home_score,source_away_score,source,conflict_type
+2025-03-29,Bath Rugby,Harlequins,52,28,47.0,28.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-05-10,Bristol Bears,Bath Rugby,36,16,36.0,14.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-09-26,Harlequins,Bath Rugby,48,61,31.0,47.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-10-03,Bath Rugby,Sale Sharks,28,13,28.0,16.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-12-20,Saracens,Exeter Chiefs,22,30,24.0,30.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-02-14,Agen,Beziers,22,0,14.0,0.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-02-28,Soyaux Angouleme,Aurillac,40,25,40.0,20.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-02-28,Mont-de-Marsan,Nice,26,24,26.0,22.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2025-10-03,Beziers,Carcassonne,41,19,31.0,19.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2014-05-18,Waratahs,Lions,41,17,41.0,13.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2026-04-18,Chiefs,Hurricanes,17,5,22.0,17.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2019-05-05,Racing,Stade Francais,19,13,23.0,27.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2019-01-05,Grenoble,Castres,14,12,6.0,16.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+2019-12-01,Toulon,Grenoble,39,3,22.0,3.0,transientlunatic/Rugby-Data,score_mismatch_vs_canonical
+1929-07-06,Australia,New Zealand,9,8,8.0,9.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical
+1930-03-08,Wales,Ireland,15,7,12.0,7.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical
+1995-05-25,South Africa,Australia,27,18,18.0,27.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical
+1999-04-11,Wales,England,32,31,31.0,32.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical_reversed_ha
+2002-11-16,Italy,Argentina,6,36,6.0,38.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical
+2021-07-17,Wales,Argentina,11,33,33.0,11.0,kaggle/lylebegbie/international-rugby-union-results-from-18712022,score_mismatch_vs_canonical
+2022-07-09,Argentina,Scotland,6,29,6.0,25.0,github/dirknbr/rugby-elo (match_data_20251102.csv),score_mismatch_vs_canonical
+2015-09-05,Japan,Georgia,13,10,10.0,13.0,github/dirknbr/rugby-elo (match_data_20251102.csv),score_mismatch_vs_canonical
+2026-02-15,Wales,France,12,54,54.0,12.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-07,Scotland,France,50,40,40.0,50.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-14,France,England,48,46,46.0,48.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-14,Scotland,England,31,20,20.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-21,Wales,Scotland,23,26,26.0,23.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-07,Italy,England,23,18,18.0,23.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-14,Wales,Italy,31,17,17.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-18,Toyota Verblitz,Kobelco Kobe Steelers,24,38,38.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-28,Saitama Wild Knights,Mie Honda Heat,66,19,19.0,66.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-28,Tokyo Sungoliath,Saitama Wild Knights,34,36,36.0,34.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-14,Mitsubishi Sagamihara Dynaboars,Mie Honda Heat,44,34,34.0,44.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-28,Yokohama Canon Eagles,Toyota Verblitz,27,33,33.0,27.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-04,Toyota Verblitz,Kubota Spears,24,7,7.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-02,Toyota Verblitz,Tokyo Sungoliath,38,54,54.0,38.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-01,Yokohama Canon Eagles,Kubota Spears,10,28,28.0,10.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-03,Yokohama Canon Eagles,Mitsubishi Sagamihara Dynaboars,31,22,22.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-04-18,Tokyo Sungoliath,Kubota Spears,22,27,27.0,22.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-20,Colomiers,Beziers,18,0,0.0,18.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-26,Provence Rugby,Colomiers,20,25,25.0,20.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-10,Valence Romans,Colomiers,32,25,25.0,32.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-17,Colomiers,Carcassonne,59,28,28.0,59.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-27,Beziers,Agen,32,13,13.0,32.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-27,Provence Rugby,Agen,22,24,24.0,22.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-27,Carcassonne,Aurillac,23,21,21.0,23.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-04-03,Soyaux Angouleme,Carcassonne,52,13,13.0,52.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-10,Aurillac,Agen,21,38,38.0,21.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-13,Highlanders,Crusaders,25,23,23.0,25.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-21,Highlanders,Chiefs,23,26,26.0,23.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-27,Reds,Highlanders,31,14,14.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-07,Highlanders,Force,39,31,31.0,39.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-27,Moana Pasifika,Highlanders,19,39,39.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-10,Highlanders,Brumbies,10,14,14.0,10.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-23,Hurricanes,Highlanders,45,28,28.0,45.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-22,Crusaders,Brumbies,24,50,50.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-21,Moana Pasifika,Crusaders,21,50,50.0,21.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-11,Reds,Crusaders,31,26,26.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-18,Force,Crusaders,31,26,26.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-05-22,Crusaders,Chiefs,36,32,32.0,36.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-13,Waratahs,Reds,36,12,12.0,36.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-20,Waratahs,Fijian Drua,36,13,13.0,36.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-06,Waratahs,Hurricanes,19,59,59.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-21,Waratahs,Blues,20,35,35.0,20.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-04-04,Reds,Force,19,42,42.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-14,Fijian Drua,Brumbies,42,27,27.0,42.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-23,Force,Fijian Drua,19,15,15.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-27,Moana Pasifika,Force,19,35,35.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-04-11,Moana Pasifika,Chiefs,17,62,62.0,17.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-02,Moana Pasifika,Blues,19,45,45.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-21,Force,Blues,32,42,42.0,32.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-02-28,Brumbies,Blues,30,27,27.0,30.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-11,Hurricanes,Blues,42,19,19.0,42.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-28,Force,Chiefs,14,24,24.0,14.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-18,Chiefs,Hurricanes,17,5,22.0,17.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-02-14,Force,Brumbies,24,56,56.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-13,Hurricanes,Force,31,23,23.0,31.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-07,Tokyo Sungoliath,Mitsubishi Sagamihara Dynaboars,15,34,34.0,15.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-05-16,Munster,Lions,24,17,17.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-03-21,Sharks,Munster,45,0,0.0,45.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-04-17,Ulster,Leinster,21,29,29.0,21.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-18,Stormers,Connacht,24,31,33.0,24.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-03-20,Ulster,Connacht,19,26,26.0,19.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-04-04,Ulster,Ospreys,28,24,24.0,28.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical_reversed_ha
+2026-05-02,Ulster,Exeter Chiefs,29,12,12.0,29.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2026-05-16,Harlequins,Exeter Chiefs,41,24,24.0,41.0,rugbypy (team_stats_all.csv),score_mismatch_vs_canonical
+2/13/2026,Brive,Agen,,,13.0,18.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/15/2026,Highlanders,Chiefs,,,12.0,42.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/8/2026,Crusaders,Blues,,,20.0,36.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+4/17/2026,Waratahs,Moana Pasifika,,,14.0,29.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/1/2026,Waratahs,Force,,,20.0,17.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/22/2026,Waratahs,Brumbies,,,21.0,14.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/2/2026,Reds,Brumbies,,,21.0,30.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/8/2026,Reds,Chiefs,,,31.0,21.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/16/2026,Reds,Force,,,14.0,19.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/23/2026,Reds,Moana Pasifika,,,33.0,31.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/9/2026,Moana Pasifika,Hurricanes,,,50.0,17.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources
+5/9/2026,Force,Brumbies,,,15.0,32.0,rugbypy (team_stats_all.csv) vs transientlunatic/Rugby-Data,score_mismatch_between_new_sources

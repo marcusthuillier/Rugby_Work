@@ -1,0 +1,17 @@
+six-nations-historical-data:
+  sheet 'Cumulativ Awards, Participation' ((6, 16)) -> six_nations_historical/cumulativ_awards__participation.csv
+  sheet 'Trophies and POT each year' ((20, 28)) -> six_nations_historical/trophies_and_pot_each_year.csv
+  sheet 'All player stats' ((224, 72)) -> six_nations_historical/all_player_stats.csv
+  sheet 'Player KPI Names and desc' ((17, 4)) -> six_nations_historical/player_kpi_names_and_desc.csv
+  sheet 'Points, Odds, Ranking, Coach,HA' ((126, 50)) -> six_nations_historical/points__odds__ranking__coach_ha.csv
+  sheet '2019 Records' ((17, 6)) -> six_nations_historical/2019_records.csv
+  sheet '2019 Team Stats' ((6, 25)) -> six_nations_historical/2019_team_stats.csv
+  sheet 'Historic Records' ((27, 9)) -> six_nations_historical/historic_records.csv
+  sheet 'Individual Points Records' ((11, 5)) -> six_nations_historical/individual_points_records.csv
+  sheet 'Individual Appearances Records' ((21, 9)) -> six_nations_historical/individual_appearances_records.csv
+  sheet 'Individual Tries Records' ((7, 5)) -> six_nations_historical/individual_tries_records.csv
+  sheet 'POT Info' ((20, 20)) -> six_nations_historical/pot_info.csv
+RugbyStats.csv (union performance ratings):
+  Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\six_nations_union_performance_ratings.csv: 108 rows
+sample-world-rugby-master (union-only filter):
+  Saved C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\processed\sample_world_rugby_union_odds.csv: 76 union rows kept, 56 league rows dropped
