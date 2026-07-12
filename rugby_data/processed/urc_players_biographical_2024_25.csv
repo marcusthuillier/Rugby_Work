@@ -1,0 +1,724 @@
+Name,Team,Team_raw,Team_match_type,Position,Age,Birthdate,Height_m,Weight_kg,source,retrieved_at
+Denis BUCKLEY,Connacht,connacht,titlecase,Prop,34.0,1990-08-09,1.77,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Finlay BEALHAM,Connacht,connacht,titlecase,Prop,33.0,1991-10-09,1.89,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack AUNGIER,Connacht,connacht,titlecase,Prop,26.0,1998-11-20,1.88,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jordan DUGGAN,Connacht,connacht,titlecase,Prop,27.0,1998-01-07,1.85,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Peter DOOLEY,Connacht,connacht,titlecase,Prop,30.0,1994-08-04,1.83,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam ILLO,Connacht,connacht,titlecase,Prop,24.0,2001-02-16,1.85,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Temi LASISI,Connacht,connacht,titlecase,Prop,24.0,2001-05-09,1.83,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave HEFFERNAN,Connacht,connacht,titlecase,Hooker,34.0,1991-01-31,1.87,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dylan TIERNEY-MARTIN,Connacht,connacht,titlecase,Hooker,26.0,1999-06-20,1.82,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eoin DE BUITLÉAR,Connacht,connacht,titlecase,Hooker,23.0,2001-11-09,1.75,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Darragh MURRAY,Connacht,connacht,titlecase,Lock,23.0,2001-07-04,2.01,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+David O'CONNOR,Connacht,connacht,titlecase,Lock,30.0,1995-05-19,1.93,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joe JOYCE,Connacht,connacht,titlecase,Lock,31.0,1994-02-07,1.96,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh MURPHY,Connacht,connacht,titlecase,Lock,30.0,1995-02-17,1.98,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Niall MURRAY,Connacht,connacht,titlecase,Lock,25.0,1999-10-13,2.01,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Oisín DOWLING,Connacht,connacht,titlecase,Lock,28.0,1997-06-23,1.96,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cian PRENDERGAST,Connacht,connacht,titlecase,Back row,25.0,2000-02-23,1.96,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Conor OLIVER,Connacht,connacht,titlecase,Back row,29.0,1995-09-21,1.83,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Oisín MCCORMACK,Connacht,connacht,titlecase,Back row,24.0,2001-02-21,1.83,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paul BOYLE,Connacht,connacht,titlecase,Back row,28.0,1997-01-14,1.89,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seán F. O'BRIEN,Connacht,connacht,titlecase,Back row,24.0,2000-07-31,1.93,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sean JANSEN,Connacht,connacht,titlecase,Back row,26.0,1999-05-10,1.91,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shamus HURLEY-LANGTON,Connacht,connacht,titlecase,Back row,25.0,2000-04-22,1.85,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben MURPHY,Connacht,connacht,titlecase,Scrum-half,24.0,2001-04-23,1.73,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Caolin BLADE,Connacht,connacht,titlecase,Scrum-half,31.0,1994-04-29,1.7,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Colm REILLY,Connacht,connacht,titlecase,Scrum-half,25.0,1999-08-09,1.78,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matt DEVINE,Connacht,connacht,titlecase,Scrum-half,23.0,2002-02-19,1.8,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cathal FORDE,Connacht,connacht,titlecase,Fly-half,24.0,2001-04-11,1.88,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack CARTY,Connacht,connacht,titlecase,Fly-half,32.0,1992-08-31,1.83,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JJ HANRAHAN,Connacht,connacht,titlecase,Fly-half,32.0,1992-07-27,1.83,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh IOANE,Connacht,connacht,titlecase,Fly-half,29.0,1995-07-11,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bundee AKI,Connacht,connacht,titlecase,Centre,35.0,1990-04-07,1.78,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+David HAWKSHAW,Connacht,connacht,titlecase,Centre,25.0,1999-07-03,1.78,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Hugh GAVIN,Connacht,connacht,titlecase,Centre,21.0,2004-01-10,1.92,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Piers O'CONOR,Connacht,connacht,titlecase,Centre,29.0,1995-08-28,1.88,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Byron RALSTON,Connacht,connacht,titlecase,Winger,25.0,2000-05-03,1.84,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Santiago CORDERO,Connacht,connacht,titlecase,Winger,31.0,1993-12-06,1.77,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shane JENNINGS,Connacht,connacht,titlecase,Winger,24.0,2001-01-14,1.91,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shayne BOLTON,Connacht,connacht,titlecase,Winger,25.0,2000-06-29,1.88,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Chay MULLINS,Connacht,connacht,titlecase,Fullback,23.0,2002-01-23,1.91,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mack HANSEN,Connacht,connacht,titlecase,Fullback,27.0,1998-03-27,1.88,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alulutho TSHAKWENI,Bulls,bulls,titlecase,Prop,26.0,1998-09-26,1.83,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dylan SMITH,Bulls,bulls,titlecase,Prop,31.0,1994-02-26,1.8,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+François KLOPPER,Bulls,bulls,titlecase,Prop,25.0,1999-09-07,1.88,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gerhard STEENEKAMP,Bulls,bulls,titlecase,Prop,28.0,1997-04-09,1.94,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Juann ELSE,Bulls,bulls,titlecase,Prop,22.0,2003-05-22,1.8,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mornay SMITH,Bulls,bulls,titlecase,Prop,27.0,1998-01-30,1.81,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seb LOMBARD,Bulls,bulls,titlecase,Prop,22.0,2002-10-07,1.9,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Simphiwe MATANZIMA,Bulls,bulls,titlecase,Prop,27.0,1997-08-18,1.83,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tielman NIEUWOUDT,Bulls,bulls,titlecase,Prop,23.0,2002-04-22,1.8,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Wilco LOUW,Bulls,bulls,titlecase,Prop,30.0,1994-07-20,1.85,144.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Akker VAN DER MERWE,Bulls,bulls,titlecase,Hooker,34.0,1991-06-17,1.78,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jan-Hendrik WESSELS,Bulls,bulls,titlecase,Hooker,24.0,2001-05-08,1.88,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joe VAN ZYL,Bulls,bulls,titlecase,Hooker,26.0,1999-01-21,1.85,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johan GROBBELAAR,Bulls,bulls,titlecase,Hooker,27.0,1997-12-30,1.83,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cobus WIESE,Bulls,bulls,titlecase,Lock,28.0,1997-06-02,1.99,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Deon SLABBERT,Bulls,bulls,titlecase,Lock,25.0,2000-05-04,2.0,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jaco GROBBELAAR,Bulls,bulls,titlecase,Lock,20.0,2005-01-01,1.98,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JF VAN HEERDEN,Bulls,bulls,titlecase,Lock,21.0,2004-05-06,2.01,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Reinhardt LUDWIG,Bulls,bulls,titlecase,Lock,22.0,2002-08-27,1.98,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruan NORTJÉ,Bulls,bulls,titlecase,Lock,26.0,1998-07-25,2.0,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruan VERMAAK,Bulls,bulls,titlecase,Lock,27.0,1998-05-01,1.99,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sintu MANJEZI,Bulls,bulls,titlecase,Lock,30.0,1995-04-07,1.98,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cameron HANEKOM,Bulls,bulls,titlecase,Back row,23.0,2002-05-10,1.93,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Corné BEETS,Bulls,bulls,titlecase,Back row,21.0,2003-10-01,1.88,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cyle BRINK,Bulls,bulls,titlecase,Back row,31.0,1994-01-16,1.91,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Elrigh LOUW,Bulls,bulls,titlecase,Back row,25.0,1999-09-20,1.95,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ghudian VAN REENEN,Bulls,bulls,titlecase,Back row,21.0,2003-09-17,1.9,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jannes KIRSTEN,Bulls,bulls,titlecase,Back row,31.0,1993-12-01,1.97,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marcell COETZEE,Bulls,bulls,titlecase,Back row,34.0,1991-05-08,1.91,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marco VAN STADEN,Bulls,bulls,titlecase,Back row,29.0,1995-08-25,1.84,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mihlali MOSI,Bulls,bulls,titlecase,Back row,29.0,1996-05-12,1.9,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mpilo GUMEDE,Bulls,bulls,titlecase,Back row,24.0,2000-07-08,1.93,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nama XABA,Bulls,bulls,titlecase,Back row,27.0,1997-07-26,1.85,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nizaam CARR,Bulls,bulls,titlecase,Back row,34.0,1991-04-04,1.78,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bernard VAN DER LINDE,Bulls,bulls,titlecase,Scrum-half,24.0,2000-11-30,1.75,86.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Embrose PAPIER,Bulls,bulls,titlecase,Scrum-half,28.0,1997-04-25,1.71,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keagan JOHANNES,Bulls,bulls,titlecase,Scrum-half,25.0,1999-11-27,1.78,77.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Zak BURGER,Bulls,bulls,titlecase,Scrum-half,26.0,1998-08-20,1.74,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Boeta CHAMBERLAIN,Bulls,bulls,titlecase,Fly-half,26.0,1999-02-22,1.84,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jaco VAN DER WALT,Bulls,bulls,titlecase,Fly-half,31.0,1994-02-01,1.82,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johan GOOSEN,Bulls,bulls,titlecase,Fly-half,32.0,1992-07-27,1.84,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Chris SMIT,Bulls,bulls,titlecase,Centre,29.0,1995-08-01,1.82,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cornel SMIT,Bulls,bulls,titlecase,Centre,27.0,1997-09-10,1.83,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harold VORSTER,Bulls,bulls,titlecase,Centre,31.0,1993-10-11,1.88,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Katlego LETEBELE,Bulls,bulls,titlecase,Centre,21.0,2003-11-18,1.87,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stedman GANS,Bulls,bulls,titlecase,Centre,28.0,1997-03-19,1.8,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aphiwe DYANTYI,Bulls,bulls,titlecase,Winger,30.0,1994-08-26,1.82,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Canan MOODIE,Bulls,bulls,titlecase,Winger,22.0,2002-11-05,1.91,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sebastian DE KLERK,Bulls,bulls,titlecase,Winger,25.0,2000-04-05,1.8,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sergeal PETERSEN,Bulls,bulls,titlecase,Winger,30.0,1994-08-01,1.73,86.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stravino JACOBS,Bulls,bulls,titlecase,Winger,25.0,2000-02-21,1.8,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+David KRIEL,Bulls,bulls,titlecase,Fullback,26.0,1999-02-15,1.95,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Devon WILLIAMS,Bulls,bulls,titlecase,Fullback,33.0,1992-04-16,1.75,79.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sibongile NOVUKA,Bulls,bulls,titlecase,Fullback,27.0,1998-02-01,1.92,97.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Willie LE ROUX,Bulls,bulls,titlecase,Fullback,35.0,1989-08-18,1.84,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Corey DOMACHOWSKI,Cardiff,cardiff,titlecase,Prop,28.0,1996-09-19,1.83,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Danny SOUTHWORTH,Cardiff,cardiff,titlecase,Prop,26.0,1999-05-04,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ed BYRNE,Cardiff,cardiff,titlecase,Prop,31.0,1993-09-09,1.8,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keiron ASSIRATTI,Cardiff,cardiff,titlecase,Prop,28.0,1997-06-30,1.78,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhys LITTERICK,Cardiff,cardiff,titlecase,Prop,26.0,1999-03-02,1.79,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will DAVIES-KING,Cardiff,cardiff,titlecase,Prop,26.0,1998-07-28,1.93,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dafydd HUGHES,Cardiff,cardiff,titlecase,Hooker,29.0,1996-01-08,1.79,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Efan DANIEL,Cardiff,cardiff,titlecase,Hooker,22.0,2002-12-14,1.85,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Evan LLOYD,Cardiff,cardiff,titlecase,Hooker,23.0,2001-12-28,1.85,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Liam BELCHER,Cardiff,cardiff,titlecase,Hooker,29.0,1996-04-28,1.77,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh MCNALLY,Cardiff,cardiff,titlecase,Lock,34.0,1990-08-21,2.01,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rory THORNTON,Cardiff,cardiff,titlecase,Lock,30.0,1995-03-16,2.01,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seb DAVIES,Cardiff,cardiff,titlecase,Lock,29.0,1996-05-17,2.03,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex MANN,Cardiff,cardiff,titlecase,Back row,23.0,2002-01-06,1.91,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alun LAWRENCE,Cardiff,cardiff,titlecase,Back row,26.0,1998-09-15,1.91,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben DONNELL,Cardiff,cardiff,titlecase,Back row,24.0,2000-08-02,1.98,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan THOMAS,Cardiff,cardiff,titlecase,Back row,31.0,1993-10-11,1.83,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gwilym BRADLEY,Cardiff,cardiff,titlecase,Back row,24.0,2000-09-10,1.88,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James BOTHAM,Cardiff,cardiff,titlecase,Back row,27.0,1998-02-22,1.91,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mackenzie MARTIN,Cardiff,cardiff,titlecase,Back row,21.0,2003-10-26,1.96,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Teddy WILLIAMS,Cardiff,cardiff,titlecase,Back row,24.0,2000-10-18,1.98,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Toby FALETAU,Cardiff,cardiff,titlecase,Back row,34.0,1990-11-12,1.88,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom YOUNG,Cardiff,cardiff,titlecase,Back row,33.0,1992-05-18,1.81,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aled DAVIES,Cardiff,cardiff,titlecase,Scrum-half,32.0,1992-07-19,1.78,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Callum BRALEY,Cardiff,cardiff,titlecase,Scrum-half,31.0,1994-03-20,1.78,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ellis BEVAN,Cardiff,cardiff,titlecase,Scrum-half,25.0,2000-03-10,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan LLOYD,Cardiff,cardiff,titlecase,Scrum-half,23.0,2001-09-29,1.78,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johan MULDER,Cardiff,cardiff,titlecase,Scrum-half,25.0,1999-08-06,1.76,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben THOMAS,Cardiff,cardiff,titlecase,Fly-half,26.0,1998-11-25,1.83,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Callum SHEEDY,Cardiff,cardiff,titlecase,Fly-half,29.0,1995-10-28,1.77,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rory JENNINGS,Cardiff,cardiff,titlecase,Fly-half,29.0,1995-12-24,1.8,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tinus DE BEER,Cardiff,cardiff,titlecase,Fly-half,29.0,1996-01-24,1.76,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harri MILLARD,Cardiff,cardiff,titlecase,Centre,28.0,1996-08-17,1.83,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Louie HENNESSEY,Cardiff,cardiff,titlecase,Centre,21.0,2004-03-29,1.91,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rey LEE-LO,Cardiff,cardiff,titlecase,Centre,39.0,1986-02-20,1.81,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gabe HAMER-WEBB,Cardiff,cardiff,titlecase,Winger,24.0,2000-11-07,1.83,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Iwan STEPHENS,Cardiff,cardiff,titlecase,Winger,23.0,2002-03-24,1.7,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh ADAMS,Cardiff,cardiff,titlecase,Winger,30.0,1995-04-21,1.86,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mason GRADY,Cardiff,cardiff,titlecase,Winger,23.0,2002-03-29,1.96,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Regan GRACE,Cardiff,cardiff,titlecase,Winger,28.0,1996-12-12,1.78,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Theo CABANGO,Cardiff,cardiff,titlecase,Winger,23.0,2001-11-29,1.74,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cam WINNETT,Cardiff,cardiff,titlecase,Fullback,22.0,2003-01-07,1.8,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jacob BEETHAM,Cardiff,cardiff,titlecase,Fullback,24.0,2001-04-18,1.85,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Chris COLEMAN,Dragons,dragons,titlecase,Prop,26.0,1998-08-31,1.89,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dmitri ARHIP,Dragons,dragons,titlecase,Prop,36.0,1988-11-12,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamie HUGHES,Dragons,dragons,titlecase,Prop,28.0,1996-09-30,1.88,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh REYNOLDS,Dragons,dragons,titlecase,Prop,26.0,1998-12-01,1.8,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke YENDLE,Dragons,dragons,titlecase,Prop,25.0,2000-06-27,1.85,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nathan EVANS,Dragons,dragons,titlecase,Prop,23.0,2002-01-03,1.78,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paula LATU,Dragons,dragons,titlecase,Prop,29.0,1996-02-14,1.87,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhodri JONES,Dragons,dragons,titlecase,Prop,33.0,1991-12-23,1.91,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rodrigo MARTINEZ,Dragons,dragons,titlecase,Prop,26.0,1998-07-07,1.88,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Brodie COGHLAN,Dragons,dragons,titlecase,Hooker,24.0,2000-12-21,1.83,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Elliot DEE,Dragons,dragons,titlecase,Hooker,31.0,1994-03-07,1.86,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James BENJAMIN,Dragons,dragons,titlecase,Hooker,31.0,1994-02-21,1.83,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lewis MORGAN,Dragons,dragons,titlecase,Hooker,21.0,2003-08-01,1.78,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Oli BURROWS,Dragons,dragons,titlecase,Hooker,23.0,2002-05-16,1.88,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Barny LANGTON,Dragons,dragons,titlecase,Lock,24.0,2001-01-26,1.95,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben CARTER,Dragons,dragons,titlecase,Lock,24.0,2001-01-23,1.98,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+George NOTT,Dragons,dragons,titlecase,Lock,29.0,1996-06-21,1.98,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joe DAVIES,Dragons,dragons,titlecase,Lock,29.0,1995-11-13,1.97,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matthew SCREECH,Dragons,dragons,titlecase,Lock,32.0,1992-10-24,1.96,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Steven CUMMINS,Dragons,dragons,titlecase,Lock,33.0,1992-03-29,2.02,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aaron WAINWRIGHT,Dragons,dragons,titlecase,Back row,27.0,1997-09-25,1.88,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan LYDIATE,Dragons,dragons,titlecase,Back row,37.0,1987-12-18,1.93,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+George YOUNG,Dragons,dragons,titlecase,Back row,23.0,2001-10-10,1.92,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harri KEDDIE,Dragons,dragons,titlecase,Back row,28.0,1996-07-10,1.88,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shane LEWIS-HUGHES,Dragons,dragons,titlecase,Back row,27.0,1997-09-20,1.96,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Solomone FUNAKI,Dragons,dragons,titlecase,Back row,31.0,1994-04-25,1.87,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Taine BASHAM,Dragons,dragons,titlecase,Back row,25.0,1999-11-02,1.82,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dane BLACKER,Dragons,dragons,titlecase,Scrum-half,26.0,1998-07-06,1.78,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhodri WILLIAMS,Dragons,dragons,titlecase,Scrum-half,32.0,1993-05-05,1.79,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Angus O'BRIEN,Dragons,dragons,titlecase,Fly-half,30.0,1994-09-17,1.8,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cai EVANS,Dragons,dragons,titlecase,Fly-half,26.0,1999-06-23,1.85,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh THOMAS,Dragons,dragons,titlecase,Fly-half,24.0,2000-06-30,1.78,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lloyd EVANS,Dragons,dragons,titlecase,Fly-half,29.0,1995-12-14,1.83,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will REED,Dragons,dragons,titlecase,Fly-half,23.0,2001-11-03,1.76,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aneurin OWEN,Dragons,dragons,titlecase,Centre,24.0,2000-10-19,1.8,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harry WILSON,Dragons,dragons,titlecase,Centre,24.0,2000-08-17,1.9,97.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Scott WILLIAMS,Dragons,dragons,titlecase,Centre,34.0,1990-10-10,1.87,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ashton HEWITT,Dragons,dragons,titlecase,Winger,30.0,1994-11-20,1.8,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ewan ROSSER,Dragons,dragons,titlecase,Winger,24.0,2000-12-16,1.78,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jared ROSSER,Dragons,dragons,titlecase,Winger,27.0,1997-12-31,1.83,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rio DYER,Dragons,dragons,titlecase,Winger,25.0,1999-12-21,1.85,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jordan WILLIAMS,Dragons,dragons,titlecase,Fullback,31.0,1993-09-20,1.73,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Angus WILLIAMS,Edinburgh,edinburgh,titlecase,Prop,31.0,1993-11-11,1.8,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Boan VENTER,Edinburgh,edinburgh,titlecase,Prop,28.0,1997-04-12,1.87,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+D'Arcy RAE,Edinburgh,edinburgh,titlecase,Prop,30.0,1994-12-21,1.86,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Javan SEBASTIAN,Edinburgh,edinburgh,titlecase,Prop,30.0,1994-09-27,1.77,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paul HILL,Edinburgh,edinburgh,titlecase,Prop,30.0,1995-03-02,1.89,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Pierre SCHOEMAN,Edinburgh,edinburgh,titlecase,Prop,31.0,1994-05-07,1.84,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Robin HISLOP,Edinburgh,edinburgh,titlecase,Prop,33.0,1992-02-26,1.8,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave CHERRY,Edinburgh,edinburgh,titlecase,Hooker,34.0,1991-01-03,1.83,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ewan ASHMAN,Edinburgh,edinburgh,titlecase,Hooker,25.0,2000-04-03,1.88,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Patrick HARRISON,Edinburgh,edinburgh,titlecase,Hooker,23.0,2002-06-20,1.81,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Glen YOUNG,Edinburgh,edinburgh,titlecase,Lock,30.0,1994-11-04,2.01,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Grant GILCHRIST,Edinburgh,edinburgh,titlecase,Lock,34.0,1990-08-09,1.98,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marshall SYKES,Edinburgh,edinburgh,titlecase,Lock,25.0,1999-12-29,2.0,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rob CARMICHAEL,Edinburgh,edinburgh,titlecase,Lock,22.0,2003-04-04,2.1,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben MUNCASTER,Edinburgh,edinburgh,titlecase,Back row,23.0,2001-10-14,1.9,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Connor BOYLE,Edinburgh,edinburgh,titlecase,Back row,25.0,2000-02-19,1.83,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Hamish WATSON,Edinburgh,edinburgh,titlecase,Back row,33.0,1991-10-15,1.85,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamie RITCHIE,Edinburgh,edinburgh,titlecase,Back row,28.0,1996-08-16,1.9,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Liam MCCONNELL,Edinburgh,edinburgh,titlecase,Back row,21.0,2004-06-24,1.94,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke CROSBIE,Edinburgh,edinburgh,titlecase,Back row,28.0,1997-04-22,1.96,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Magnus BRADBURY,Edinburgh,edinburgh,titlecase,Back row,29.0,1995-08-23,1.91,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam SKINNER,Edinburgh,edinburgh,titlecase,Back row,30.0,1995-01-31,1.96,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom DODD,Edinburgh,edinburgh,titlecase,Back row,27.0,1997-10-28,1.91,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ali PRICE,Edinburgh,edinburgh,titlecase,Scrum-half,32.0,1993-05-12,1.77,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben VELLACOTT,Edinburgh,edinburgh,titlecase,Scrum-half,30.0,1995-03-28,1.6700000000000002,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Charlie SHIEL,Edinburgh,edinburgh,titlecase,Scrum-half,27.0,1997-12-03,1.78,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben HEALY,Edinburgh,edinburgh,titlecase,Fly-half,26.0,1999-06-29,1.91,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cammy SCOTT,Edinburgh,edinburgh,titlecase,Fly-half,23.0,2001-09-08,1.81,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James LANG,Edinburgh,edinburgh,titlecase,Fly-half,30.0,1995-04-04,1.83,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ross THOMPSON,Edinburgh,edinburgh,titlecase,Fly-half,26.0,1999-04-10,1.83,86.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mark BENNETT,Edinburgh,edinburgh,titlecase,Centre,32.0,1993-02-03,1.83,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matt CURRIE,Edinburgh,edinburgh,titlecase,Centre,24.0,2001-02-22,1.91,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matt SCOTT,Edinburgh,edinburgh,titlecase,Centre,34.0,1990-09-30,1.87,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mosese TUIPULOTU,Edinburgh,edinburgh,titlecase,Centre,24.0,2001-05-05,1.82,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Wes GOOSEN,Edinburgh,edinburgh,titlecase,Centre,29.0,1995-10-20,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Darcy GRAHAM,Edinburgh,edinburgh,titlecase,Winger,28.0,1997-06-21,1.77,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Duhan VAN DER MERWE,Edinburgh,edinburgh,titlecase,Winger,30.0,1995-06-04,1.93,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ross MCCANN,Edinburgh,edinburgh,titlecase,Winger,27.0,1997-10-30,1.81,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ross MCKNIGHT,Edinburgh,edinburgh,titlecase,Winger,23.0,2002-04-03,1.95,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Emiliano BOFFELLI,Edinburgh,edinburgh,titlecase,Fullback,30.0,1995-01-16,1.92,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harry PATERSON,Edinburgh,edinburgh,titlecase,Fullback,24.0,2001-06-28,1.91,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nathan SWEENEY,Edinburgh,edinburgh,titlecase,Fullback,24.0,2001-04-17,1.81,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Fin RICHARDSON,Glasgow,glasgow,titlecase,Prop,26.0,1998-09-16,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamie BHATTI,Glasgow,glasgow,titlecase,Prop,31.0,1993-09-08,1.85,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Murphy WALKER,Glasgow,glasgow,titlecase,Prop,25.0,1999-10-25,1.85,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nathan MCBETH,Glasgow,glasgow,titlecase,Prop,27.0,1998-06-08,1.89,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Patrick SCHICKERLING,Glasgow,glasgow,titlecase,Prop,26.0,1998-10-16,1.82,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rory SUTHERLAND,Glasgow,glasgow,titlecase,Prop,32.0,1992-08-24,1.83,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam TALAKAI,Glasgow,glasgow,titlecase,Prop,33.0,1991-09-04,1.83,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Zander FAGERSON,Glasgow,glasgow,titlecase,Prop,29.0,1996-01-19,1.88,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Angus FRASER,Glasgow,glasgow,titlecase,Hooker,25.0,1999-12-09,1.81,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Grant STEWART,Glasgow,glasgow,titlecase,Hooker,30.0,1995-02-28,1.82,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gregor HIDDLESTON,Glasgow,glasgow,titlecase,Hooker,23.0,2002-03-26,1.87,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johnny MATTHEWS,Glasgow,glasgow,titlecase,Hooker,31.0,1993-07-05,1.83,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex SAMUEL,Glasgow,glasgow,titlecase,Lock,22.0,2002-12-27,2.07,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Euan FERRIE,Glasgow,glasgow,titlecase,Lock,23.0,2001-07-23,1.94,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gregor BROWN,Glasgow,glasgow,titlecase,Lock,23.0,2001-07-01,1.96,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JP DU PREEZ,Glasgow,glasgow,titlecase,Lock,30.0,1994-11-09,2.08,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Max WILLIAMSON,Glasgow,glasgow,titlecase,Lock,23.0,2002-05-08,2.01,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Richie GRAY,Glasgow,glasgow,titlecase,Lock,35.0,1989-08-24,2.05,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Scott CUMMINGS,Glasgow,glasgow,titlecase,Lock,28.0,1996-12-03,1.99,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ally MILLER,Glasgow,glasgow,titlecase,Back row,29.0,1996-05-10,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Henco VENTER,Glasgow,glasgow,titlecase,Back row,33.0,1992-03-27,1.87,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack DEMPSEY,Glasgow,glasgow,titlecase,Back row,31.0,1994-04-12,1.91,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack MANN,Glasgow,glasgow,titlecase,Back row,25.0,1999-11-17,1.94,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matt FAGERSON,Glasgow,glasgow,titlecase,Back row,26.0,1998-07-16,1.86,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rory DARGE,Glasgow,glasgow,titlecase,Back row,25.0,2000-02-23,1.86,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sione VAILANU,Glasgow,glasgow,titlecase,Back row,30.0,1995-01-27,1.89,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben AFSHAR,Glasgow,glasgow,titlecase,Scrum-half,22.0,2003-04-02,1.84,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+George HORNE,Glasgow,glasgow,titlecase,Scrum-half,30.0,1995-05-12,1.74,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamie DOBIE,Glasgow,glasgow,titlecase,Scrum-half,24.0,2001-06-07,1.75,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sean KENNEDY,Glasgow,glasgow,titlecase,Scrum-half,34.0,1991-04-24,1.73,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Adam HASTINGS,Glasgow,glasgow,titlecase,Fly-half,28.0,1996-10-05,1.89,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Duncan WEIR,Glasgow,glasgow,titlecase,Fly-half,34.0,1991-05-10,1.76,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom JORDAN,Glasgow,glasgow,titlecase,Fly-half,26.0,1998-09-18,1.89,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Huw JONES,Glasgow,glasgow,titlecase,Centre,31.0,1993-12-17,1.86,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kyle STEYN,Glasgow,glasgow,titlecase,Centre,31.0,1994-01-29,1.88,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sione TUIPULOTU,Glasgow,glasgow,titlecase,Centre,28.0,1997-02-12,1.78,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stafford MCDOWALL,Glasgow,glasgow,titlecase,Centre,27.0,1998-02-24,1.93,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Facundo CORDERO,Glasgow,glasgow,titlecase,Winger,26.0,1998-07-31,1.77,86.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sebastián CANCELLIERE,Glasgow,glasgow,titlecase,Winger,31.0,1993-09-17,1.85,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh MCKAY,Glasgow,glasgow,titlecase,Fullback,27.0,1997-10-10,1.83,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kyle ROWE,Glasgow,glasgow,titlecase,Fullback,27.0,1998-02-08,1.83,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ollie SMITH,Glasgow,glasgow,titlecase,Fullback,24.0,2000-08-07,1.88,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Enzo AVACA,Benetton,benetton,titlecase,Prop,25.0,2000-06-12,1.88,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giosué ZILOCCHI,Benetton,benetton,titlecase,Prop,28.0,1997-01-15,1.89,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ivan NEMER,Benetton,benetton,titlecase,Prop,27.0,1998-04-22,1.8,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mirco SPAGNOLO,Benetton,benetton,titlecase,Prop,24.0,2001-01-02,1.86,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nahuel TETAZ CHAPARRO,Benetton,benetton,titlecase,Prop,35.0,1989-11-06,1.86,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Simone FERRARI,Benetton,benetton,titlecase,Prop,31.0,1994-03-28,1.86,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Thomas GALLO,Benetton,benetton,titlecase,Prop,26.0,1999-04-30,1.77,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tiziano PASQUALI,Benetton,benetton,titlecase,Prop,30.0,1994-07-14,1.85,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Agustín CREEVY,Benetton,benetton,titlecase,Hooker,40.0,1985-03-15,1.8,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bautista BERNASCONI,Benetton,benetton,titlecase,Hooker,23.0,2001-09-14,1.75,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marco MANFREDI,Benetton,benetton,titlecase,Hooker,27.0,1997-09-18,1.83,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Siua MAILE,Benetton,benetton,titlecase,Hooker,28.0,1997-02-18,1.81,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Edoardo IACHIZZI,Benetton,benetton,titlecase,Lock,27.0,1998-05-26,1.96,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eli SNYMAN,Benetton,benetton,titlecase,Lock,29.0,1996-01-25,2.01,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Federico RUZZA,Benetton,benetton,titlecase,Lock,30.0,1994-08-04,1.98,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gideon KOEGELENBERG,Benetton,benetton,titlecase,Lock,30.0,1994-11-25,2.02,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jadin KINGI,Benetton,benetton,titlecase,Lock,22.0,2002-08-19,1.98,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Niccolò CANNONE,Benetton,benetton,titlecase,Lock,27.0,1998-05-17,1.97,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Riccardo FAVRETTO,Benetton,benetton,titlecase,Lock,23.0,2001-10-18,2.0,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Scott SCRAFTON,Benetton,benetton,titlecase,Lock,32.0,1993-04-18,2.0,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alessandro IZEKOR,Benetton,benetton,titlecase,Back row,25.0,2000-03-05,1.96,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giulio MARINI,Benetton,benetton,titlecase,Back row,23.0,2002-01-23,1.95,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lorenzo CANNONE,Benetton,benetton,titlecase,Back row,24.0,2001-01-28,1.9,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Manuel ZULIANI,Benetton,benetton,titlecase,Back row,25.0,2000-04-26,1.88,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Michele LAMARO,Benetton,benetton,titlecase,Back row,27.0,1998-06-03,1.88,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seb NEGRI,Benetton,benetton,titlecase,Back row,31.0,1994-06-30,1.94,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Toa HALAFIHI,Benetton,benetton,titlecase,Back row,31.0,1993-11-27,1.85,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alessandro GARBISI,Benetton,benetton,titlecase,Scrum-half,23.0,2002-04-11,1.74,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Andy UREN,Benetton,benetton,titlecase,Scrum-half,29.0,1996-02-20,1.78,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lautaro BAZÁN VÉLEZ,Benetton,benetton,titlecase,Scrum-half,29.0,1996-02-24,1.73,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nicolò CASILIO,Benetton,benetton,titlecase,Scrum-half,26.0,1998-10-12,1.8,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giuliano AVACA,Benetton,benetton,titlecase,Fly-half,22.0,2003-02-25,1.8,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jacob UMAGA,Benetton,benetton,titlecase,Fly-half,26.0,1998-07-08,1.82,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Leonardo MARIN,Benetton,benetton,titlecase,Fly-half,23.0,2002-02-23,1.88,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tomás ALBORNOZ,Benetton,benetton,titlecase,Fly-half,27.0,1997-09-17,1.77,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Federico ZANANDREA,Benetton,benetton,titlecase,Centre,20.0,2005-01-30,1.9,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ignacio BREX,Benetton,benetton,titlecase,Centre,33.0,1992-05-26,1.89,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Malakai FEKITOA,Benetton,benetton,titlecase,Centre,33.0,1992-05-10,1.87,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marco ZANON,Benetton,benetton,titlecase,Centre,27.0,1997-10-03,1.88,97.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tommaso MENONCELLO,Benetton,benetton,titlecase,Centre,22.0,2002-08-20,1.87,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ignacio MENDY,Benetton,benetton,titlecase,Winger,25.0,2000-06-29,1.87,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Louis LYNAGH,Benetton,benetton,titlecase,Winger,24.0,2000-12-03,1.8,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Onisi RATAVE,Benetton,benetton,titlecase,Winger,33.0,1992-06-06,1.79,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paolo ODOGWU,Benetton,benetton,titlecase,Winger,28.0,1997-02-18,1.75,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matt GALLAGHER,Benetton,benetton,titlecase,Fullback,28.0,1996-10-26,1.85,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhyno SMITH,Benetton,benetton,titlecase,Fullback,32.0,1993-02-11,1.73,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Andrew PORTER,Leinster,leinster,titlecase,Prop,29.0,1996-01-16,1.85,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cian HEALY,Leinster,leinster,titlecase,Prop,37.0,1987-10-07,1.85,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ivan SOROKA,Leinster,leinster,titlecase,Prop,30.0,1994-10-01,1.8,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack BOYLE,Leinster,leinster,titlecase,Prop,23.0,2002-03-10,1.85,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paddy MCCARTHY,Leinster,leinster,titlecase,Prop,22.0,2003-05-28,1.82,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rabah SLIMANI,Leinster,leinster,titlecase,Prop,35.0,1989-10-18,1.78,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tadhg FURLONG,Leinster,leinster,titlecase,Prop,32.0,1992-11-14,1.83,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom CLARKSON,Leinster,leinster,titlecase,Prop,25.0,2000-02-22,1.85,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan SHEEHAN,Leinster,leinster,titlecase,Hooker,26.0,1998-09-17,1.91,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+John MCKEE,Leinster,leinster,titlecase,Hooker,25.0,2000-02-15,1.83,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ronan KELLEHER,Leinster,leinster,titlecase,Hooker,27.0,1998-01-24,1.85,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Brian DEENY,Leinster,leinster,titlecase,Lock,25.0,2000-02-03,2.0,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James RYAN,Leinster,leinster,titlecase,Lock,28.0,1996-07-24,2.01,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joe MCCARTHY,Leinster,leinster,titlecase,Lock,24.0,2001-03-26,1.98,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+RG SNYMAN,Leinster,leinster,titlecase,Lock,30.0,1995-01-29,2.07,131.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ryan BAIRD,Leinster,leinster,titlecase,Lock,25.0,1999-07-26,1.98,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex SOROKA,Leinster,leinster,titlecase,Back row,24.0,2001-02-19,1.96,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Caelan DORIS,Leinster,leinster,titlecase,Back row,27.0,1998-04-02,1.93,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack CONAN,Leinster,leinster,titlecase,Back row,32.0,1992-07-29,1.93,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James CULHANE,Leinster,leinster,titlecase,Back row,22.0,2002-10-22,1.93,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh VAN DER FLIER,Leinster,leinster,titlecase,Back row,32.0,1993-04-25,1.83,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Max DEEGAN,Leinster,leinster,titlecase,Back row,28.0,1996-10-01,1.93,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Scott PENNY,Leinster,leinster,titlecase,Back row,25.0,1999-09-22,1.85,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will CONNORS,Leinster,leinster,titlecase,Back row,29.0,1996-04-04,1.96,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cormac FOLEY,Leinster,leinster,titlecase,Scrum-half,25.0,1999-10-24,1.8,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamison GIBSON-PARK,Leinster,leinster,titlecase,Scrum-half,33.0,1992-02-23,1.75,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke MCGRATH,Leinster,leinster,titlecase,Scrum-half,32.0,1993-02-03,1.75,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ciarán FRAWLEY,Leinster,leinster,titlecase,Fly-half,27.0,1997-12-04,1.91,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ross BYRNE,Leinster,leinster,titlecase,Fly-half,30.0,1995-04-08,1.93,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam PRENDERGAST,Leinster,leinster,titlecase,Fly-half,22.0,2003-02-12,1.94,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Garry RINGROSE,Leinster,leinster,titlecase,Centre,30.0,1995-01-26,1.86,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jamie OSBORNE,Leinster,leinster,titlecase,Centre,23.0,2001-11-16,1.93,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jordie BARRETT,Leinster,leinster,titlecase,Centre,28.0,1997-02-17,1.96,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Robbie HENSHAW,Leinster,leinster,titlecase,Centre,32.0,1993-06-12,1.91,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tommy O'BRIEN,Leinster,leinster,titlecase,Centre,27.0,1998-05-28,1.83,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James LOWE,Leinster,leinster,titlecase,Winger,32.0,1992-07-08,1.88,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jordan LARMOUR,Leinster,leinster,titlecase,Winger,28.0,1997-06-10,1.78,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Liam TURNER,Leinster,leinster,titlecase,Winger,25.0,1999-07-14,1.75,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rob RUSSELL,Leinster,leinster,titlecase,Winger,26.0,1999-01-13,1.83,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Hugo KEENAN,Leinster,leinster,titlecase,Fullback,29.0,1996-06-18,1.85,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jimmy O'BRIEN,Leinster,leinster,titlecase,Fullback,28.0,1996-11-27,1.83,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Asenathi NTLABAKANYE,Lions,lions,titlecase,Prop,26.0,1999-04-15,1.82,153.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Conraad VAN VUUREN,Lions,lions,titlecase,Prop,29.0,,1.83,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Heiko POHLMANN,Lions,lions,titlecase,Prop,23.0,2002-01-16,1.85,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Juan SCHOEMAN,Lions,lions,titlecase,Prop,33.0,1991-09-18,1.86,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Morgan NAUDÉ,Lions,lions,titlecase,Prop,26.0,,1.81,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+RF SCHOEMAN,Lions,lions,titlecase,Prop,21.0,2003-08-14,1.88,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sivu MABECE,Lions,lions,titlecase,Prop,22.0,2002-07-27,1.86,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stian DE BRUYN,Lions,lions,titlecase,Prop,,,1.88,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Franco MARAIS,Lions,lions,titlecase,Hooker,32.0,1992-09-23,1.85,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jaco VISAGIE,Lions,lions,titlecase,Hooker,32.0,,1.88,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jacques-Lois DU TOIT,Lions,lions,titlecase,Hooker,24.0,2001-04-23,1.75,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marno GROBBELAAR,Lions,lions,titlecase,Hooker,21.0,,1.83,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Morné BRANDON,Lions,lions,titlecase,Hooker,24.0,2000-11-25,1.84,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+PJ BOTHA,Lions,lions,titlecase,Hooker,27.0,1998-01-20,1.81,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+SJ KOTZE,Lions,lions,titlecase,Hooker,22.0,,1.86,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Darrien LANDSBERG,Lions,lions,titlecase,Lock,26.0,1998-07-26,1.96,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Etienne OOSTHUIZEN,Lions,lions,titlecase,Lock,32.0,1992-12-22,1.98,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johnré STOPFORTH,Lions,lions,titlecase,Lock,,,2.0,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca RIBBENS,Lions,lions,titlecase,Lock,21.0,,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Raynard ROETS,Lions,lions,titlecase,Lock,24.0,,1.97,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Reinhard NOTHNAGEL,Lions,lions,titlecase,Lock,27.0,1997-09-25,2.02,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruan VENTER,Lions,lions,titlecase,Lock,22.0,2002-11-29,1.98,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruben SCHOEMAN,Lions,lions,titlecase,Lock,29.0,1996-03-14,1.99,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Siba QOMA,Lions,lions,titlecase,Lock,28.0,1997-02-17,1.9,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tiaan WESSELS,Lions,lions,titlecase,Lock,22.0,,1.95,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Francke HORN,Lions,lions,titlecase,Back row,26.0,1999-05-24,1.9,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Izan ESTERHUIZEN,Lions,lions,titlecase,Back row,24.0,,1.91,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jarod CAIRNS,Lions,lions,titlecase,Back row,24.0,2001-05-18,1.88,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JC PRETORIUS,Lions,lions,titlecase,Back row,27.0,1998-01-29,1.86,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Renzo DU PLESSIS,Lions,lions,titlecase,Back row,22.0,,1.88,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruan DELPORT,Lions,lions,titlecase,Back row,22.0,,2.0,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruhan STRAEULI,Lions,lions,titlecase,Back row,26.0,,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+WJ STEENKAMP,Lions,lions,titlecase,Back row,24.0,2000-09-28,1.9,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Layton HORN,Lions,lions,titlecase,Scrum-half,22.0,2003-05-21,1.83,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Morné VAN DEN BERG,Lions,lions,titlecase,Scrum-half,27.0,1997-10-24,1.75,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nico STEYN,Lions,lions,titlecase,Scrum-half,23.0,,1.77,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gianni LOMBARD,Lions,lions,titlecase,Fly-half,27.0,1998-01-22,1.78,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kade WOLHUTER,Lions,lions,titlecase,Fly-half,24.0,2001-06-28,1.82,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lubabalo DOBELA,Lions,lions,titlecase,Fly-half,27.0,,1.75,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam FRANCIS,Lions,lions,titlecase,Fly-half,22.0,2003-03-14,1.9,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Zander DU PLESSIS,Lions,lions,titlecase,Fly-half,25.0,,1.9,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Erich CRONJÉ,Lions,lions,titlecase,Centre,28.0,,1.84,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Henco VAN WYK,Lions,lions,titlecase,Centre,24.0,,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Manuel RASS,Lions,lions,titlecase,Centre,27.0,1998-04-19,1.74,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marius LOUW,Lions,lions,titlecase,Centre,29.0,1995-10-24,1.82,97.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rynhardt JONKER,Lions,lions,titlecase,Centre,25.0,2000-04-18,1.8,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Boldwin HANSEN,Lions,lions,titlecase,Winger,24.0,2001-03-26,1.92,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Edwill VAN DER MERWE,Lions,lions,titlecase,Winger,29.0,,1.81,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keagan SMITH,Lions,lions,titlecase,Winger,22.0,2003-05-15,1.75,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rabz MAXWANE,Lions,lions,titlecase,Winger,29.0,1995-08-14,1.81,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Quan HORN,Lions,lions,titlecase,Fullback,24.0,2001-06-27,1.81,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Richard KRIEL,Lions,lions,titlecase,Fullback,24.0,,1.94,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tapiwa MAFURA,Lions,lions,titlecase,Fullback,29.0,,1.75,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dian BLEULER,Sharks,sharks,titlecase,Prop,25.0,1999-08-05,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dian HEUNIS,Sharks,sharks,titlecase,Prop,22.0,2003-05-20,1.85,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Hanro JACOBS,Sharks,sharks,titlecase,Prop,25.0,2000-03-14,1.85,129.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Khwezi MONA,Sharks,sharks,titlecase,Prop,32.0,1992-10-08,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mawande MDANDA,Sharks,sharks,titlecase,Prop,22.0,2003-03-09,1.89,132.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ntuthuko MCHUNU,Sharks,sharks,titlecase,Prop,26.0,1999-04-05,1.88,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ox NCHÉ,Sharks,sharks,titlecase,Prop,29.0,1995-07-23,1.76,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Phatu GANYANE,Sharks,sharks,titlecase,Prop,22.0,2003-01-17,1.85,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruan DREYER,Sharks,sharks,titlecase,Prop,34.0,1990-09-16,1.86,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Trevor NYAKANE,Sharks,sharks,titlecase,Prop,36.0,1989-05-04,1.78,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Vincent KOCH,Sharks,sharks,titlecase,Prop,35.0,1990-03-13,1.85,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bongi MBONAMBI,Sharks,sharks,titlecase,Hooker,34.0,1991-01-07,1.75,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bryce CALVERT,Sharks,sharks,titlecase,Hooker,,,1.8,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan BESTER,Sharks,sharks,titlecase,Hooker,20.0,2004-10-31,1.87,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Fez MBATHA,Sharks,sharks,titlecase,Hooker,25.0,1999-08-02,1.8,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Coetzee LE ROUX,Sharks,sharks,titlecase,Lock,22.0,2003-01-22,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Corné RAHL,Sharks,sharks,titlecase,Lock,23.0,2002-05-27,2.03,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Deon SLABBERT,Sharks,sharks,titlecase,Lock,25.0,2000-05-04,2.0,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eben ETZEBETH,Sharks,sharks,titlecase,Lock,33.0,1991-10-29,2.03,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Emile VAN HEERDEN,Sharks,sharks,titlecase,Lock,24.0,2000-08-08,2.0,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gerbrandt GROBLER,Sharks,sharks,titlecase,Lock,33.0,1992-02-06,2.0,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jason JENKINS,Sharks,sharks,titlecase,Lock,29.0,1995-12-02,2.03,127.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Reniel HUGO,Sharks,sharks,titlecase,Lock,34.0,1990-07-19,1.97,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Thomas DYER,Sharks,sharks,titlecase,Lock,20.0,2004-11-16,1.96,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Batho HLEKANI,Sharks,sharks,titlecase,Back row,20.0,2005-04-05,1.93,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dylan RICHARDSON,Sharks,sharks,titlecase,Back row,26.0,1999-01-15,1.85,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James VENTER,Sharks,sharks,titlecase,Back row,28.0,1996-08-21,1.82,97.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jannes POTGIETER,Sharks,sharks,titlecase,Back row,22.0,2003-05-05,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Manu TSHITUKA,Sharks,sharks,titlecase,Back row,25.0,2000-06-16,1.93,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mèno BARNARD,Sharks,sharks,titlecase,Back row,,,1.93,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nick HATTON,Sharks,sharks,titlecase,Back row,22.0,2003-01-17,1.91,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Phepsi BUTHELEZI,Sharks,sharks,titlecase,Back row,26.0,1999-05-30,1.88,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Siya KOLISI,Sharks,sharks,titlecase,Back row,34.0,1991-06-16,1.89,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tino MAVESERE,Sharks,sharks,titlecase,Back row,26.0,1998-10-17,1.89,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Vincent TSHITUKA,Sharks,sharks,titlecase,Back row,26.0,1998-09-10,1.94,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bradley DAVIDS,Sharks,sharks,titlecase,Scrum-half,22.0,2002-07-30,1.76,79.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Grant WILLIAMS,Sharks,sharks,titlecase,Scrum-half,28.0,1996-07-22,1.74,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jaden HENDRIKSE,Sharks,sharks,titlecase,Scrum-half,25.0,2000-03-23,1.84,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tiaan FOURIE,Sharks,sharks,titlecase,Scrum-half,23.0,2002-04-22,1.73,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tian MEYER,Sharks,sharks,titlecase,Scrum-half,36.0,1988-09-20,1.77,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jean SMITH,Sharks,sharks,titlecase,Fly-half,22.0,2003-04-01,1.81,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jordan HENDRIKSE,Sharks,sharks,titlecase,Fly-half,24.0,2001-06-28,1.88,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lionel CRONJÉ,Sharks,sharks,titlecase,Fly-half,36.0,1989-05-25,1.84,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Siya MASUKU,Sharks,sharks,titlecase,Fly-half,28.0,1996-08-01,1.89,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+André ESTERHUIZEN,Sharks,sharks,titlecase,Centre,31.0,1994-03-30,1.93,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Diego APPOLLIS,Sharks,sharks,titlecase,Centre,24.0,2000-08-27,1.78,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan HOOKER,Sharks,sharks,titlecase,Centre,22.0,2003-01-20,1.93,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Francois VENTER,Sharks,sharks,titlecase,Centre,34.0,1991-04-19,1.85,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jurenzo JULIUS,Sharks,sharks,titlecase,Centre,21.0,2004-05-11,1.78,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Litelihle BESTER,Sharks,sharks,titlecase,Centre,21.0,2004-04-01,1.87,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lukhanyo AM,Sharks,sharks,titlecase,Centre,31.0,1993-11-28,1.88,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eduan KEYTER,Sharks,sharks,titlecase,Winger,29.0,1996-06-13,1.84,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gurshwin WEHR,Sharks,sharks,titlecase,Winger,26.0,1998-09-08,1.85,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Makazole MAPIMPI,Sharks,sharks,titlecase,Winger,34.0,1990-07-26,1.84,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marnus POTGIETER,Sharks,sharks,titlecase,Winger,26.0,1999-06-20,1.88,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Yaw PENXE,Sharks,sharks,titlecase,Winger,28.0,1997-04-03,1.83,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aphelele FASSI,Sharks,sharks,titlecase,Fullback,27.0,1998-01-23,1.9,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Hakeem KUNENE,Sharks,sharks,titlecase,Fullback,22.0,2003-02-03,1.83,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Henry IMMELMAN,Sharks,sharks,titlecase,Fullback,30.0,1995-05-26,1.9,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jaco WILLIAMS,Sharks,sharks,titlecase,Fullback,19.0,2005-08-25,1.75,73.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alec HEPBURN,Scarlets,scarlets,titlecase,Prop,32.0,1993-03-30,1.86,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Archer HOLZ,Scarlets,scarlets,titlecase,Prop,25.0,2000-03-01,1.89,128.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gabe HAWLEY,Scarlets,scarlets,titlecase,Prop,,,1.9,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harri O'CONNOR,Scarlets,scarlets,titlecase,Prop,24.0,2000-10-25,1.82,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Henry THOMAS,Scarlets,scarlets,titlecase,Prop,33.0,1991-10-30,1.88,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kemsley MATHIAS,Scarlets,scarlets,titlecase,Prop,25.0,1999-07-29,1.85,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam WAINWRIGHT,Scarlets,scarlets,titlecase,Prop,27.0,1998-05-07,1.82,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marnus VAN DER MERWE,Scarlets,scarlets,titlecase,Hooker,28.0,1997-02-17,1.86,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ryan ELIAS,Scarlets,scarlets,titlecase,Hooker,30.0,1995-01-07,1.88,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shaun EVANS,Scarlets,scarlets,titlecase,Hooker,28.0,1996-09-14,1.83,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex CRAIG,Scarlets,scarlets,titlecase,Lock,28.0,1997-04-26,1.98,119.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jac PRICE,Scarlets,scarlets,titlecase,Lock,24.0,2000-08-04,1.98,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Max DOUGLAS,Scarlets,scarlets,titlecase,Lock,25.0,2000-01-01,2.01,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Morgan JONES,Scarlets,scarlets,titlecase,Lock,26.0,1999-05-23,2.0,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam LOUSI,Scarlets,scarlets,titlecase,Lock,33.0,1991-07-20,1.98,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Taine PLUMTREE,Scarlets,scarlets,titlecase,Lock,25.0,2000-03-09,1.95,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Vaea FIFITA,Scarlets,scarlets,titlecase,Lock,33.0,1992-06-17,1.96,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben WILLIAMS,Scarlets,scarlets,titlecase,Back row,23.0,2002-04-23,1.88,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan DAVIS,Scarlets,scarlets,titlecase,Back row,26.0,1998-09-17,1.82,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jarrod TAYLOR,Scarlets,scarlets,titlecase,Back row,24.0,2001-02-15,1.88,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh MACLEOD,Scarlets,scarlets,titlecase,Back row,28.0,1996-10-27,1.89,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Archie HUGHES,Scarlets,scarlets,titlecase,Scrum-half,22.0,2003-02-14,1.73,77.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Efan JONES,Scarlets,scarlets,titlecase,Scrum-half,27.0,1997-12-11,1.77,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gareth DAVIES,Scarlets,scarlets,titlecase,Scrum-half,34.0,1990-08-18,1.78,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ioan LLOYD,Scarlets,scarlets,titlecase,Fly-half,24.0,2001-04-05,1.79,86.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam COSTELOW,Scarlets,scarlets,titlecase,Fly-half,24.0,2001-01-10,1.75,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eddie JAMES,Scarlets,scarlets,titlecase,Centre,22.0,2002-08-10,1.93,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ioan NICHOLAS,Scarlets,scarlets,titlecase,Centre,27.0,1998-04-03,1.82,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joe ROBERTS,Scarlets,scarlets,titlecase,Centre,25.0,2000-05-10,1.82,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Johnny WILLIAMS,Scarlets,scarlets,titlecase,Centre,28.0,1996-10-18,1.91,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ellis MEE,Scarlets,scarlets,titlecase,Winger,21.0,2003-10-06,1.93,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Steff EVANS,Scarlets,scarlets,titlecase,Winger,30.0,1994-09-01,1.82,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom ROGERS,Scarlets,scarlets,titlecase,Winger,26.0,1998-12-17,1.85,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Blair MURRAY,Scarlets,scarlets,titlecase,Fullback,23.0,2001-10-09,1.73,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tomi LEWIS,Scarlets,scarlets,titlecase,Fullback,26.0,1999-01-17,1.85,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ali VERMAAK,Stormers,stormers,titlecase,Prop,39.0,1986-04-28,1.78,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Brok HARRIS,Stormers,stormers,titlecase,Prop,40.0,1985-02-22,1.86,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Corné WEILBACH,Stormers,stormers,titlecase,Prop,23.0,2002-02-18,1.85,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Frans MALHERBE,Stormers,stormers,titlecase,Prop,34.0,1991-03-14,1.9,141.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Leon LYONS,Stormers,stormers,titlecase,Prop,26.0,1998-12-02,1.87,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Neethling FOUCHÉ,Stormers,stormers,titlecase,Prop,32.0,1993-01-10,1.89,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sazi SANDI,Stormers,stormers,titlecase,Prop,26.0,1998-07-11,1.81,124.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sti SITHOLE,Stormers,stormers,titlecase,Prop,32.0,1993-03-31,1.8,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Vernon MATONGO,Stormers,stormers,titlecase,Prop,23.0,2002-02-28,1.81,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+André-Hugo VENTER,Stormers,stormers,titlecase,Hooker,23.0,2001-09-10,1.87,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JJ KOTZÉ,Stormers,stormers,titlecase,Hooker,24.0,2000-11-06,1.87,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Joseph DWEBA,Stormers,stormers,titlecase,Hooker,29.0,1995-10-25,1.8,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lukhanyo VOKOZELA,Stormers,stormers,titlecase,Hooker,23.0,2002-02-05,1.75,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Siyabonga NTUBENI,Stormers,stormers,titlecase,Hooker,34.0,1991-02-18,1.74,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben-Jason DIXON,Stormers,stormers,titlecase,Lock,27.0,1998-04-29,1.98,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Connor EVANS,Stormers,stormers,titlecase,Lock,23.0,2002-01-24,1.98,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gary PORTER,Stormers,stormers,titlecase,Lock,28.0,1996-07-22,2.01,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+JD SCHICKERLING,Stormers,stormers,titlecase,Lock,30.0,1995-05-09,2.03,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruben VAN HEERDEN,Stormers,stormers,titlecase,Lock,27.0,1997-10-27,2.0,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Salmaan MOERAT,Stormers,stormers,titlecase,Lock,27.0,1998-03-06,2.0,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+CJ VELLEMAN,Stormers,stormers,titlecase,Back row,30.0,1995-02-24,1.78,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave EWERS,Stormers,stormers,titlecase,Back row,34.0,1990-11-03,1.93,126.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Deon FOURIE,Stormers,stormers,titlecase,Back row,38.0,1986-09-25,1.76,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Evan ROOS,Stormers,stormers,titlecase,Back row,25.0,2000-01-21,1.92,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keke MORABE,Stormers,stormers,titlecase,Back row,24.0,2001-04-21,1.88,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Louw NEL,Stormers,stormers,titlecase,Back row,22.0,2002-08-09,1.9,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marcel THEUNISSEN,Stormers,stormers,titlecase,Back row,26.0,1999-06-09,1.92,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paul DE VILLIERS,Stormers,stormers,titlecase,Back row,22.0,2003-01-13,1.81,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dewaldt DUVENAGE,Stormers,stormers,titlecase,Scrum-half,37.0,1988-05-22,1.75,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Herschel JANTJIES,Stormers,stormers,titlecase,Scrum-half,29.0,1996-04-22,1.6700000000000002,77.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Imad KHAN,Stormers,stormers,titlecase,Scrum-half,21.0,2003-12-02,1.79,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paul DE WET,Stormers,stormers,titlecase,Scrum-half,29.0,1996-03-16,1.76,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stefan UNGERER,Stormers,stormers,titlecase,Scrum-half,31.0,1993-11-23,1.83,93.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Damian WILLEMSE,Stormers,stormers,titlecase,Fly-half,27.0,1998-05-07,1.84,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jean-Luc DU PLESSIS,Stormers,stormers,titlecase,Fly-half,31.0,1994-05-07,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jurie MATTHEE,Stormers,stormers,titlecase,Fly-half,24.0,2000-11-04,1.91,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Manie LIBBOK,Stormers,stormers,titlecase,Fly-half,27.0,1997-07-15,1.84,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sacha MNGOMEZULU,Stormers,stormers,titlecase,Fly-half,23.0,2002-02-22,1.85,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan DU PLESSIS,Stormers,stormers,titlecase,Centre,31.0,1994-02-15,1.93,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jonathan ROCHE,Stormers,stormers,titlecase,Centre,22.0,2003-02-01,1.88,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke BURGER,Stormers,stormers,titlecase,Centre,22.0,2002-08-12,1.88,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ruhan NEL,Stormers,stormers,titlecase,Centre,34.0,1991-05-17,1.91,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Suleiman HARTZENBERG,Stormers,stormers,titlecase,Centre,22.0,2003-05-20,1.87,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Wandisile SIMELANE,Stormers,stormers,titlecase,Centre,27.0,1998-03-21,1.8,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Angelo DAVIDS,Stormers,stormers,titlecase,Winger,26.0,1999-06-01,1.78,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben LOADER,Stormers,stormers,titlecase,Winger,26.0,1998-11-08,1.88,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Courtnall SKOSAN,Stormers,stormers,titlecase,Winger,33.0,1991-07-24,1.83,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Leolin ZAS,Stormers,stormers,titlecase,Winger,29.0,1995-10-20,1.84,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seabelo SENATLA,Stormers,stormers,titlecase,Winger,32.0,1993-02-10,1.79,89.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Warrick GELANT,Stormers,stormers,titlecase,Fullback,30.0,1995-05-20,1.78,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben WARREN,Ospreys,ospreys,titlecase,Prop,25.0,2000-04-02,1.85,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cameron JONES,Ospreys,ospreys,titlecase,Prop,23.0,2001-10-04,1.93,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gareth THOMAS,Ospreys,ospreys,titlecase,Prop,31.0,1993-08-02,1.88,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Garyn PHILLIPS,Ospreys,ospreys,titlecase,Prop,24.0,2001-05-14,1.83,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Math IORWERTH-SCOTT,Ospreys,ospreys,titlecase,Prop,,,,,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhys HENRY,Ospreys,ospreys,titlecase,Prop,26.0,1998-09-08,1.73,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Steff THOMAS,Ospreys,ospreys,titlecase,Prop,28.0,1997-04-22,1.83,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom BOTHA,Ospreys,ospreys,titlecase,Prop,34.0,1990-08-31,1.79,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dewi LAKE,Ospreys,ospreys,titlecase,Hooker,26.0,1999-05-16,1.85,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan LEWIS,Ospreys,ospreys,titlecase,Hooker,31.0,1994-03-28,1.82,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+George MCGUIGAN,Ospreys,ospreys,titlecase,Hooker,32.0,1993-03-30,1.83,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lewis LLOYD,Ospreys,ospreys,titlecase,Hooker,21.0,2003-07-20,1.8,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sam PARRY,Ospreys,ospreys,titlecase,Hooker,33.0,1991-12-17,1.86,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Adam BEARD,Ospreys,ospreys,titlecase,Lock,29.0,1996-01-07,2.03,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Huw SUTTON,Ospreys,ospreys,titlecase,Lock,25.0,1999-11-17,1.99,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James FENDER,Ospreys,ospreys,titlecase,Lock,23.0,2001-08-03,2.04,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James RATTI,Ospreys,ospreys,titlecase,Lock,27.0,1997-10-14,1.96,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lewis JONES,Ospreys,ospreys,titlecase,Lock,22.0,2002-07-19,2.0,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhys DAVIES,Ospreys,ospreys,titlecase,Lock,26.0,1998-11-09,1.97,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rhys THOMAS,Ospreys,ospreys,titlecase,Lock,24.0,2001-02-17,1.94,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will GREATBANKS,Ospreys,ospreys,titlecase,Lock,22.0,2003-01-18,1.98,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will GRIFFITHS,Ospreys,ospreys,titlecase,Lock,26.0,1998-12-25,1.93,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Will SPENCER,Ospreys,ospreys,titlecase,Lock,33.0,1992-05-30,2.01,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harri DEAVES-SMALL,Ospreys,ospreys,titlecase,Back row,24.0,2001-06-13,1.82,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jac MORGAN,Ospreys,ospreys,titlecase,Back row,25.0,2000-01-21,1.82,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Justin TIPURIC,Ospreys,ospreys,titlecase,Back row,35.0,1989-08-06,1.88,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Morgan MORRIS,Ospreys,ospreys,titlecase,Back row,26.0,1998-08-28,1.83,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tristan DAVIES,Ospreys,ospreys,titlecase,Back row,23.0,2001-09-30,1.93,104.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kieran HARDY,Ospreys,ospreys,titlecase,Scrum-half,29.0,1995-11-30,1.84,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke DAVIES,Ospreys,ospreys,titlecase,Scrum-half,23.0,2002-02-26,1.75,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Reuben MORGAN-WILLIAMS,Ospreys,ospreys,titlecase,Scrum-half,27.0,1998-02-03,1.8,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dan EDWARDS,Ospreys,ospreys,titlecase,Fly-half,22.0,2003-05-07,1.78,83.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack WALSH,Ospreys,ospreys,titlecase,Fly-half,25.0,2000-01-11,1.84,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke SCULLY,Ospreys,ospreys,titlecase,Fly-half,25.0,2000-02-28,1.8,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Owen WILLIAMS,Ospreys,ospreys,titlecase,Fly-half,33.0,1992-02-27,1.85,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Evardi BOSHOFF,Ospreys,ospreys,titlecase,Centre,26.0,1998-10-06,1.83,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keiran WILLIAMS,Ospreys,ospreys,titlecase,Centre,27.0,1997-12-04,1.78,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Owen WATKIN,Ospreys,ospreys,titlecase,Centre,28.0,1996-10-12,1.88,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Phil COKANASIGA,Ospreys,ospreys,titlecase,Centre,23.0,2001-07-31,1.83,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom FLORENCE,Ospreys,ospreys,titlecase,Centre,22.0,2003-03-19,1.88,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harri HOUSTON,Ospreys,ospreys,titlecase,Winger,21.0,2003-11-27,1.78,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Keelan GILES,Ospreys,ospreys,titlecase,Winger,27.0,1998-01-29,1.73,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luke MORGAN,Ospreys,ospreys,titlecase,Winger,33.0,1992-05-16,1.75,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ryan CONBEER,Ospreys,ospreys,titlecase,Winger,26.0,1999-02-05,1.77,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Daniel KASENDE,Ospreys,ospreys,titlecase,Fullback,30.0,1995-05-09,1.87,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Iestyn HOPKINS,Ospreys,ospreys,titlecase,Fullback,23.0,2002-04-04,1.73,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Max NAGY,Ospreys,ospreys,titlecase,Fullback,26.0,1999-06-13,1.93,95.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Conor BARTLEY,Munster,munster,titlecase,Prop,,,,,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave KILCOYNE,Munster,munster,titlecase,Prop,36.0,1988-12-14,1.85,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jeremy LOUGHMAN,Munster,munster,titlecase,Prop,29.0,1995-07-22,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+John RYAN,Munster,munster,titlecase,Prop,36.0,1988-08-02,1.85,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Josh WYCHERLEY,Munster,munster,titlecase,Prop,25.0,1999-07-22,1.83,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mark DONNELLY,Munster,munster,titlecase,Prop,24.0,2001-03-14,1.8,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Michael MILNE,Munster,munster,titlecase,Prop,25.0,2000-02-05,1.83,115.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Oli JAGER,Munster,munster,titlecase,Prop,29.0,1995-07-05,1.92,127.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Roman SALANOA,Munster,munster,titlecase,Prop,27.0,1997-10-28,1.83,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stephen ARCHER,Munster,munster,titlecase,Prop,37.0,1988-01-29,1.88,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Diarmuid BARRON,Munster,munster,titlecase,Hooker,26.0,1998-08-06,1.84,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lee BARRON,Munster,munster,titlecase,Hooker,24.0,2001-02-15,1.91,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Niall SCANNELL,Munster,munster,titlecase,Hooker,33.0,1992-04-08,1.85,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Edwin EDOGBO,Munster,munster,titlecase,Lock,22.0,2002-12-21,1.96,122.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Fineen WYCHERLEY,Munster,munster,titlecase,Lock,27.0,1997-12-11,1.96,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jean KLEYN,Munster,munster,titlecase,Lock,31.0,1993-08-26,2.03,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tadhg BEIRNE,Munster,munster,titlecase,Lock,33.0,1992-01-08,1.98,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom AHERN,Munster,munster,titlecase,Lock,25.0,2000-02-22,2.06,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex KENDELLEN,Munster,munster,titlecase,Back row,24.0,2001-03-03,1.88,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Brian GLEESON,Munster,munster,titlecase,Back row,21.0,2004-02-05,1.93,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cian HURLEY,Munster,munster,titlecase,Back row,25.0,2000-04-25,1.96,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gavin COOMBES,Munster,munster,titlecase,Back row,27.0,1997-12-11,1.98,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack DALY,Munster,munster,titlecase,Back row,26.0,1998-08-12,1.83,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack O'DONOGHUE,Munster,munster,titlecase,Back row,31.0,1994-02-08,1.91,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+John HODNETT,Munster,munster,titlecase,Back row,26.0,1999-01-10,1.85,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Peter O'MAHONY,Munster,munster,titlecase,Back row,35.0,1989-09-17,1.91,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Conor MURRAY,Munster,munster,titlecase,Scrum-half,36.0,1989-04-20,1.88,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Craig CASEY,Munster,munster,titlecase,Scrum-half,26.0,1999-04-19,1.65,76.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan COUGHLAN,Munster,munster,titlecase,Scrum-half,23.0,2002-04-13,1.75,81.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paddy PATTERSON,Munster,munster,titlecase,Scrum-half,26.0,1998-11-30,1.75,75.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Billy BURNS,Munster,munster,titlecase,Fly-half,31.0,1994-06-13,1.83,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jack CROWLEY,Munster,munster,titlecase,Fly-half,25.0,2000-01-13,1.85,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tony BUTLER,Munster,munster,titlecase,Fly-half,23.0,2002-04-23,1.78,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alex NANKIVELL,Munster,munster,titlecase,Centre,28.0,1996-10-25,1.88,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rory SCANNELL,Munster,munster,titlecase,Centre,31.0,1993-12-22,1.79,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Seán O'BRIEN,Munster,munster,titlecase,Centre,27.0,1998-05-12,1.87,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Shane DALY,Munster,munster,titlecase,Centre,28.0,1996-12-19,1.91,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom FARRELL,Munster,munster,titlecase,Centre,31.0,1993-10-01,1.9,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Andrew SMITH,Munster,munster,titlecase,Winger,24.0,2000-07-21,1.83,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Calvin NASH,Munster,munster,titlecase,Winger,27.0,1997-08-08,1.8,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Diarmuid KILGALLEN,Munster,munster,titlecase,Winger,25.0,2000-03-08,1.93,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Liam COOMBES,Munster,munster,titlecase,Winger,28.0,1997-05-01,1.91,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mike HALEY,Munster,munster,titlecase,Fullback,31.0,1994-06-28,1.91,94.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Patrick CAMPBELL,Munster,munster,titlecase,Fullback,22.0,2002-07-22,1.78,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Thaakir ABRAHAMS,Munster,munster,titlecase,Fullback,26.0,1999-01-10,1.75,77.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Andy WARWICK,Ulster,ulster,titlecase,Prop,34.0,1991-03-12,1.78,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bryan O'CONNOR,Ulster,ulster,titlecase,Prop,26.0,1998-10-23,1.91,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Callum REID,Ulster,ulster,titlecase,Prop,26.0,1999-01-16,1.83,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Corrie BARRETT,Ulster,ulster,titlecase,Prop,27.0,1998-06-13,1.76,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Eric O'SULLIVAN,Ulster,ulster,titlecase,Prop,29.0,1995-11-30,1.86,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom O'TOOLE,Ulster,ulster,titlecase,Prop,26.0,1998-09-23,1.85,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+John ANDREW,Ulster,ulster,titlecase,Hooker,32.0,1993-05-26,1.8,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rob HERRING,Ulster,ulster,titlecase,Hooker,35.0,1990-04-27,1.85,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tom STEWART,Ulster,ulster,titlecase,Hooker,24.0,2001-01-11,1.83,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alan O'CONNOR,Ulster,ulster,titlecase,Lock,32.0,1992-09-10,1.97,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Cormac IZUCHUKWU,Ulster,ulster,titlecase,Lock,25.0,2000-01-28,2.01,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Harry SHERIDAN,Ulster,ulster,titlecase,Lock,23.0,2001-09-21,1.96,121.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Iain HENDERSON,Ulster,ulster,titlecase,Lock,33.0,1992-02-21,1.98,116.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Kieran TREADWELL,Ulster,ulster,titlecase,Lock,29.0,1995-11-06,1.99,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matthew DALTON,Ulster,ulster,titlecase,Lock,26.0,1998-11-16,1.98,117.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave MCCANN,Ulster,ulster,titlecase,Back row,25.0,2000-06-13,1.93,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Marcus REA,Ulster,ulster,titlecase,Back row,27.0,1997-09-08,1.89,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matty REA,Ulster,ulster,titlecase,Back row,31.0,1993-09-21,1.93,113.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nick TIMONEY,Ulster,ulster,titlecase,Back row,29.0,1995-08-01,1.88,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Reuben CROTHERS,Ulster,ulster,titlecase,Back row,23.0,2002-01-28,1.88,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Sean REFFELL,Ulster,ulster,titlecase,Back row,27.0,1998-04-11,1.8,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Conor MCKEE,Ulster,ulster,titlecase,Scrum-half,24.0,2001-03-20,1.83,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Dave SHANAHAN,Ulster,ulster,titlecase,Scrum-half,32.0,1993-06-20,1.76,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+John COONEY,Ulster,ulster,titlecase,Scrum-half,35.0,1990-05-01,1.78,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Michael MCDONALD,Ulster,ulster,titlecase,Scrum-half,26.0,1999-06-24,1.78,85.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Nathan DOAK,Ulster,ulster,titlecase,Scrum-half,23.0,2001-12-17,1.85,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Aidan MORGAN,Ulster,ulster,titlecase,Fly-half,24.0,2001-06-07,1.72,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jake FLANNERY,Ulster,ulster,titlecase,Fly-half,26.0,1999-06-07,1.83,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben CARSON,Ulster,ulster,titlecase,Centre,23.0,2002-02-24,1.83,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+James HUME,Ulster,ulster,titlecase,Centre,26.0,1998-09-07,1.88,98.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jude POSTLETHWAITE,Ulster,ulster,titlecase,Centre,23.0,2002-04-03,1.93,106.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stewart MOORE,Ulster,ulster,titlecase,Centre,25.0,1999-08-08,1.84,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Stuart MCCLOSKEY,Ulster,ulster,titlecase,Centre,32.0,1992-08-06,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ben MOXHAM,Ulster,ulster,titlecase,Winger,24.0,2001-06-09,1.91,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jacob STOCKDALE,Ulster,ulster,titlecase,Winger,29.0,1996-04-03,1.91,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Robert BALOUCOUNE,Ulster,ulster,titlecase,Winger,27.0,1997-08-19,1.94,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Werner KOK,Ulster,ulster,titlecase,Winger,32.0,1993-01-17,1.8,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Zac WARD,Ulster,ulster,titlecase,Winger,26.0,1998-12-11,1.91,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ethan MCILROY,Ulster,ulster,titlecase,Fullback,24.0,2000-08-10,1.88,90.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Mike LOWRY,Ulster,ulster,titlecase,Fullback,26.0,1998-08-20,1.71,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Danilo FISCHETTI,Zebre,zebre,titlecase,Prop,27.0,1998-01-26,1.81,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Ion NECULAI,Zebre,zebre,titlecase,Prop,24.0,2001-01-25,1.89,135.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Juan PITINARI,Zebre,zebre,titlecase,Prop,30.0,1995-01-18,1.87,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca FRANCESCHETTO,Zebre,zebre,titlecase,Prop,26.0,1999-06-07,1.93,127.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca RIZZOLI,Zebre,zebre,titlecase,Prop,23.0,2002-05-03,1.78,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matteo NOCERA,Zebre,zebre,titlecase,Prop,26.0,1999-01-16,1.94,130.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Muhamed HASA,Zebre,zebre,titlecase,Prop,23.0,2001-09-10,1.83,125.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Paolo BUONFIGLIO,Zebre,zebre,titlecase,Prop,30.0,1995-01-28,1.83,114.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giampietro RIBALDI,Zebre,zebre,titlecase,Hooker,28.0,1997-03-12,1.86,110.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giovanni QUATTRINI,Zebre,zebre,titlecase,Hooker,21.0,2003-09-29,1.79,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca BIGI,Zebre,zebre,titlecase,Hooker,34.0,1991-04-19,1.82,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Tommaso DI BARTOLOMEO,Zebre,zebre,titlecase,Hooker,24.0,2001-01-04,1.8,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Andrea ZAMBONIN,Zebre,zebre,titlecase,Lock,24.0,2000-09-03,2.02,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Francesco RUFFOLO,Zebre,zebre,titlecase,Lock,22.0,2002-10-31,1.98,118.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Leonard KRUMOV,Zebre,zebre,titlecase,Lock,29.0,1996-05-01,1.98,120.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Matteo CANALI,Zebre,zebre,titlecase,Lock,26.0,1998-09-11,1.98,123.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Bautista STAVILE,Zebre,zebre,titlecase,Back row,28.0,1997-02-22,1.83,100.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Davide RUGGERI,Zebre,zebre,titlecase,Back row,26.0,1999-05-07,1.89,109.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giacomo FERRARI,Zebre,zebre,titlecase,Back row,23.0,2002-01-22,1.9,107.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giovanni LICATA,Zebre,zebre,titlecase,Back row,28.0,1997-02-18,1.93,111.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Guido VOLPI,Zebre,zebre,titlecase,Back row,29.0,1995-08-22,1.93,112.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Iacopo BIANCHI,Zebre,zebre,titlecase,Back row,27.0,1998-05-05,1.88,108.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca ANDREANI,Zebre,zebre,titlecase,Back row,24.0,2001-04-19,1.9,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Rusiate NASOVE,Zebre,zebre,titlecase,Back row,29.0,1995-10-27,1.95,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Samuele LOCATELLI,Zebre,zebre,titlecase,Back row,23.0,2001-07-30,1.87,105.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Alessandro FUSCO,Zebre,zebre,titlecase,Scrum-half,25.0,1999-10-28,1.85,91.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Gonzalo GARCIA,Zebre,zebre,titlecase,Scrum-half,26.0,1999-03-05,1.73,78.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Patricio BARONIO,Zebre,zebre,titlecase,Scrum-half,29.0,1996-05-06,1.78,82.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Thomas DOMINGUEZ,Zebre,zebre,titlecase,Scrum-half,25.0,1999-12-18,1.75,79.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Geronimo PRISCIANTELLI,Zebre,zebre,titlecase,Fly-half,25.0,1999-08-23,1.83,87.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giacomo DA RE,Zebre,zebre,titlecase,Fly-half,26.0,1999-03-29,1.8,84.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Giovanni MONTEMAURI,Zebre,zebre,titlecase,Fly-half,24.0,2000-10-24,1.89,92.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Damiano MAZZA,Zebre,zebre,titlecase,Centre,26.0,1999-02-16,1.83,99.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Enrico LUCCHIN,Zebre,zebre,titlecase,Centre,30.0,1995-04-04,1.88,103.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Fetuli PAEA,Zebre,zebre,titlecase,Centre,30.0,1994-08-16,1.9,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Filippo DRAGO,Zebre,zebre,titlecase,Centre,23.0,2001-12-24,1.86,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Luca MORISI,Zebre,zebre,titlecase,Centre,34.0,1991-02-22,1.83,102.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Scott GREGORY,Zebre,zebre,titlecase,Centre,26.0,1999-01-07,1.85,101.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Simone GESI,Zebre,zebre,titlecase,Winger,24.0,2001-05-23,1.83,80.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Jacopo TRULLA,Zebre,zebre,titlecase,Fullback,24.0,2000-07-05,1.83,88.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
+Lorenzo PANI,Zebre,zebre,titlecase,Fullback,22.0,2002-07-04,1.93,96.0,data.scorenetwork.org (rugby_player_profiles_2024-25.csv),2026-07-11
