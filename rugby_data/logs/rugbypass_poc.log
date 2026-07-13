@@ -1,0 +1,25 @@
+Step 1: enumerate candidate match links from team pages
+  [team page] leinster: 15 match links found
+  [team page] toulon: 15 match links found
+  [team page] bordeaux: 15 match links found
+  [team page] munster: 15 match links found
+  [team page] toulouse: 15 match links found
+  [team page] racing-92: 15 match links found
+  [team page] harlequins: 15 match links found
+  [team page] bath: 15 match links found
+  [team page] sale: 15 match links found
+  [team page] northampton-saints: ERROR 404 Client Error: Not Found for url: https://www.rugbypass.com/teams/northampton-saints/
+  [team page] glasgow-warriors: ERROR 404 Client Error: Not Found for url: https://www.rugbypass.com/teams/glasgow-warriors/
+  [team page] stormers: 15 match links found
+  [team page] bristol: 15 match links found
+  [team page] castres: 15 match links found
+Total unique /live/ links found: 82
+
+Step 2: check each candidate's competition + kickoff date via JSON-LD
+
+0 Champions/Challenge Cup matches identified from crawled team pages
+
+Step 3: pulling per-player stats for POC batch of 0 matches
+
+Saved 0 (player, stat) rows -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_player_stats_poc.json
+Saved 0 candidate match records -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_matches_found.json

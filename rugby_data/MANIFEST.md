@@ -379,3 +379,45 @@ Missing-value counts preserved as-is from source (7 rows missing `Age`, 27 missi
 (`processed/score_network_unmapped_teams.csv`) is empty — 0 of 16 clubs unmapped.
 
 No blocks, no gaps. Straightforward pull.
+
+---
+
+## 8. Follow-up pass (2026-07-12) — RugbyPass per-player match stats: partial proof-of-concept
+
+Attempted to rewrite the dead `jebbd/rrugby` R scraper (unmaintained since Jan 2021) in Python
+against the current site, per the request to genuinely test whether this is still gettable.
+`robots.txt` at `rugbypass.com/robots.txt` was checked first — narrow disallow rules that don't
+cover anything touched here, explicitly allows ClaudeBot. Proceeded, 1.5-2s delay per request.
+
+**What's confirmed working, live, right now:** the match-centre "Stats" tab is not a JSON blob
+(no `__NEXT_DATA__`) — it's server-rendered, with per-stat-category data lazily fetched via a
+plain unauthenticated POST (`https://www.rugbypass.com/live/<slug>/?g=<game_id>`, form data
+`action=filter-players-stats&team=0&stat=<stat_id>`) that returns per-player HTML rows, no
+cookies/nonce/auth required. Re-verified directly (not just taking the dev docstring's word for
+it) against a known finished match (Leinster vs Toulon, Champions Cup semi-final, game id
+948486): `completed_tackles` returned 42 real per-player rows correctly attributed to each team
+(James Ryan 16, Caelan Doris 15, Charles Ollivon 15, ...). **The core stat-extraction mechanism
+works.**
+
+**What does NOT work reliably: finding match ids to feed it.** There's no plain results-listing
+endpoint on this site (the competition fixtures page is a Vue app whose season-switch AJAX call
+wasn't fully reverse-engineered — see script docstring for what was tried). The fallback
+enumeration approach (crawl a handful of clubs' team profile pages for `/live/...` links, then
+filter to Champions/Challenge Cup via each match's JSON-LD) is what the script
+(`rugby_data/scripts/fetch_rugbypass_stats.py`) implements, and it worked when exercised
+manually during development — but re-running the script end-to-end just now (2026-07-12)
+enumerated **zero** candidate matches (`raw/rugbypass/rugbypass_matches_found.json` and
+`rugbypass_player_stats_poc.json` are both empty arrays). Most likely cause: it's currently
+off-season for the Champions Cup (final was in May), so club team pages no longer list any
+recent Champions/Challenge Cup `/live/` links among their "last ~10-15 matches" — the
+enumeration method is time-sensitive and not something to rely on for a real backfill as-is.
+
+**Verdict:** genuinely partial. The hard part (extracting stats without auth or a headless
+browser) is solved and verified. The easy-sounding part (getting a reliable list of match ids
+for any given competition/season) is not — it needs either the Vue season-switch call properly
+reverse-engineered, or a different match-discovery source entirely (e.g. cross-referencing
+game ids against EPCR's own now-collected fixture list by date/teams, if RugbyPass ids can be
+predicted or searched some other way). Not scaling this further until match discovery is
+solved — flagging as a distinct follow-on problem rather than pretending this is
+production-ready. `fetch_rugbypass_stats.py` is kept as the documented reference implementation
+of the working stat-extraction call.
