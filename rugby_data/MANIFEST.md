@@ -421,3 +421,50 @@ predicted or searched some other way). Not scaling this further until match disc
 solved — flagging as a distinct follow-on problem rather than pretending this is
 production-ready. `fetch_rugbypass_stats.py` is kept as the documented reference implementation
 of the working stat-extraction call.
+
+---
+
+## 9. Follow-up pass (2026-07-12) — RugbyPass match discovery: solved
+
+Section 8's open problem was finding match ids without depending on the (broken, off-season)
+team-page crawl. Solved via `rugby_data/scripts/rugbypass_match_discovery.py`:
+
+**Discovery method:** `rugbypass.com/robots.txt` points to `sitemapindex.xml` → `sitemap.xml`,
+which lists ~24,400 URLs, ~2,400 of them `/live/<team-a>-vs-<team-b>/` **pairing** pages (one per
+unique matchup ever tracked, not one per game — not time-sensitive the way the team-page crawl
+was). Each pairing's companion `/live/<slug>/head-to-head/` page lists up to its last 5 meetings
+with competition name, teams, score, date, and `?g=<game_id>` link, all in one page (no extra
+per-match request). Candidate pairings were narrowed to the 24 clubs in the most recent EPCR
+Champions Cup season already on file (section 6) mapped to their rugbypass slug tokens (sponsor
+prefixes/long forms differ from a naive slugify — e.g. "Hollywoodbets Sharks" → `sharks`,
+"Stade Rochelais" → `la-rochelle`; overrides documented in the script) — 242 of ~2,400 pairings
+matched both-teams-in-set, each checked individually, nothing assumed from the candidate filter
+alone.
+
+**Result:** 330 unique Champions/Challenge Cup matches discovered (299 Investec Champions Cup,
+31 Challenge Cup), 2016–2026.
+
+**Validation caught something important:** ran a 3-match sample (spanning 2019/2022/2025)
+through the existing `fetch_stat`/`scrape_match` pipeline to confirm real stats come back, not
+just that ids exist. **Game ids come in two formats and only one has stats behind it.** Short
+numeric ids (`943397`, `218104`, ...) return real per-player data as far back as tested (2016
+confirmed reachable via the same id pattern, 2017/2018/2025 directly verified with live stat
+pulls). Long date-encoded ids (`20191215110205`) return zero rows for every stat category — no
+error, just empty — confirmed on two different 2019 matches. Checked across the full 330: **285
+have a short id, 45 have a long id and are concentrated almost entirely in 2019–2020** (29 + 16
+of the 45) — reads like a stats-provider migration gap specific to that window, not a general
+problem with older matches.
+
+**Usable coverage: 285 of 330 discovered matches (86%), continuous 2016–2026** aside from that
+2019–2020 dip. Raw outputs: `raw/rugbypass/sitemap_live_slugs.json` (all ~2,400 pairing slugs,
+reusable for other competitions later without re-fetching the sitemap),
+`raw/rugbypass/rugbypass_champions_cup_matches.json` (the 330 matches, flagged by id length),
+`raw/rugbypass/validation_sample_stats.json` (the 3-match validation pull, 274 stat rows from
+the 2 matches that had a short id — the two long-id matches correctly returned 0).
+
+**Not yet done (deliberately, next-step-not-this-pass):** bulk-pulling per-player stats for all
+285 usable matches (only a 3-match validation sample was pulled, per the original brief's "small
+batch to confirm it works" scope, not a full backfill), and repeating this same discovery method
+for other competitions (Six Nations, URC, Top 14, etc. — the sitemap and head-to-head approach
+should generalize, but the club-slug candidate list would need building per competition, and
+each competition's own id-format-split behavior hasn't been checked).
