@@ -8,6 +8,14 @@ kagglehub openpyxl rugbypy`).
 Scope reminder: rugby **union** only. Rugby league rows encountered in mixed-sport
 sources were filtered out during processing (see `sample_world_rugby_union_odds.csv`).
 
+**Path note (2026-07-13):** `ELOR/` was reorganized after this collection ran. Every
+`ELOR/Datasets/...` path below is historical narrative, accurate as of the 2026-07-11 run —
+the canonical fixtures file is now at `ELOR/data/input/fixtures.csv`, and the four
+backup/superseded snapshots (`rugby_data_github.csv`, `fixtures_api.csv`, `fixtures_backup.csv`,
+`fixtures_pre_github_merge.csv`, `results.csv`) moved to `ELOR/archive/datasets_backups/`.
+`rugby_data/scripts/_team_normalizer.py` and `normalize_matches.py` were updated to the new
+path; this document's prose below is left as-is for the historical record.
+
 ---
 
 ## 0. Existing match-results dataset — profiling (per spec section 3)
@@ -468,3 +476,36 @@ batch to confirm it works" scope, not a full backfill), and repeating this same 
 for other competitions (Six Nations, URC, Top 14, etc. — the sitemap and head-to-head approach
 should generalize, but the club-slug candidate list would need building per competition, and
 each competition's own id-format-split behavior hasn't been checked).
+
+---
+
+## 10. Follow-up pass (2026-07-13) — Champions/Challenge Cup full backfill: complete
+
+Bulk-pulled per-player stats for all 285 usable matches identified in section 9, via
+`rugby_data/scripts/fetch_champions_challenge_cup_stats.py` (checkpointed every 20 matches,
+resumable — needed it: the run was interrupted twice by unrelated session restarts and once by
+transient connection resets, each time resumed cleanly from the checkpoint with zero data loss
+or duplication).
+
+**Result, all 285 accounted for:**
+- **250 matches** returned real per-player stats — 67,175 (player, stat) rows, 1,899 unique
+  players (name-keyed, no stable id — see below).
+- **35 matches** had a short (usable-format) game id but still returned zero stats for every
+  category. This refines section 9's short-id/long-id finding: having a short id is necessary
+  but not sufficient for stats to exist — a further ~14% of the short-id set (35/285) has no
+  stats behind it for reasons not investigated further this pass (could be lower-tier fixtures
+  RugbyPass didn't track player stats for, or another provider-side gap). Logged to
+  `raw/rugbypass/champions_challenge_cup_zero_stat_matches.json` rather than silently dropped.
+- **0 unresolved errors** — 2 matches hit transient connection errors across the run's several
+  resumptions, both succeeded on retry.
+
+Normalized via `rugby_data/scripts/normalize_rugbypass_stats.py` into
+`processed/rugbypass_player_match_stats.csv` (67,175 rows: `player_name, team, stat_name,
+stat_value, match_slug, game_id, competition, date, source, retrieved_at`). Deliberately no
+`player_id` column — RugbyPass's stats widget returns display names only, no stable per-player
+identifier the way rugbypy's `player_registry.csv` has; fabricating one (e.g. hashing
+team+name) would silently collide across seasons/transfers or same-named players, so this is
+explicitly name-keyed only. 62,039 rows are Investec Champions Cup, 5,136 are Challenge Cup.
+`normalize_rugbypass_stats.py` is written to also pick up Six Nations/URC/Top 14/Premiership raw
+files once Task 2 (section 9's "not yet done") produces them, concatenating each competition's
+own raw JSON in automatically.
