@@ -1,0 +1,9 @@
+[
+  {
+    "game_id": "948530",
+    "slug": "bath-vs-exeter-chiefs",
+    "date_iso": "2026-01-03",
+    "reason": "HTTPSConnectionPool(host='www.rugbypass.com', port=443): Max retries exceeded with url: /live/bath-vs-exeter-chiefs/?g=948530 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))",
+    "checked_at": "2026-07-16"
+  }
+]

@@ -7,7 +7,7 @@ import re
 import pandas as pd
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-CANON_PATH = os.path.join(ROOT, "ELOR", "Datasets", "fixtures.csv")
+CANON_PATH = os.path.join(ROOT, "ELOR", "data", "input", "fixtures.csv")
 
 MANUAL_ALIASES = {
     "United States": "USA",

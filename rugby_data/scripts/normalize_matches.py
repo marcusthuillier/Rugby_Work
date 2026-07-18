@@ -2,7 +2,7 @@
 normalize_matches.py
 Section 3 of the rugby data collection spec.
 
-Loads the canonical match-results dataset (ELOR/Datasets/fixtures.csv),
+Loads the canonical match-results dataset (ELOR/data/input/fixtures.csv),
 profiles it, builds a team-name mapping table across every new source, and
 produces:
   - rugby_data/processed/team_name_map.csv
@@ -10,7 +10,7 @@ produces:
     deduplicated match records conformed to the canonical schema)
   - rugby_data/processed/data_conflicts.csv       (score/date disagreements)
 
-Canonical schema (ELOR/Datasets/fixtures.csv): Year,Home_Team,Home_Score,Away_Score,Away_Team,Date
+Canonical schema (ELOR/data/input/fixtures.csv): Year,Home_Team,Home_Score,Away_Score,Away_Team,Date
   Date format: M/D/YYYY, no zero-padding (e.g. "7/4/2026").
 """
 import os
@@ -20,7 +20,7 @@ import pandas as pd
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 RUGBY_DATA = os.path.join(ROOT, "rugby_data")
-CANON_PATH = os.path.join(ROOT, "ELOR", "Datasets", "fixtures.csv")
+CANON_PATH = os.path.join(ROOT, "ELOR", "data", "input", "fixtures.csv")
 PROCESSED = os.path.join(RUGBY_DATA, "processed")
 RETRIEVED_AT = datetime.date.today().isoformat()
 

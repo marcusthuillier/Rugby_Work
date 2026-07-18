@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "bordeaux-vs-montpellier",
+    "game_id": "947997",
+    "competition": "Top 14",
+    "home_team": "Montpellier",
+    "away_team": "Bordeaux",
+    "home_score": 28,
+    "away_score": 24,
+    "date_text": "29 Nov 25",
+    "date_iso": "2025-11-29",
+    "checked_at": "2026-07-17"
+  },
+  {
+    "slug": "clermont-vs-stade-francais",
+    "game_id": "947994",
+    "competition": "Top 14",
+    "home_team": "Clermont",
+    "away_team": "Stade Francais",
+    "home_score": 36,
+    "away_score": 32,
+    "date_text": "29 Nov 25",
+    "date_iso": "2025-11-29",
+    "checked_at": "2026-07-17"
+  },
+  {
+    "slug": "racing-92-vs-toulouse",
+    "game_id": "948000",
+    "competition": "Top 14",
+    "home_team": "Toulouse",
+    "away_team": "Racing 92",
+    "home_score": 48,
+    "away_score": 24,
+    "date_text": "29 Nov 25",
+    "date_iso": "2025-11-29",
+    "checked_at": "2026-07-18"
+  }
+]

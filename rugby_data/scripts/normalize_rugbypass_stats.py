@@ -8,9 +8,11 @@ Input: raw/rugbypass/champions_challenge_cup_player_stats.json (a flat list
 of {player_name, team, stat_name, stat_value, match_slug, game_id,
 competition, date_iso, home_team, away_team, source, retrieved_at} dicts --
 see fetch_champions_challenge_cup_stats.py). Later competitions (Six
-Nations, URC, Top 14, Premiership -- Task 2) append their own raw JSON files
-in the same shape and are concatenated in here too, each still carrying its
-own `competition` value so provenance stays intact.
+Nations, Rugby Championship, URC, Rugby World Cup, Top 14, Premiership --
+Task 2, scope expanded 2026-07-12 to add Rugby Championship/Rugby World Cup)
+append their own raw JSON files in the same shape and are concatenated in
+here too, each still carrying its own `competition` value so provenance
+stays intact.
 
 Output columns: player_name, team, stat_name, stat_value, match_slug,
 game_id, competition, date, source, retrieved_at. Deliberately no
@@ -35,7 +37,9 @@ PROCESSED_DIR = os.path.join(ROOT, "rugby_data", "processed")
 RAW_STAT_FILES = [
     "champions_challenge_cup_player_stats.json",
     "six_nations_player_stats.json",
+    "rugby_championship_player_stats.json",
     "urc_player_stats.json",
+    "rugby_world_cup_player_stats.json",
     "top14_player_stats.json",
     "premiership_player_stats.json",
 ]

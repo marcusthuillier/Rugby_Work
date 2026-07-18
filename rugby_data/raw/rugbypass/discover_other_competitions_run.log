@@ -1,0 +1,493 @@
+
+=== Discovering: six_nations ===
+[six_nations] season=None candidate teams=6 mapped=6 unmapped=0 []
+15 candidate pairings to check (both teams in the 6-club candidate set)
+  [1/15] england-vs-france: 5 meetings, 5 match competition keyword(s)
+  [2/15] england-vs-ireland: 5 meetings, 4 match competition keyword(s)
+  [3/15] england-vs-italy: 5 meetings, 5 match competition keyword(s)
+  [4/15] england-vs-scotland: 5 meetings, 5 match competition keyword(s)
+  [5/15] england-vs-wales: 5 meetings, 3 match competition keyword(s)
+  [6/15] france-vs-ireland: 5 meetings, 5 match competition keyword(s)
+  [7/15] france-vs-italy: 5 meetings, 4 match competition keyword(s)
+  [8/15] france-vs-scotland: 5 meetings, 3 match competition keyword(s)
+  [9/15] france-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [10/15] ireland-vs-italy: 5 meetings, 4 match competition keyword(s)
+  [11/15] ireland-vs-scotland: 5 meetings, 4 match competition keyword(s)
+  [12/15] ireland-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [13/15] italy-vs-scotland: 5 meetings, 4 match competition keyword(s)
+  [14/15] italy-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [15/15] scotland-vs-wales: 5 meetings, 5 match competition keyword(s)
+
+66 unique matches discovered across 15 candidate pairings
+[six_nations] saved 66 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_six_nations_matches.json
+[six_nations] by competition: {'Six Nations': 66}
+[six_nations] game_id length distribution: {6: 66}
+{
+  "competition_key": "six_nations",
+  "total_matches": 66,
+  "short_id_count": 66,
+  "long_id_count": 0,
+  "short_sample_result": [
+    {
+      "game_id": "947118",
+      "slug": "england-vs-france",
+      "rows": 42
+    },
+    {
+      "game_id": "941793",
+      "slug": "england-vs-france",
+      "rows": 40
+    }
+  ],
+  "long_sample_result": []
+}
+
+=== Discovering: rugby_championship ===
+[rugby_championship] season=None candidate teams=4 mapped=4 unmapped=0 []
+6 candidate pairings to check (both teams in the 4-club candidate set)
+  [1/6] argentina-vs-australia: 5 meetings, 5 match competition keyword(s)
+  [2/6] argentina-vs-new-zealand: 5 meetings, 4 match competition keyword(s)
+  [3/6] argentina-vs-south-africa: 5 meetings, 4 match competition keyword(s)
+  [4/6] australia-vs-new-zealand: 5 meetings, 4 match competition keyword(s)
+  [5/6] australia-vs-south-africa: 5 meetings, 5 match competition keyword(s)
+  [6/6] new-zealand-vs-south-africa: 5 meetings, 4 match competition keyword(s)
+
+26 unique matches discovered across 6 candidate pairings
+[rugby_championship] saved 26 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_rugby_championship_matches.json
+[rugby_championship] by competition: {'Rugby Championship': 26}
+[rugby_championship] game_id length distribution: {6: 26}
+{
+  "competition_key": "rugby_championship",
+  "total_matches": 26,
+  "short_id_count": 26,
+  "long_id_count": 0,
+  "short_sample_result": [
+    {
+      "game_id": "945412",
+      "slug": "argentina-vs-australia",
+      "rows": 46
+    },
+    {
+      "game_id": "945411",
+      "slug": "argentina-vs-australia",
+      "rows": 44
+    }
+  ],
+  "long_sample_result": []
+}
+
+=== Discovering: urc ===
+[urc] season=None candidate teams=16 mapped=16 unmapped=0 []
+122 candidate pairings to check (both teams in the 16-club candidate set)
+  [1/122] benetton-vs-bulls: 5 meetings, 5 match competition keyword(s)
+  [2/122] benetton-vs-cardiff-blues: 5 meetings, 3 match competition keyword(s)
+  [3/122] benetton-vs-connacht: 5 meetings, 3 match competition keyword(s)
+  [4/122] benetton-vs-edinburgh: 5 meetings, 5 match competition keyword(s)
+  [5/122] benetton-vs-glasgow: 5 meetings, 5 match competition keyword(s)
+  [6/122] benetton-vs-gwent-dragons: 5 meetings, 4 match competition keyword(s)
+  [7/122] benetton-vs-leinster: 5 meetings, 5 match competition keyword(s)
+  [8/122] benetton-vs-lions: 5 meetings, 3 match competition keyword(s)
+  [9/122] benetton-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [10/122] benetton-vs-ospreys: 5 meetings, 4 match competition keyword(s)
+  [11/122] benetton-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [12/122] benetton-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [13/122] benetton-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [14/122] benetton-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [15/122] benetton-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [16/122] bulls-vs-cardiff-blues: 5 meetings, 5 match competition keyword(s)
+  [17/122] bulls-vs-connacht: 5 meetings, 5 match competition keyword(s)
+  [18/122] bulls-vs-edinburgh: 5 meetings, 4 match competition keyword(s)
+  [19/122] bulls-vs-glasgow: 5 meetings, 4 match competition keyword(s)
+  [20/122] bulls-vs-gwent-dragons: 5 meetings, 5 match competition keyword(s)
+  [21/122] bulls-vs-leinster: 5 meetings, 5 match competition keyword(s)
+  [22/122] bulls-vs-lions: 5 meetings, 5 match competition keyword(s)
+  [23/122] bulls-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [24/122] bulls-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [25/122] bulls-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [26/122] bulls-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [27/122] bulls-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [28/122] bulls-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [29/122] bulls-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [30/122] cardiff-blues-vs-connacht: 5 meetings, 3 match competition keyword(s)
+  [31/122] cardiff-blues-vs-edinburgh: 5 meetings, 5 match competition keyword(s)
+  [32/122] cardiff-blues-vs-glasgow: 5 meetings, 5 match competition keyword(s)
+  [33/122] cardiff-blues-vs-gwent-dragons: 5 meetings, 5 match competition keyword(s)
+  [34/122] cardiff-blues-vs-leinster: 5 meetings, 5 match competition keyword(s)
+  [35/122] cardiff-blues-vs-lions: 5 meetings, 5 match competition keyword(s)
+  [36/122] cardiff-blues-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [37/122] cardiff-blues-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [38/122] cardiff-blues-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [39/122] cardiff-blues-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [40/122] cardiff-blues-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [41/122] cardiff-blues-vs-ulster: 5 meetings, 4 match competition keyword(s)
+  [42/122] cardiff-blues-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [43/122] connacht-vs-edinburgh: 5 meetings, 5 match competition keyword(s)
+  [44/122] connacht-vs-glasgow: 5 meetings, 5 match competition keyword(s)
+  [45/122] connacht-vs-gwent-dragons: 5 meetings, 5 match competition keyword(s)
+  [46/122] connacht-vs-leinster: 5 meetings, 5 match competition keyword(s)
+  [47/122] connacht-vs-lions: 5 meetings, 5 match competition keyword(s)
+  [48/122] connacht-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [49/122] connacht-vs-ospreys: 5 meetings, 4 match competition keyword(s)
+  [50/122] connacht-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [51/122] connacht-vs-sharks: 5 meetings, 4 match competition keyword(s)
+  [52/122] connacht-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [53/122] connacht-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [54/122] connacht-vs-zebre: 5 meetings, 4 match competition keyword(s)
+  [55/122] edinburgh-vs-glasgow: 5 meetings, 5 match competition keyword(s)
+  [56/122] edinburgh-vs-gwent-dragons: 4 meetings, 4 match competition keyword(s)
+  [57/122] edinburgh-vs-leinster: 5 meetings, 4 match competition keyword(s)
+  [58/122] edinburgh-vs-lions: 5 meetings, 4 match competition keyword(s)
+  [59/122] edinburgh-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [60/122] edinburgh-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [61/122] edinburgh-vs-scarlets: 5 meetings, 4 match competition keyword(s)
+  [62/122] edinburgh-vs-sharks: 5 meetings, 4 match competition keyword(s)
+  [63/122] edinburgh-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [64/122] edinburgh-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [65/122] edinburgh-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [66/122] glasgow-vs-gwent-dragons: 5 meetings, 4 match competition keyword(s)
+  [67/122] glasgow-vs-leinster: 5 meetings, 4 match competition keyword(s)
+  [68/122] glasgow-vs-lions: 5 meetings, 4 match competition keyword(s)
+  [69/122] glasgow-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [70/122] glasgow-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [71/122] glasgow-vs-scarlets: 5 meetings, 4 match competition keyword(s)
+  [72/122] glasgow-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [73/122] glasgow-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [74/122] glasgow-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [75/122] glasgow-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [76/122] gwent-dragons-vs-edinburgh: 5 meetings, 5 match competition keyword(s)
+  [77/122] gwent-dragons-vs-glasgow: 5 meetings, 4 match competition keyword(s)
+  [78/122] gwent-dragons-vs-leinster: 5 meetings, 5 match competition keyword(s)
+  [79/122] gwent-dragons-vs-lions: 5 meetings, 3 match competition keyword(s)
+  [80/122] gwent-dragons-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [81/122] gwent-dragons-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [82/122] gwent-dragons-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [83/122] gwent-dragons-vs-sharks: 5 meetings, 4 match competition keyword(s)
+  [84/122] gwent-dragons-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [85/122] gwent-dragons-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [86/122] gwent-dragons-vs-zebre: 5 meetings, 3 match competition keyword(s)
+  [87/122] leinster-vs-lions: 5 meetings, 5 match competition keyword(s)
+  [88/122] leinster-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [89/122] leinster-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [90/122] leinster-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [91/122] leinster-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [92/122] leinster-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [93/122] leinster-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [94/122] leinster-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [95/122] lions-vs-munster: 5 meetings, 5 match competition keyword(s)
+  [96/122] lions-vs-ospreys: 5 meetings, 3 match competition keyword(s)
+  [97/122] lions-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [98/122] lions-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [99/122] lions-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [100/122] lions-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [101/122] lions-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [102/122] munster-vs-ospreys: 5 meetings, 5 match competition keyword(s)
+  [103/122] munster-vs-scarlets: 5 meetings, 5 match competition keyword(s)
+  [104/122] munster-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [105/122] munster-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [106/122] munster-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [107/122] munster-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [108/122] ospreys-vs-scarlets: 5 meetings, 4 match competition keyword(s)
+  [109/122] ospreys-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [110/122] ospreys-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [111/122] ospreys-vs-ulster: 5 meetings, 4 match competition keyword(s)
+  [112/122] ospreys-vs-zebre: 5 meetings, 4 match competition keyword(s)
+  [113/122] scarlets-vs-sharks: 5 meetings, 5 match competition keyword(s)
+  [114/122] scarlets-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [115/122] scarlets-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [116/122] scarlets-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [117/122] sharks-vs-stormers: 5 meetings, 5 match competition keyword(s)
+  [118/122] sharks-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [119/122] sharks-vs-zebre: 5 meetings, 4 match competition keyword(s)
+  [120/122] stormers-vs-ulster: 5 meetings, 5 match competition keyword(s)
+  [121/122] stormers-vs-zebre: 5 meetings, 5 match competition keyword(s)
+  [122/122] ulster-vs-zebre: 5 meetings, 5 match competition keyword(s)
+
+565 unique matches discovered across 122 candidate pairings
+[urc] saved 565 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_urc_matches.json
+[urc] by competition: {'United Rugby Championship': 565}
+[urc] game_id length distribution: {6: 534, 14: 31}
+{
+  "competition_key": "urc",
+  "total_matches": 565,
+  "short_id_count": 534,
+  "long_id_count": 31,
+  "short_sample_result": [
+    {
+      "game_id": "947268",
+      "slug": "benetton-vs-bulls",
+      "rows": 41
+    },
+    {
+      "game_id": "942267",
+      "slug": "benetton-vs-bulls",
+      "rows": 41
+    }
+  ],
+  "long_sample_result": [
+    {
+      "game_id": "20220326138310",
+      "slug": "benetton-vs-munster",
+      "rows": 0
+    },
+    {
+      "game_id": "20211022138312",
+      "slug": "benetton-vs-scarlets",
+      "rows": 0
+    }
+  ]
+}
+
+=== Discovering: rugby_world_cup ===
+[rugby_world_cup] season=None candidate teams=10 mapped=10 unmapped=0 []
+45 candidate pairings to check (both teams in the 10-club candidate set)
+  [2/45] argentina-vs-england: 5 meetings, 2 match competition keyword(s)
+  [3/45] argentina-vs-france: 5 meetings, 1 match competition keyword(s)
+  [6/45] argentina-vs-new-zealand: 5 meetings, 1 match competition keyword(s)
+  [9/45] argentina-vs-wales: 5 meetings, 1 match competition keyword(s)
+  [17/45] australia-vs-wales: 5 meetings, 1 match competition keyword(s)
+  [23/45] england-vs-south-africa: 5 meetings, 1 match competition keyword(s)
+  [26/45] france-vs-italy: 5 meetings, 1 match competition keyword(s)
+  [29/45] france-vs-south-africa: 5 meetings, 1 match competition keyword(s)
+  [32/45] ireland-vs-new-zealand: 5 meetings, 1 match competition keyword(s)
+  [33/45] ireland-vs-scotland: 5 meetings, 1 match competition keyword(s)
+  [34/45] ireland-vs-south-africa: 5 meetings, 1 match competition keyword(s)
+  [36/45] italy-vs-new-zealand: 5 meetings, 1 match competition keyword(s)
+  [38/45] italy-vs-south-africa: 5 meetings, 1 match competition keyword(s)
+  [41/45] new-zealand-vs-south-africa: 5 meetings, 1 match competition keyword(s)
+  [42/45] new-zealand-vs-wales: 5 meetings, 1 match competition keyword(s)
+  [43/45] scotland-vs-south-africa: 4 meetings, 1 match competition keyword(s)
+
+17 unique matches discovered across 45 candidate pairings
+[rugby_world_cup] saved 17 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_rugby_world_cup_matches.json
+[rugby_world_cup] by competition: {'Rugby World Cup': 17}
+[rugby_world_cup] game_id length distribution: {6: 14, 14: 3}
+{
+  "competition_key": "rugby_world_cup",
+  "total_matches": 17,
+  "short_id_count": 14,
+  "long_id_count": 3,
+  "short_sample_result": [
+    {
+      "game_id": "102347",
+      "slug": "argentina-vs-england",
+      "rows": 43
+    },
+    {
+      "game_id": "102305",
+      "slug": "argentina-vs-england",
+      "rows": 41
+    }
+  ],
+  "long_sample_result": [
+    {
+      "game_id": "20190921111806",
+      "slug": "argentina-vs-france",
+      "rows": 0
+    },
+    {
+      "game_id": "20191004111815",
+      "slug": "italy-vs-south-africa",
+      "rows": 0
+    }
+  ]
+}
+
+=== Discovering: top14 ===
+[top14] season=2024-2025 candidate teams=14 mapped=14 unmapped=0 []
+97 candidate pairings to check (both teams in the 14-club candidate set)
+  [1/97] bayonne-vs-bordeaux: 5 meetings, 5 match competition keyword(s)
+  [2/97] bayonne-vs-castres: 5 meetings, 5 match competition keyword(s)
+  [3/97] bayonne-vs-clermont: 5 meetings, 5 match competition keyword(s)
+  [4/97] bayonne-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [5/97] bayonne-vs-lyon: 5 meetings, 5 match competition keyword(s)
+  [6/97] bayonne-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [7/97] bayonne-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [8/97] bayonne-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [9/97] bayonne-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [10/97] bayonne-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [11/97] bayonne-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [12/97] bayonne-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [13/97] bayonne-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [14/97] bordeaux-vs-castres: 5 meetings, 5 match competition keyword(s)
+  [15/97] bordeaux-vs-clermont: 5 meetings, 5 match competition keyword(s)
+  [16/97] bordeaux-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [17/97] bordeaux-vs-lyon: 5 meetings, 5 match competition keyword(s)
+  [18/97] bordeaux-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [19/97] bordeaux-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [20/97] bordeaux-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [21/97] bordeaux-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [22/97] bordeaux-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [23/97] bordeaux-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [24/97] bordeaux-vs-toulouse: 5 meetings, 3 match competition keyword(s)
+  [25/97] bordeaux-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [26/97] castres-vs-clermont: 5 meetings, 5 match competition keyword(s)
+  [27/97] castres-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [28/97] castres-vs-lyon: 5 meetings, 5 match competition keyword(s)
+  [29/97] castres-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [30/97] castres-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [31/97] castres-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [32/97] castres-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [33/97] castres-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [34/97] castres-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [35/97] castres-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [36/97] castres-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [37/97] clermont-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [38/97] clermont-vs-lyon: 5 meetings, 5 match competition keyword(s)
+  [39/97] clermont-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [40/97] clermont-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [41/97] clermont-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [42/97] clermont-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [43/97] clermont-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [44/97] clermont-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [45/97] clermont-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [46/97] clermont-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [47/97] la-rochelle-vs-lyon: 5 meetings, 5 match competition keyword(s)
+  [48/97] la-rochelle-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [49/97] la-rochelle-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [50/97] la-rochelle-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [51/97] la-rochelle-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [52/97] la-rochelle-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [53/97] la-rochelle-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [54/97] la-rochelle-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [55/97] la-rochelle-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [56/97] lyon-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [57/97] lyon-vs-montpellier: 5 meetings, 5 match competition keyword(s)
+  [58/97] lyon-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [59/97] lyon-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [60/97] lyon-vs-racing-92: 5 meetings, 4 match competition keyword(s)
+  [61/97] lyon-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [62/97] lyon-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [63/97] lyon-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [64/97] lyon-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [65/97] montpellier-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [66/97] montpellier-vs-pau: 5 meetings, 5 match competition keyword(s)
+  [67/97] montpellier-vs-perpignan: 5 meetings, 4 match competition keyword(s)
+  [68/97] montpellier-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [69/97] montpellier-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [70/97] montpellier-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [71/97] montpellier-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [72/97] montpellier-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [73/97] pau-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [74/97] pau-vs-perpignan: 5 meetings, 5 match competition keyword(s)
+  [75/97] pau-vs-racing-92: 5 meetings, 5 match competition keyword(s)
+  [76/97] pau-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [77/97] pau-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [78/97] pau-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [79/97] pau-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [80/97] perpignan-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [81/97] perpignan-vs-racing-92: 5 meetings, 4 match competition keyword(s)
+  [82/97] perpignan-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [83/97] perpignan-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [84/97] perpignan-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [85/97] perpignan-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [86/97] racing-92-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [87/97] racing-92-vs-stade-francais: 5 meetings, 5 match competition keyword(s)
+  [88/97] racing-92-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [89/97] racing-92-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [90/97] racing-92-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [91/97] stade-francais-vs-la-rochelle: 5 meetings, 5 match competition keyword(s)
+  [92/97] stade-francais-vs-toulon: 5 meetings, 5 match competition keyword(s)
+  [93/97] stade-francais-vs-toulouse: 5 meetings, 5 match competition keyword(s)
+  [94/97] stade-francais-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [95/97] toulon-vs-toulouse: 5 meetings, 4 match competition keyword(s)
+  [96/97] toulon-vs-vannes: 2 meetings, 2 match competition keyword(s)
+  [97/97] toulouse-vs-vannes: 2 meetings, 2 match competition keyword(s)
+
+412 unique matches discovered across 97 candidate pairings
+[top14] saved 412 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_top14_matches.json
+[top14] by competition: {'Top 14': 412}
+[top14] game_id length distribution: {6: 412}
+{
+  "competition_key": "top14",
+  "total_matches": 412,
+  "short_id_count": 412,
+  "long_id_count": 0,
+  "short_sample_result": [
+    {
+      "game_id": "948079",
+      "slug": "bayonne-vs-bordeaux",
+      "rows": 42
+    },
+    {
+      "game_id": "947978",
+      "slug": "bayonne-vs-bordeaux",
+      "rows": 45
+    }
+  ],
+  "long_sample_result": []
+}
+
+=== Discovering: premiership ===
+[premiership] season=2024-2025 candidate teams=10 mapped=10 unmapped=0 []
+45 candidate pairings to check (both teams in the 10-club candidate set)
+  [1/45] bath-vs-bristol: 5 meetings, 5 match competition keyword(s)
+  [2/45] bath-vs-exeter-chiefs: 5 meetings, 5 match competition keyword(s)
+  [3/45] bath-vs-gloucester: 5 meetings, 4 match competition keyword(s)
+  [4/45] bath-vs-harlequins: 5 meetings, 5 match competition keyword(s)
+  [5/45] bath-vs-leicester: 5 meetings, 5 match competition keyword(s)
+  [6/45] bath-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [7/45] bath-vs-northampton: 5 meetings, 4 match competition keyword(s)
+  [8/45] bath-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [9/45] bath-vs-saracens: 5 meetings, 4 match competition keyword(s)
+  [10/45] bristol-vs-exeter-chiefs: 5 meetings, 5 match competition keyword(s)
+  [11/45] bristol-vs-gloucester: 5 meetings, 5 match competition keyword(s)
+  [12/45] bristol-vs-harlequins: 5 meetings, 5 match competition keyword(s)
+  [13/45] bristol-vs-leicester: 5 meetings, 5 match competition keyword(s)
+  [14/45] bristol-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [15/45] bristol-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [16/45] bristol-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [17/45] bristol-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [18/45] exeter-chiefs-vs-gloucester: 5 meetings, 5 match competition keyword(s)
+  [19/45] exeter-chiefs-vs-harlequins: 5 meetings, 5 match competition keyword(s)
+  [20/45] exeter-chiefs-vs-leicester: 5 meetings, 5 match competition keyword(s)
+  [21/45] exeter-chiefs-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [22/45] exeter-chiefs-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [23/45] exeter-chiefs-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [24/45] exeter-chiefs-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [25/45] gloucester-vs-harlequins: 5 meetings, 5 match competition keyword(s)
+  [26/45] gloucester-vs-leicester: 5 meetings, 5 match competition keyword(s)
+  [27/45] gloucester-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [28/45] gloucester-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [29/45] gloucester-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [30/45] gloucester-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [31/45] harlequins-vs-leicester: 5 meetings, 5 match competition keyword(s)
+  [32/45] harlequins-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [33/45] harlequins-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [34/45] harlequins-vs-sale: 5 meetings, 4 match competition keyword(s)
+  [35/45] harlequins-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [36/45] leicester-vs-newcastle: 5 meetings, 5 match competition keyword(s)
+  [37/45] leicester-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [38/45] leicester-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [39/45] leicester-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [40/45] newcastle-vs-northampton: 5 meetings, 5 match competition keyword(s)
+  [41/45] newcastle-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [42/45] newcastle-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [43/45] northampton-vs-sale: 5 meetings, 5 match competition keyword(s)
+  [44/45] northampton-vs-saracens: 5 meetings, 5 match competition keyword(s)
+  [45/45] sale-vs-saracens: 5 meetings, 5 match competition keyword(s)
+
+221 unique matches discovered across 45 candidate pairings
+[premiership] saved 221 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_premiership_matches.json
+[premiership] by competition: {'Gallagher Premiership': 221}
+[premiership] game_id length distribution: {6: 221}
+{
+  "competition_key": "premiership",
+  "total_matches": 221,
+  "short_id_count": 221,
+  "long_id_count": 0,
+  "short_sample_result": [
+    {
+      "game_id": "948568",
+      "slug": "bath-vs-bristol",
+      "rows": 41
+    },
+    {
+      "game_id": "948511",
+      "slug": "bath-vs-bristol",
+      "rows": 37
+    }
+  ],
+  "long_sample_result": []
+}
+
+Saved discovery summary -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\other_competitions_discovery_summary.json

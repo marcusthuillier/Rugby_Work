@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "argentina-vs-england",
+    "game_id": "102347",
+    "competition": "Rugby World Cup",
+    "home_team": "Argentina",
+    "away_team": "England",
+    "home_score": 23,
+    "away_score": 26,
+    "date_text": "27 Oct 23",
+    "date_iso": "2023-10-27"
+  },
+  {
+    "slug": "argentina-vs-england",
+    "game_id": "102305",
+    "competition": "Rugby World Cup",
+    "home_team": "England",
+    "away_team": "Argentina",
+    "home_score": 27,
+    "away_score": 10,
+    "date_text": "09 Sep 23",
+    "date_iso": "2023-09-09"
+  },
+  {
+    "slug": "argentina-vs-france",
+    "game_id": "20190921111806",
+    "competition": "Rugby World Cup",
+    "home_team": "France",
+    "away_team": "Argentina",
+    "home_score": 23,
+    "away_score": 21,
+    "date_text": "21 Sep 19",
+    "date_iso": "2019-09-21"
+  },
+  {
+    "slug": "argentina-vs-new-zealand",
+    "game_id": "102345",
+    "competition": "Rugby World Cup",
+    "home_team": "Argentina",
+    "away_team": "New Zealand",
+    "home_score": 6,
+    "away_score": 44,
+    "date_text": "20 Oct 23",
+    "date_iso": "2023-10-20"
+  },
+  {
+    "slug": "argentina-vs-wales",
+    "game_id": "102341",
+    "competition": "Rugby World Cup",
+    "home_team": "Wales",
+    "away_team": "Argentina",
+    "home_score": 17,
+    "away_score": 29,
+    "date_text": "14 Oct 23",
+    "date_iso": "2023-10-14"
+  },
+  {
+    "slug": "australia-vs-wales",
+    "game_id": "102324",
+    "competition": "Rugby World Cup",
+    "home_team": "Wales",
+    "away_team": "Australia",
+    "home_score": 40,
+    "away_score": 6,
+    "date_text": "24 Sep 23",
+    "date_iso": "2023-09-24"
+  },
+  {
+    "slug": "england-vs-south-africa",
+    "game_id": "102346",
+    "competition": "Rugby World Cup",
+    "home_team": "England",
+    "away_team": "South Africa",
+    "home_score": 15,
+    "away_score": 16,
+    "date_text": "21 Oct 23",
+    "date_iso": "2023-10-21"
+  },
+  {
+    "slug": "france-vs-italy",
+    "game_id": "102334",
+    "competition": "Rugby World Cup",
+    "home_team": "France",
+    "away_team": "Italy",
+    "home_score": 60,
+    "away_score": 7,
+    "date_text": "06 Oct 23",
+    "date_iso": "2023-10-06"
+  },
+  {
+    "slug": "france-vs-south-africa",
+    "game_id": "102344",
+    "competition": "Rugby World Cup",
+    "home_team": "France",
+    "away_team": "South Africa",
+    "home_score": 28,
+    "away_score": 29,
+    "date_text": "15 Oct 23",
+    "date_iso": "2023-10-15"
+  },
+  {
+    "slug": "ireland-vs-new-zealand",
+    "game_id": "102342",
+    "competition": "Rugby World Cup",
+    "home_team": "Ireland",
+    "away_team": "New Zealand",
+    "home_score": 24,
+    "away_score": 28,
+    "date_text": "14 Oct 23",
+    "date_iso": "2023-10-14"
+  },
+  {
+    "slug": "ireland-vs-scotland",
+    "game_id": "102337",
+    "competition": "Rugby World Cup",
+    "home_team": "Ireland",
+    "away_team": "Scotland",
+    "home_score": 36,
+    "away_score": 14,
+    "date_text": "07 Oct 23",
+    "date_iso": "2023-10-07"
+  },
+  {
+    "slug": "ireland-vs-south-africa",
+    "game_id": "102322",
+    "competition": "Rugby World Cup",
+    "home_team": "South Africa",
+    "away_team": "Ireland",
+    "home_score": 8,
+    "away_score": 13,
+    "date_text": "23 Sep 23",
+    "date_iso": "2023-09-23"
+  },
+  {
+    "slug": "italy-vs-new-zealand",
+    "game_id": "102327",
+    "competition": "Rugby World Cup",
+    "home_team": "New Zealand",
+    "away_team": "Italy",
+    "home_score": 96,
+    "away_score": 17,
+    "date_text": "29 Sep 23",
+    "date_iso": "2023-09-29"
+  },
+  {
+    "slug": "italy-vs-south-africa",
+    "game_id": "20191004111815",
+    "competition": "Rugby World Cup",
+    "home_team": "South Africa",
+    "away_team": "Italy",
+    "home_score": 49,
+    "away_score": 3,
+    "date_text": "04 Oct 19",
+    "date_iso": "2019-10-04"
+  },
+  {
+    "slug": "new-zealand-vs-south-africa",
+    "game_id": "102348",
+    "competition": "Rugby World Cup",
+    "home_team": "New Zealand",
+    "away_team": "South Africa",
+    "home_score": 11,
+    "away_score": 12,
+    "date_text": "28 Oct 23",
+    "date_iso": "2023-10-28"
+  },
+  {
+    "slug": "new-zealand-vs-wales",
+    "game_id": "20191101111811",
+    "competition": "Rugby World Cup",
+    "home_team": "New Zealand",
+    "away_team": "Wales",
+    "home_score": 40,
+    "away_score": 17,
+    "date_text": "01 Nov 19",
+    "date_iso": "2019-11-01"
+  },
+  {
+    "slug": "scotland-vs-south-africa",
+    "game_id": "102307",
+    "competition": "Rugby World Cup",
+    "home_team": "South Africa",
+    "away_team": "Scotland",
+    "home_score": 18,
+    "away_score": 3,
+    "date_text": "10 Sep 23",
+    "date_iso": "2023-09-10"
+  }
+]

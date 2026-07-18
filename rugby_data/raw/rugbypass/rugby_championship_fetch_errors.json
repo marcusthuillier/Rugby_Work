@@ -1,0 +1,9 @@
+[
+  {
+    "game_id": "945411",
+    "slug": "argentina-vs-australia",
+    "date_iso": "2025-09-06",
+    "reason": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+    "checked_at": "2026-07-15"
+  }
+]

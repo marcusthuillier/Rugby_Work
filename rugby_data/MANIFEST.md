@@ -509,3 +509,67 @@ explicitly name-keyed only. 62,039 rows are Investec Champions Cup, 5,136 are Ch
 `normalize_rugbypass_stats.py` is written to also pick up Six Nations/URC/Top 14/Premiership raw
 files once Task 2 (section 9's "not yet done") produces them, concatenating each competition's
 own raw JSON in automatically.
+
+---
+
+## 11. Follow-up pass (2026-07-13 to 2026-07-18) — Task 2 complete: six more competitions
+
+Extended the section 9/10 discovery-and-backfill method (sitemap → head-to-head pages → per-match
+stats POST) to the six remaining competitions from the original scope update: Six Nations, Rugby
+Championship, URC, Rugby World Cup, Top 14, Gallagher Premiership. Discovery + a validated sample
+for all six ran in one pass via `rugby_data/scripts/rugbypass_discover_other_competitions.py
+--validate`, producing `raw/rugbypass/other_competitions_discovery_summary.json`. Full backfill
+then ran per competition via `rugby_data/scripts/fetch_other_competitions_stats.py <key>`
+(same checkpoint/resume design as section 10), spread across several sessions — this run survived
+**two unrelated session restarts** and a period where two orchestrating shell chains ended up
+running in parallel (one launched manually, one left over from an earlier resumed agent turn;
+resolved by identifying and stopping the duplicate — see below) with zero data loss or
+corruption, because every write path re-checks "already fetched" before writing.
+
+**Final discovery + backfill results, all six competitions:**
+
+| Competition | Matches discovered | Usable (short id) | Backfilled (has stats) | Zero-stat | Rows |
+|---|---|---|---|---|---|
+| Six Nations | 66 | 66 | 65 | 1 | 17,944 |
+| Rugby Championship | 26 | 26 | 25 | 1 | 7,083 |
+| URC | 565 | 534 | 511 | 23 | 137,678 |
+| Rugby World Cup | 17 | 14 | 14 | 0 | 3,754 |
+| Top 14 | 412 | 412 | 409 | 3 | 112,576 |
+| Gallagher Premiership | 221 | 221 | 220 | 1 | 61,620 |
+
+All six confirmed the section-10 finding that a short-format game id is necessary but not
+sufficient for stats to exist (a further handful of short-id matches per competition return zero
+stats anyway) — logged as zero-stat per competition, not silently dropped, same convention as
+Champions/Challenge Cup.
+
+**Duplicate-orchestration incident:** partway through the URC/Rugby World Cup stage, two
+independent shell processes were found running the identical backfill command simultaneously —
+one from a manually-launched chained command, one an orphaned detached process from an earlier
+agent turn that had continued running after that turn ended. Diagnosed via `git status`-style
+process inspection (`Get-CimInstance Win32_Process`, checking `ParentProcessId` chains) rather
+than assumption. **Verified no data corruption resulted** — every affected competition's raw JSON
+was checked for duplicate `(game_id, player_name, stat_name)` keys immediately after and found
+clean, because `fetch_other_competitions_stats.py`'s checkpoint design reads "already fetched"
+state from disk before writing, which happened to make concurrent writers safe here even though
+that wasn't a designed guarantee. One side-effect: killing a worker process mid-run (rather than
+letting it exit cleanly) caused its un-guarded outer shell sequence to advance to the next
+competition immediately, which is why Rugby World Cup and Top 14 briefly showed as "never
+started" after Premiership had already made progress — not a data issue, just an out-of-order
+resume that was corrected by explicitly re-running each skipped competition to completion
+afterward.
+
+**Genuine name collision found (not a scraping bug):** final duplicate check on the complete
+Top 14 data found 5 duplicate `(game_id, player_name, stat_name)` keys, all for
+`game_id=938559` (Bayonne vs Bordeaux, 2024-04-27) and `player_name="Tevita Tatafu"` — inspection
+showed one row for each team with different stat values (e.g. `carries: 9` for Bordeaux's Tatafu
+vs `carries: 4` for Bayonne's Tatafu in the same match). This is two different real players who
+share an identical name, not a duplicate fetch — confirms the "no stable player ID, name-keyed
+only" limitation already flagged in section 10 is a live, not just theoretical, data-quality
+caveat. Left in the data as-is (both are real observations); no principled way to disambiguate
+from name alone.
+
+**Final combined `processed/rugbypass_player_match_stats.csv`: 407,830 rows, 1,494 unique
+matches, 3,256 unique (name-keyed) players**, across all 8 competitions collected in this project
+(Champions Cup, Challenge Cup, Six Nations, Rugby Championship, URC, Rugby World Cup, Top 14,
+Gallagher Premiership). This is the complete dataset that feeds `Player Impact Model/` (see that
+folder's own README for the modeling work built on top of this).

@@ -217,6 +217,53 @@ def filter_candidate_pairings(all_slugs, candidate_club_slugs):
     return sorted(pairs)
 
 
+def build_token_set(all_slugs):
+    """All individual team tokens that appear on either side of any '-vs-'
+    pairing slug in the sitemap. Used to *verify* a candidate slug mapping
+    actually exists on the live site rather than trusting naive slugify or
+    an override table blindly."""
+    tokens = set()
+    for s in all_slugs:
+        if "-vs-" in s:
+            a, b = s.split("-vs-", 1)
+            tokens.add(a)
+            tokens.add(b)
+    return tokens
+
+
+def get_candidate_club_slugs_from_names(names, extra_overrides=None, all_slugs=None):
+    """Generalized version of get_candidate_club_slugs() for competitions that
+    don't have an EPCR fixture list to source team names from (Six Nations,
+    URC, Top 14, Premiership, etc. -- see MANIFEST.md section 9's "Not yet
+    done" list and the Task 2 brief that extended this script). Maps each
+    raw team name to a rugbypass slug token via CLUB_SLUG_OVERRIDES +
+    extra_overrides (checked first) + naive_slugify fallback, then verifies
+    the resulting token actually appears somewhere in the live sitemap's
+    pairing slugs before trusting it -- a naive-slugify guess that isn't
+    confirmed present on the site is left unmapped and reported, never
+    silently used, per this collection's established don't-guess convention.
+    """
+    if all_slugs is None:
+        all_slugs = fetch_all_live_pairing_slugs()
+    token_set = build_token_set(all_slugs)
+    overrides = dict(CLUB_SLUG_OVERRIDES)
+    if extra_overrides:
+        overrides.update(extra_overrides)
+
+    slugs = {}
+    unmapped = []
+    for name in names:
+        key = name.lower().strip()
+        slug = overrides.get(key, naive_slugify(name))
+        if slug in token_set:
+            slugs[name] = slug
+        else:
+            unmapped.append(name)
+    if unmapped:
+        print(f"  UNMAPPED (slug not confirmed in live sitemap token set): {unmapped}")
+    return slugs, unmapped
+
+
 # --- Step 3: head-to-head page -> up to last 5 meetings, fully described ----
 
 GAME_BLOCK_RE = re.compile(
@@ -279,10 +326,16 @@ def parse_date_text(date_text):
 
 # --- Step 4: orchestration ---------------------------------------------------
 
-def discover_matches(competition_keywords=("Champions Cup", "Challenge Cup"),
-                      competition_key="champions_cup", season=None):
-    all_slugs = fetch_all_live_pairing_slugs()
-    season, candidate_club_slugs = get_candidate_club_slugs(competition_key, season)
+def discover_matches_for_candidates(candidate_club_slugs, competition_keywords, all_slugs=None):
+    """Generic version of the discovery loop: given an already-resolved set of
+    candidate rugbypass club slug tokens and the competition-name keyword(s)
+    to keep, fetch every candidate pairing's head-to-head page and return the
+    unique matches whose competition text matches one of the keywords. Used
+    by discover_matches() (Champions/Challenge Cup) and by the Task 2
+    per-competition discovery entry points (Six Nations, URC, Top 14,
+    Premiership, ...) so the actual network/parsing logic lives in one place."""
+    if all_slugs is None:
+        all_slugs = fetch_all_live_pairing_slugs()
     candidate_pairs = filter_candidate_pairings(all_slugs, candidate_club_slugs)
     print(f"{len(candidate_pairs)} candidate pairings to check (both teams in the "
           f"{len(candidate_club_slugs)}-club candidate set)")
@@ -300,8 +353,15 @@ def discover_matches(competition_keywords=("Champions Cup", "Challenge Cup"),
             found[row["game_id"]] = row
 
     matches = list(found.values())
-    print(f"\n{len(matches)} unique Champions/Challenge Cup matches discovered "
-          f"across {len(candidate_pairs)} candidate pairings")
+    print(f"\n{len(matches)} unique matches discovered across {len(candidate_pairs)} candidate pairings")
+    return matches, candidate_pairs
+
+
+def discover_matches(competition_keywords=("Champions Cup", "Challenge Cup"),
+                      competition_key="champions_cup", season=None):
+    all_slugs = fetch_all_live_pairing_slugs()
+    season, candidate_club_slugs = get_candidate_club_slugs(competition_key, season)
+    matches, _ = discover_matches_for_candidates(candidate_club_slugs, competition_keywords, all_slugs)
     return matches
 
 
