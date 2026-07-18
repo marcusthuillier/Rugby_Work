@@ -24,12 +24,13 @@ Usage:
 """
 
 import argparse
+import os
 import pandas as pd
 import numpy as np
 
-RESULTS_PATH = "backtest_with_odds.csv"
-OUT_SUMMARY  = "real_odds_summary.csv"
-OUT_RESULTS  = "real_odds_results.csv"
+RESULTS_PATH = os.path.join("data", "output", "backtest_with_odds.csv")
+OUT_SUMMARY  = os.path.join("data", "output", "real_odds_summary.csv")
+OUT_RESULTS  = os.path.join("data", "output", "real_odds_results.csv")
 
 
 def kelly_fraction(prob: float, decimal_odds: float) -> float:

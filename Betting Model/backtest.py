@@ -28,6 +28,7 @@ Usage:
 """
 
 import argparse
+import os
 import warnings
 import numpy as np
 import pandas as pd
@@ -40,7 +41,7 @@ import xgboost as xgb
 
 warnings.filterwarnings("ignore")
 
-FEATURES_PATH = "features.csv"
+FEATURES_PATH = os.path.join("data", "output", "features.csv")
 
 # Competitions to EXCLUDE from the test set.
 # Everything not matching these is treated as top-tier (or unknown = include).
@@ -302,8 +303,8 @@ def main():
     results_df = pd.concat(all_preds, ignore_index=True)
     summary_df = pd.DataFrame(year_summary)
 
-    results_df.to_csv("backtest_results.csv", index=False)
-    summary_df.to_csv("backtest_summary.csv", index=False)
+    results_df.to_csv(os.path.join("data", "output", "backtest_results.csv"), index=False)
+    summary_df.to_csv(os.path.join("data", "output", "backtest_summary.csv"), index=False)
 
     print("\n" + "="*75)
     print("ACCURACY (walk-forward, 2015–2025)")

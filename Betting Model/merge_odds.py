@@ -13,9 +13,9 @@ import os
 import pandas as pd
 from difflib import get_close_matches
 
-BACKTEST_PATH = "backtest_results.csv"
-ODDS_PATH     = "odds_raw.csv"
-OUT_PATH      = "backtest_with_odds.csv"
+BACKTEST_PATH = os.path.join("data", "output", "backtest_results.csv")
+ODDS_PATH     = os.path.join("data", "input", "odds_raw.csv")
+OUT_PATH      = os.path.join("data", "output", "backtest_with_odds.csv")
 
 # Manual aliases: Odds API name -> World Rugby API name
 # Add more here if you see unmatched teams in the output

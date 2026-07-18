@@ -1,5 +1,8 @@
 # Rugby Game Analysis — Computer Vision & RL Pipeline
 
+> **Archived, not functional.** Kept for reference only — not part of the active project.
+> Moved here from the repo root during the 2026-07 cleanup.
+
 Processes match video into structured per-frame detection data, labels game events, and trains an actor network for action classification.
 
 Reference: `mitssac-2022-decision-making.pdf`

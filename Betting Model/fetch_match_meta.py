@@ -21,7 +21,7 @@ from datetime import datetime
 
 BASE_URL = "https://api.wr-rims-prod.pulselive.com/rugby/v3/match"
 INCLUDED_SPORTS = {"MRU"}
-OUT_PATH = "match_meta.csv"
+OUT_PATH = os.path.join("data", "input", "match_meta.csv")
 
 
 def fetch_year(year: int) -> list[dict]:

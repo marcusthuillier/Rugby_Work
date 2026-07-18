@@ -4,7 +4,7 @@ Fetches upcoming Six Nations fixtures from The Odds API and compares
 ELO-implied win probabilities against current bookmaker lines to surface value bets.
 
 Requires: ODDS_API_KEY environment variable (or --api-key flag)
-          ../ELOR/Datasets/get_rank.csv  (current ELO ratings)
+          ../ELOR/data/output/get_rank.csv  (current ELO ratings)
 
 Output: six_nations_picks.csv
   Columns: Date, Home, Away, Home_ELO, Away_ELO,
@@ -29,8 +29,8 @@ from datetime import datetime, timezone
 
 SPORT_KEY     = "rugbyunion_six_nations"
 BASE_URL      = "https://api.the-odds-api.com/v4"
-ELO_PATH      = os.path.join("..", "ELOR", "Datasets", "get_rank.csv")
-OUT_PATH      = "six_nations_picks.csv"
+ELO_PATH      = os.path.join("..", "ELOR", "data", "output", "get_rank.csv")
+OUT_PATH      = os.path.join("data", "output", "six_nations_picks.csv")
 HOME_ADVANTAGE = 75.0  # ELO points — matches ELOR system
 
 # Map from The Odds API team names to our ELO team names

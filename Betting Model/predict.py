@@ -2,6 +2,13 @@
 predict.py
 Predict the outcome of an upcoming match using the trained XGBoost model.
 
+NOTE (2026-07-13 reorg): model.py -- the script that trained model_xgb.json and
+calibrator.pkl -- was already removed from the repo before this reorg (see
+archive/superseded_model/). This script still runs against those archived
+weights (verified), but there is no live script in this repo that regenerates
+them -- the model is effectively frozen at whatever model.py last produced.
+Retrain from scratch if you need it to reflect current data.
+
 Usage:
     python predict.py --home "New Zealand" --away "South Africa"
     python predict.py --home "Ireland" --away "England" --neutral
@@ -16,9 +23,9 @@ import numpy as np
 import pandas as pd
 import xgboost as xgb
 
-FEATURES_PATH  = "features.csv"
-MODEL_PATH     = "model_xgb.json"
-CALIBRATOR_PATH = "calibrator.pkl"
+FEATURES_PATH  = os.path.join("data", "output", "features.csv")
+MODEL_PATH     = os.path.join("archive", "superseded_model", "model_xgb.json")
+CALIBRATOR_PATH = os.path.join("archive", "superseded_model", "calibrator.pkl")
 
 FEATURE_COLS = [
     "elo_diff",
@@ -120,7 +127,7 @@ def main():
             current_elo = float(last["pre_away_elo"])
 
         # Better: get from get_rank.csv
-        rankings_path = os.path.join("..", "ELOR", "Datasets", "get_rank.csv")
+        rankings_path = os.path.join("..", "ELOR", "data", "output", "get_rank.csv")
         if os.path.exists(rankings_path):
             rankings = pd.read_csv(rankings_path)
             match = rankings[rankings["Team"] == team]

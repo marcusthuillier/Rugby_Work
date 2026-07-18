@@ -6,7 +6,7 @@ and converts it into odds_raw.csv — the same format expected by merge_odds.py.
 Manual step required:
     1. Go to https://www.aussportsbetting.com/data/historical-rugby-union-results-and-odds-data/
     2. Download the Excel file
-    3. Save it as rugby_union.xlsx in this directory (Betting Model/)
+    3. Save it as data/input/rugby_union.xlsx
 
 Then run:
     python fetch_aussportsbetting_odds.py
@@ -21,8 +21,8 @@ import os
 import sys
 import pandas as pd
 
-IN_PATH  = "rugby_union.xlsx"
-OUT_PATH = "odds_raw.csv"
+IN_PATH  = os.path.join("data", "input", "rugby_union.xlsx")
+OUT_PATH = os.path.join("data", "input", "odds_raw.csv")
 
 # Columns the aussportsbetting sheet typically uses.
 # We'll detect them by lowercase matching so minor header changes don't break things.

@@ -5299,7 +5299,6 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2025-12-21,Red Hurricanes Osaka,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,Japan
 2025-12-21,Newcastle Red Bulls,Bath Rugby,English Premiership 2026,0.0,England
 2025-12-21,Union Bordeaux-Begles,RC Toulonnais,Top 14 2026,0.0,France
-2025-12-26,Lions,Sharks,URC 2026,0.0,South Africa
 2025-12-26,Cambridge,Coventry,English Championship 2026,0.0,England
 2025-12-26,Bedford Blues,Richmond,English Championship 2026,0.0,England
 2025-12-26,Nottingham,Hartpury University RFC,English Championship 2026,0.0,England
@@ -5362,10 +5361,10 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-01-23,USON Nevers,Mont-de-Marsan,Pro D2 2026,0.0,France
 2026-01-23,Valence Romans,Carcassonne,Pro D2 2026,0.0,France
 2026-01-23,Munster,Dragons,URC 2026,0.0,Ireland
-2026-01-23,Nottingham,London Scottish,English Championship 2026,0.0,England
-2026-01-23,Chinnor,Ealing Trailfinders,English Championship 2026,0.0,England
 2026-01-23,Edinburgh Rugby,Bulls,URC 2026,0.0,Scotland
 2026-01-23,Ospreys,Lions,URC 2026,0.0,Wales
+2026-01-23,Nottingham,London Scottish,English Championship 2026,0.0,England
+2026-01-23,Chinnor,Ealing Trailfinders,English Championship 2026,0.0,England
 2026-01-23,FC Grenoble,RC Vannes,Pro D2 2026,0.0,France
 2026-01-24,Kyushudenryoku Kyuden Voltex,NEC Green Rockets,Japan Rugby League One D2 2026,0.0,Japan
 2026-01-24,Toshiba Brave Lupus,Kubota Spears,Japan League One 2026,0.0,Japan
@@ -5379,14 +5378,14 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-01-24,Cornish Pirates,Ampthill,English Championship 2026,0.0,England
 2026-01-24,Richmond,Caldy,English Championship 2026,0.0,England
 2026-01-24,Bedford Blues,Coventry,English Championship 2026,0.0,England
-2026-01-24,Scarlets,Ulster,URC 2026,0.0,Wales
 2026-01-24,Harlequins,Leicester Tigers,English Premiership 2026,0.0,England
 2026-01-24,Sale Sharks,Northampton Saints,English Premiership 2026,0.0,England
 2026-01-24,Saracens,Newcastle Red Bulls,English Premiership 2026,0.0,England
 2026-01-24,Exeter Chiefs,Bristol Bears,English Premiership 2026,0.0,England
+2026-01-24,Scarlets,Ulster,URC 2026,0.0,Wales
+2026-01-24,Aviron Bayonnais,Castres Olympique,Top 14 2026,0.0,France
 2026-01-24,Racing 92,Lyon Olympique Universitaire,Top 14 2026,0.0,France
 2026-01-24,USA Perpignan,US Montauban,Top 14 2026,0.0,France
-2026-01-24,Aviron Bayonnais,Castres Olympique,Top 14 2026,0.0,France
 2026-01-24,Connacht,Leinster,URC 2026,0.0,Ireland
 2026-01-24,Stormers,Sharks,URC 2026,0.0,South Africa
 2026-01-24,Cardiff Rugby,Benetton Rugby,URC 2026,0.0,Wales
@@ -5408,16 +5407,16 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-01-30,Newcastle Red Bulls,Saracens,Premiership Rugby Cup 2026,0.0,England
 2026-01-31,Hino Red Dolphins,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,Japan
 2026-01-31,Lions,Bulls,URC 2026,0.0,South Africa
-2026-01-31,Ampthill,Worcester Warriors,English Championship 2026,0.0,England
 2026-01-31,Montpellier Herault Rugby Club,Stade Francais Paris,Top 14 2026,0.0,France
+2026-01-31,Ampthill,Worcester Warriors,English Championship 2026,0.0,England
 2026-01-31,Caldy,Nottingham,English Championship 2026,0.0,England
 2026-01-31,Doncaster Knights,Cornish Pirates,English Championship 2026,0.0,England
 2026-01-31,Hartpury University RFC,Bedford Blues,English Championship 2026,0.0,England
 2026-01-31,Ealing Trailfinders,Richmond,English Championship 2026,0.0,England
 2026-01-31,London Scottish,Cambridge,English Championship 2026,0.0,England
-2026-01-31,Coventry,Chinnor,English Championship 2026,0.0,England
 2026-01-31,Sharks,Stormers,URC 2026,0.0,South Africa
 2026-01-31,Zebre Rugby,Connacht,URC 2026,0.0,Italy
+2026-01-31,Coventry,Chinnor,English Championship 2026,0.0,England
 2026-01-31,Northampton Saints,Leicester Tigers,Premiership Rugby Cup 2026,0.0,England
 2026-01-31,Exeter Chiefs,Sale Sharks,Premiership Rugby Cup 2026,0.0,England
 2026-01-31,US Montauban,Union Bordeaux-Begles,Top 14 2026,0.0,France
@@ -5433,14 +5432,14 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-02-05,France,Ireland,Six Nations 2026,0.0,France
 2026-02-06,Italy XV,Scotland A,Men's Internationals 2026,0.0,Italy
 2026-02-06,Ireland XV,England A,Men's Internationals 2026,0.0,Ireland
+2026-02-06,Leicester Tigers,Newcastle Red Bulls,Premiership Rugby Cup 2026,0.0,England
 2026-02-06,Bedford Blues,Ampthill,English Championship 2026,0.0,England
 2026-02-06,Richmond,Nottingham,English Championship 2026,0.0,England
-2026-02-06,Leicester Tigers,Newcastle Red Bulls,Premiership Rugby Cup 2026,0.0,England
 2026-02-07,Kobelco Kobe Steelers,Shizuoka Blue Revs,Japan League One 2026,0.0,Japan
 2026-02-07,Black Rams Tokyo,Saitama Wild Knights,Japan League One 2026,0.0,Japan
 2026-02-07,Mie Honda Heat,Toshiba Brave Lupus,Japan League One 2026,0.0,Japan
-2026-02-07,Kubota Spears,Urayasu D-Rocks,Japan League One 2026,0.0,Japan
 2026-02-07,Shimizu Blue Sharks,Hanazono Kinetsu Liners,Japan Rugby League One D2 2026,0.0,Japan
+2026-02-07,Kubota Spears,Urayasu D-Rocks,Japan League One 2026,0.0,Japan
 2026-02-07,Toyota Verblitz,Yokohama Canon Eagles,Japan League One 2026,0.0,Japan
 2026-02-07,Netherlands,Spain,Rugby Europe International Championship 2026,0.0,Netherlands
 2026-02-07,Cambridge,Caldy,English Championship 2026,0.0,England
@@ -5464,15 +5463,15 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-02-13,RC Vannes,Carcassonne,Pro D2 2026,0.0,France
 2026-02-13,Soyaux Angouleme,Mont-de-Marsan,Pro D2 2026,0.0,France
 2026-02-13,US Dax,Aurillac,Pro D2 2026,0.0,France
-2026-02-13,Valence Romans,Biarritz Olympique,Pro D2 2026,0.0,France
 2026-02-13,Beziers,FC Grenoble,Pro D2 2026,0.0,France
+2026-02-13,Valence Romans,Biarritz Olympique,Pro D2 2026,0.0,France
 2026-02-13,Harlequins,Northampton Saints,Premiership Rugby Cup 2026,0.0,England
 2026-02-13,CA Brive,Agen,Pro D2 2026,0.0,France
 2026-02-14,Yokohama Canon Eagles,Black Rams Tokyo,Japan League One 2026,0.0,Japan
 2026-02-14,Fijian Drua,Moana Pasifika,Super Rugby 2026,0.0,Fiji
-2026-02-14,Mitsubishi Sagamihara Dynaboars,Mie Honda Heat,Japan League One 2026,0.0,Japan
 2026-02-14,Saitama Wild Knights,Toyota Verblitz,Japan League One 2026,0.0,Japan
 2026-02-14,Shizuoka Blue Revs,Kubota Spears,Japan League One 2026,0.0,Japan
+2026-02-14,Mitsubishi Sagamihara Dynaboars,Mie Honda Heat,Japan League One 2026,0.0,Japan
 2026-02-14,Urayasu D-Rocks,Tokyo Sungoliath,Japan League One 2026,0.0,Japan
 2026-02-14,Blues,Chiefs,Super Rugby 2026,0.0,New Zealand
 2026-02-14,Force,Brumbies,Super Rugby 2026,0.0,Australia
@@ -5481,9 +5480,9 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-02-14,Exeter Chiefs,Gloucester Rugby,Premiership Rugby Cup 2026,0.0,England
 2026-02-14,Ireland,Italy,Six Nations 2026,0.0,Ireland
 2026-02-14,Saracens,Leicester Tigers,Premiership Rugby Cup 2026,0.0,England
-2026-02-14,Stade Rochelais,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
-2026-02-14,Aviron Bayonnais,Racing 92,Top 14 2026,0.0,France
 2026-02-14,Lyon Olympique Universitaire,US Montauban,Top 14 2026,0.0,France
+2026-02-14,Aviron Bayonnais,Racing 92,Top 14 2026,0.0,France
+2026-02-14,Stade Rochelais,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
 2026-02-14,Scotland,England,Six Nations 2026,0.0,Scotland
 2026-02-14,Spain,Switzerland,Rugby Europe International Championship 2026,0.0,Spain
 2026-02-14,RC Toulonnais,ASM Clermont Auvergne,Top 14 2026,0.0,France
@@ -5500,13 +5499,14 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-02-20,Colomiers,Beziers,Pro D2 2026,0.0,France
 2026-02-20,Oyonnax Rugby,Mont-de-Marsan,Pro D2 2026,0.0,France
 2026-02-20,Aurillac,Soyaux Angouleme,Pro D2 2026,0.0,France
+2026-02-20,Gloucester Rugby,Sale Sharks,Premiership Rugby Cup 2026,0.0,England
+2026-02-20,Newcastle Red Bulls,Northampton Saints,Premiership Rugby Cup 2026,0.0,England
 2026-02-20,Bedford Blues,London Scottish,English Championship 2026,0.0,England
 2026-02-20,Chinnor,Doncaster Knights,English Championship 2026,0.0,England
 2026-02-20,Richmond,Cambridge,English Championship 2026,0.0,England
-2026-02-20,Gloucester Rugby,Sale Sharks,Premiership Rugby Cup 2026,0.0,England
-2026-02-20,Newcastle Red Bulls,Northampton Saints,Premiership Rugby Cup 2026,0.0,England
 2026-02-20,Biarritz Olympique,RC Vannes,Pro D2 2026,0.0,France
 2026-02-20,Dogos,Cobras,Super Rugby Americas 2026,0.0,
+2026-02-21,Lions,Sharks,URC 2026,0.0,South Africa
 2026-02-20,Tarucas,Selknam,Super Rugby Americas 2026,0.0,
 2026-02-21,Red Hurricanes Osaka,Kamaishi Seawaves,Japan Rugby League One D2 2026,0.0,
 2026-02-21,Kubota Spears,Mitsubishi Sagamihara Dynaboars,Japan League One 2026,0.0,Japan
@@ -5547,8 +5547,8 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-02-27,USON Nevers,FC Grenoble,Pro D2 2026,0.0,France
 2026-02-27,Edinburgh Rugby,Scarlets,URC 2026,0.0,Scotland
 2026-02-27,Cardiff Rugby,Leinster,URC 2026,0.0,Wales
-2026-02-27,Nottingham,Worcester Warriors,English Championship 2026,0.0,England
 2026-02-27,Hartpury University RFC,Richmond,English Championship 2026,0.0,England
+2026-02-27,Nottingham,Worcester Warriors,English Championship 2026,0.0,England
 2026-02-27,RC Vannes,Colomiers,Pro D2 2026,0.0,France
 2026-02-27,Peñarol,Tarucas,Super Rugby Americas 2026,0.0,
 2026-02-28,Toshiba Brave Lupus,Black Rams Tokyo,Japan League One 2026,0.0,Japan
@@ -5652,6 +5652,7 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-03-20,Kobelco Kobe Steelers,Yokohama Canon Eagles,Japan League One 2026,0.0,Japan
 2026-03-20,Highlanders,Hurricanes,Super Rugby 2026,0.0,New Zealand
 2026-03-20,Brumbies,Chiefs,Super Rugby 2026,0.0,Australia
+2026-03-20,Bath Rugby,Saracens,English Premiership 2026,0.0,England
 2026-03-20,Bulls,Cardiff Rugby,URC 2026,0.0,South Africa
 2026-03-20,Scarlets,Zebre Rugby,URC 2026,0.0,Wales
 2026-03-20,Ulster,Connacht,URC 2026,0.0,Northern Ireland
@@ -5673,10 +5674,8 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-03-21,Coventry,Doncaster Knights,English Championship 2026,0.0,England
 2026-03-21,Chinnor,Caldy,English Championship 2026,0.0,England
 2026-03-21,Ealing Trailfinders,London Scottish,English Championship 2026,0.0,England
-2026-03-21,Bath Rugby,Saracens,English Premiership 2026,0.0,England
 2026-03-21,Exeter Chiefs,Sale Sharks,English Premiership 2026,0.0,England
 2026-03-21,Harlequins,Gloucester Rugby,English Premiership 2026,0.0,England
-2026-03-21,Leicester Tigers,Bristol Bears,English Premiership 2026,0.0,England
 2026-03-21,Northampton Saints,Newcastle Red Bulls,English Premiership 2026,0.0,England
 2026-03-21,USA Perpignan,Lyon Olympique Universitaire,Top 14 2026,0.0,France
 2026-03-21,RC Toulonnais,Stade Francais Paris,Top 14 2026,0.0,France
@@ -5690,6 +5689,7 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-03-22,NEC Green Rockets,Kamaishi Seawaves,Japan Rugby League One D2 2026,0.0,Japan
 2026-03-22,Toshiba Brave Lupus,Mie Honda Heat,Japan League One 2026,0.0,Japan
 2026-03-22,Toyota Verblitz,Shizuoka Blue Revs,Japan League One 2026,0.0,Japan
+2026-03-22,Leicester Tigers,Bristol Bears,English Premiership 2026,0.0,England
 2026-03-22,Stormers,Dragons,URC 2026,0.0,South Africa
 2026-03-22,Cobras,Pampas,Super Rugby Americas 2026,0.0,
 2026-03-22,Union Bordeaux-Begles,Stade Toulousain,Top 14 2026,0.0,France
@@ -5697,6 +5697,7 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-03-27,Moana Pasifika,Highlanders,Super Rugby 2026,0.0,New Zealand
 2026-03-27,Brumbies,NSW Waratahs,Super Rugby 2026,0.0,Australia
 2026-03-27,Red Hurricanes Osaka,Kyushudenryoku Kyuden Voltex,Japan Rugby League One D2 2026,0.0,
+2026-03-27,Newcastle Red Bulls,Exeter Chiefs,English Premiership 2026,0.0,England
 2026-03-27,Sharks,Cardiff Rugby,URC 2026,0.0,South Africa
 2026-03-27,Leinster,Scarlets,URC 2026,0.0,Ireland
 2026-03-27,Valence Romans,Oyonnax Rugby,Pro D2 2026,0.0,France
@@ -5723,29 +5724,28 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-03-28,Bulls,Munster,URC 2026,0.0,South Africa
 2026-03-28,Gloucester Rugby,Leicester Tigers,English Premiership 2026,0.0,England
 2026-03-28,Stade Toulousain,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
-2026-03-28,Ampthill,Richmond,English Championship 2026,0.0,England
 2026-03-28,Cambridge,Bedford Blues,English Championship 2026,0.0,England
+2026-03-28,Ampthill,Richmond,English Championship 2026,0.0,England
 2026-03-28,Connacht,Ospreys,URC 2026,0.0,Ireland
 2026-03-28,Lions,Dragons,URC 2026,0.0,South Africa
 2026-03-28,Cornish Pirates,Worcester Warriors,English Championship 2026,0.0,England
-2026-03-28,Caldy,Ealing Trailfinders,English Championship 2026,0.0,England
 2026-03-28,London Scottish,Coventry,English Championship 2026,0.0,England
-2026-03-28,Bristol Bears,Harlequins,English Premiership 2026,0.0,Wales
-2026-03-28,Newcastle Red Bulls,Exeter Chiefs,English Premiership 2026,0.0,England
-2026-03-28,Sale Sharks,Bath Rugby,English Premiership 2026,0.0,England
+2026-03-28,Caldy,Ealing Trailfinders,English Championship 2026,0.0,England
 2026-03-28,Saracens,Northampton Saints,English Premiership 2026,0.0,England
+2026-03-28,Bristol Bears,Harlequins,English Premiership 2026,0.0,Wales
+2026-03-28,Section Paloise,Racing 92,Top 14 2026,0.0,France
 2026-03-28,USA Perpignan,RC Toulonnais,Top 14 2026,0.0,France
 2026-03-28,Lyon Olympique Universitaire,Union Bordeaux-Begles,Top 14 2026,0.0,France
 2026-03-28,Castres Olympique,US Montauban,Top 14 2026,0.0,France
-2026-03-28,Section Paloise,Racing 92,Top 14 2026,0.0,France
 2026-03-28,Stormers,Edinburgh Rugby,URC 2026,0.0,South Africa
 2026-03-28,Selknam,Pampas,Super Rugby Americas 2026,0.0,
+2026-03-28,California Legion,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
 2026-03-28,Zebre Rugby,Ulster,URC 2026,0.0,Italy
 2026-03-28,Aviron Bayonnais,Stade Rochelais,Top 14 2026,0.0,France
-2026-03-28,California Legion,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
 2026-03-29,Urayasu D-Rocks,Mie Honda Heat,Japan League One 2026,0.0,Japan
 2026-03-29,Black Rams Tokyo,Mitsubishi Sagamihara Dynaboars,Japan League One 2026,0.0,Japan
 2026-03-29,Nottingham,Chinnor,English Championship 2026,0.0,England
+2026-03-29,Sale Sharks,Bath Rugby,English Premiership 2026,0.0,England
 2026-03-29,Stade Francais Paris,ASM Clermont Auvergne,Top 14 2026,0.0,France
 2026-03-30,Dogos,Capibaras XV,Super Rugby Americas 2026,0.0,
 2026-04-02,FC Grenoble,Valence Romans,Pro D2 2026,0.0,France
@@ -5759,8 +5759,8 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-03,Colomiers,US Dax,Pro D2 2026,0.0,France
 2026-04-03,Oyonnax Rugby,Biarritz Olympique,Pro D2 2026,0.0,France
 2026-04-03,CA Brive,Provence Rugby,Pro D2 2026,0.0,France
-2026-04-03,Northampton Saints,Castres Olympique,EPCR Champions Cup 2026,0.0,England
 2026-04-03,Connacht,Sharks,EPCR Challenge Cup 2026,0.0,Ireland
+2026-04-03,Northampton Saints,Castres Olympique,EPCR Champions Cup 2026,0.0,England
 2026-04-03,Seattle Seawolves,Old Glory DC,Major League Rugby 2026,0.0,United States
 2026-04-04,Kamaishi Seawaves,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,Japan
 2026-04-04,Mie Honda Heat,Tokyo Sungoliath,Japan League One 2026,0.0,Japan
@@ -5780,9 +5780,9 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-04,Richmond,Worcester Warriors,English Championship 2026,0.0,England
 2026-04-04,Coventry,Caldy,English Championship 2026,0.0,England
 2026-04-04,Ealing Trailfinders,Nottingham,English Championship 2026,0.0,England
+2026-04-04,Bath Rugby,Saracens,EPCR Champions Cup 2026,0.0,England
 2026-04-04,Ampthill,Doncaster Knights,English Championship 2026,0.0,England
 2026-04-04,Bedford Blues,Cornish Pirates,English Championship 2026,0.0,England
-2026-04-04,Bath Rugby,Saracens,EPCR Champions Cup 2026,0.0,England
 2026-04-04,Stade Toulousain,Bristol Bears,EPCR Champions Cup 2026,0.0,France
 2026-04-04,Benetton Rugby,Cardiff Rugby,EPCR Challenge Cup 2026,0.0,Italy
 2026-04-04,Andorra,Malta,Rugby Europe Conference 2026,0.0,Andorra
@@ -5791,16 +5791,16 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-04,Ulster,Ospreys,EPCR Challenge Cup 2026,0.0,Northern Ireland
 2026-04-04,Harlequins,Sale Sharks,EPCR Champions Cup 2026,0.0,England
 2026-04-04,Anthem Rugby Carolina,Chicago Hounds,Major League Rugby 2026,0.0,United States
-2026-04-04,California Legion,New England Free Jacks,Major League Rugby 2026,0.0,United States
 2026-04-05,Toshiba Brave Lupus,Urayasu D-Rocks,Japan League One 2026,0.0,Japan
 2026-04-05,Black Rams Tokyo,Kobelco Kobe Steelers,Japan League One 2026,0.0,Japan
 2026-04-05,Stade Francais Paris,Dragons,EPCR Challenge Cup 2026,0.0,France
 2026-04-05,Union Bordeaux-Begles,Leicester Tigers,EPCR Champions Cup 2026,0.0,France
 2026-04-05,Zebre Rugby,Section Paloise,EPCR Challenge Cup 2026,0.0,Italy
 2026-04-05,Leinster,Edinburgh Rugby,EPCR Champions Cup 2026,0.0,Ireland
+2026-04-05,California Legion,New England Free Jacks,Major League Rugby 2026,0.0,United States
 2026-04-10,Highlanders,Brumbies,Super Rugby 2026,0.0,New Zealand
-2026-04-10,Aurillac,Agen,Pro D2 2026,0.0,France
 2026-04-10,Croatia,Mexico,Men's Internationals 2026,0.0,Croatia
+2026-04-10,Aurillac,Agen,Pro D2 2026,0.0,France
 2026-04-10,RC Vannes,Beziers,Pro D2 2026,0.0,France
 2026-04-10,Carcassonne,FC Grenoble,Pro D2 2026,0.0,France
 2026-04-10,US Dax,Soyaux Angouleme,Pro D2 2026,0.0,France
@@ -5809,8 +5809,8 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-10,Doncaster Knights,Richmond,English Championship 2026,0.0,England
 2026-04-10,Nottingham,Coventry,English Championship 2026,0.0,England
 2026-04-10,Valence Romans,Colomiers,Pro D2 2026,0.0,France
-2026-04-10,Bath Rugby,Northampton Saints,EPCR Champions Cup 2026,0.0,England
 2026-04-10,Ulster,Stade Rochelais,EPCR Challenge Cup 2026,0.0,Northern Ireland
+2026-04-10,Bath Rugby,Northampton Saints,EPCR Champions Cup 2026,0.0,England
 2026-04-10,Pampas,Peñarol,Super Rugby Americas 2026,0.0,
 2026-04-11,Moana Pasifika,Chiefs,Super Rugby 2026,0.0,Tonga
 2026-04-11,Toyota Industries Shuttles,NEC Green Rockets,Japan Rugby League One D2 2026,0.0,Japan
@@ -5824,11 +5824,11 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-11,Malta,Israel,Rugby Europe Conference 2026,0.0,Malta
 2026-04-11,Denmark,Czechia,Rugby Europe Trophy 2026,0.0,Denmark
 2026-04-11,Cornish Pirates,Chinnor,English Championship 2026,0.0,England
-2026-04-11,Glasgow Warriors,RC Toulonnais,EPCR Champions Cup 2026,0.0,Scotland
 2026-04-11,Worcester Warriors,Bedford Blues,English Championship 2026,0.0,England
 2026-04-11,London Scottish,Ampthill,English Championship 2026,0.0,England
 2026-04-11,Caldy,Hartpury University RFC,English Championship 2026,0.0,England
 2026-04-11,Cambridge,Ealing Trailfinders,English Championship 2026,0.0,England
+2026-04-11,Glasgow Warriors,RC Toulonnais,EPCR Champions Cup 2026,0.0,Scotland
 2026-04-11,Leinster,Sale Sharks,EPCR Champions Cup 2026,0.0,Ireland
 2026-04-11,Poland,Sweden,Rugby Europe Trophy 2026,0.0,Poland
 2026-04-11,Oyonnax Rugby,CA Brive,Pro D2 2026,0.0,France
@@ -5840,7 +5840,7 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-12,Union Bordeaux-Begles,Stade Toulousain,EPCR Champions Cup 2026,0.0,France
 2026-04-12,Cobras,Selknam,Super Rugby Americas 2026,0.0,
 2026-04-12,Anthem Rugby Carolina,Seattle Seawolves,Major League Rugby 2026,0.0,United States
-2026-04-12,Chicago Hounds,California Legion,Major League Rugby 2026,0.0,United States
+2026-04-13,Chicago Hounds,California Legion,Major League Rugby 2026,0.0,United States
 2026-04-13,Capibaras XV,Tarucas,Super Rugby Americas 2026,0.0,
 2026-04-16,Agen,Biarritz Olympique,Pro D2 2026,0.0,France
 2026-04-17,Blues,Highlanders,Super Rugby 2026,0.0,New Zealand
@@ -5848,15 +5848,17 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-17,Mie Honda Heat,Black Rams Tokyo,Japan League One 2026,0.0,Japan
 2026-04-17,Mont-de-Marsan,US Dax,Pro D2 2026,0.0,France
 2026-04-17,USON Nevers,Valence Romans,Pro D2 2026,0.0,France
-2026-04-17,Soyaux Angouleme,RC Vannes,Pro D2 2026,0.0,France
 2026-04-17,Colomiers,Carcassonne,Pro D2 2026,0.0,France
 2026-04-17,Beziers,Provence Rugby,Pro D2 2026,0.0,France
 2026-04-17,CA Brive,Aurillac,Pro D2 2026,0.0,France
+2026-04-17,Soyaux Angouleme,RC Vannes,Pro D2 2026,0.0,France
+2026-04-17,Bristol Bears,Gloucester Rugby,English Premiership 2026,0.0,England
 2026-04-17,Edinburgh Rugby,Zebre Rugby,URC 2026,0.0,Scotland
 2026-04-17,Ulster,Leinster,URC 2026,0.0,Northern Ireland
 2026-04-17,Dragons,Bulls,URC 2026,0.0,Wales
-2026-04-17,Bristol Bears,Gloucester Rugby,English Premiership 2026,0.0,England
 2026-04-17,FC Grenoble,Oyonnax Rugby,Pro D2 2026,0.0,France
+2026-04-17,Coventry,Cambridge,English Championship 2026,0.0,England
+2026-04-17,Pampas,Yacare XV,Super Rugby Americas 2026,0.0,
 2026-04-18,Yokohama Canon Eagles,Urayasu D-Rocks,Japan League One 2026,0.0,Japan
 2026-04-18,Tokyo Sungoliath,Kubota Spears,Japan League One 2026,0.0,Japan
 2026-04-18,Mitsubishi Sagamihara Dynaboars,Toshiba Brave Lupus,Japan League One 2026,0.0,Japan
@@ -5864,9 +5866,20 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-18,Shizuoka Blue Revs,Saitama Wild Knights,Japan League One 2026,0.0,Japan
 2026-04-18,Chiefs,Hurricanes,Super Rugby 2026,0.0,New Zealand
 2026-04-18,Brumbies,Fijian Drua,Super Rugby 2026,0.0,Australia
+2026-04-18,Ukraine,Bulgaria,Rugby Europe Conference 2026,0.0,"Moldova, Republic of"
 2026-04-18,Force,Crusaders,Super Rugby 2026,0.0,Australia
+2026-04-18,Norway,Finland,Rugby Europe Conference 2026,0.0,Norway
+2026-04-18,Serbia,Slovenia,Rugby Europe Conference 2026,0.0,Serbia
+2026-04-18,Lithuania,Croatia,Rugby Europe Trophy 2026,0.0,Lithuania
 2026-04-18,Stade Rochelais,Union Bordeaux-Begles,Top 14 2026,0.0,France
+2026-04-18,Kosovo,Bosnia & Herzegovina,Rugby Europe Conference 2026,0.0,Kosovo
+2026-04-18,Doncaster Knights,London Scottish,English Championship 2026,0.0,England
+2026-04-18,Hartpury University RFC,Nottingham,English Championship 2026,0.0,England
 2026-04-18,Lions,Glasgow Warriors,URC 2026,0.0,South Africa
+2026-04-18,Ealing Trailfinders,Cornish Pirates,English Championship 2026,0.0,England
+2026-04-18,Richmond,Bedford Blues,English Championship 2026,0.0,England
+2026-04-18,Ampthill,Caldy,English Championship 2026,0.0,England
+2026-04-18,Chinnor,Worcester Warriors,English Championship 2026,0.0,England
 2026-04-18,Leicester Tigers,Newcastle Red Bulls,English Premiership 2026,0.0,England
 2026-04-18,Exeter Chiefs,Northampton Saints,English Premiership 2026,0.0,England
 2026-04-18,Montpellier Herault Rugby Club,USA Perpignan,Top 14 2026,0.0,France
@@ -5879,3 +5892,343 @@ Date,Home_Team,Away_Team,Competition,Rankings_Weight,Venue_Country
 2026-04-18,Benetton Rugby,Munster,URC 2026,0.0,Italy
 2026-04-18,Ospreys,Sharks,URC 2026,0.0,Wales
 2026-04-18,Castres Olympique,Stade Toulousain,Top 14 2026,0.0,France
+2026-04-18,Anthem Rugby Carolina,Old Glory DC,Major League Rugby 2026,0.0,United States
+2026-04-19,Sale Sharks,Saracens,English Premiership 2026,0.0,England
+2026-04-19,Cobras,Dogos,Super Rugby Americas 2026,0.0,
+2026-04-19,Racing 92,Stade Francais Paris,Top 14 2026,0.0,France
+2026-04-19,Chicago Hounds,New England Free Jacks,Major League Rugby 2026,0.0,United States
+2026-04-19,Selknam,Tarucas,Super Rugby Americas 2026,0.0,
+2026-04-19,Peñarol,Capibaras XV,Super Rugby Americas 2026,0.0,
+2026-04-20,California Legion,Seattle Seawolves,Major League Rugby 2026,0.0,United States
+2026-04-23,Valence Romans,CA Brive,Pro D2 2026,0.0,France
+2026-04-24,Crusaders,NSW Waratahs,Super Rugby 2026,0.0,New Zealand
+2026-04-24,Kyushudenryoku Kyuden Voltex,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,
+2026-04-24,Urayasu D-Rocks,Shizuoka Blue Revs,Japan League One 2026,0.0,Japan
+2026-04-24,Biarritz Olympique,Colomiers,Pro D2 2026,0.0,France
+2026-04-24,FC Grenoble,Mont-de-Marsan,Pro D2 2026,0.0,France
+2026-04-24,Provence Rugby,Soyaux Angouleme,Pro D2 2026,0.0,France
+2026-04-24,RC Vannes,Aurillac,Pro D2 2026,0.0,France
+2026-04-24,Carcassonne,Beziers,Pro D2 2026,0.0,France
+2026-04-24,US Dax,USON Nevers,Pro D2 2026,0.0,France
+2026-04-24,Newcastle Red Bulls,Bristol Bears,English Premiership 2026,0.0,England
+2026-04-24,Edinburgh Rugby,Sharks,URC 2026,0.0,Scotland
+2026-04-24,Cardiff Rugby,Ospreys,URC 2026,0.0,Wales
+2026-04-24,Zebre Rugby,Dragons,URC 2026,0.0,Italy
+2026-04-24,Oyonnax Rugby,Agen,Pro D2 2026,0.0,France
+2026-04-24,Dogos,Pampas,Super Rugby Americas 2026,0.0,
+2026-04-24,Seattle Seawolves,Chicago Hounds,Major League Rugby 2026,0.0,United States
+2026-04-25,Red Hurricanes Osaka,Hino Red Dolphins,Japan Rugby League One D2 2026,0.0,
+2026-04-25,Kamaishi Seawaves,NEC Green Rockets,Japan Rugby League One D2 2026,0.0,
+2026-04-25,Hurricanes,Brumbies,Super Rugby 2026,0.0,New Zealand
+2026-04-25,Hanazono Kinetsu Liners,Shimizu Blue Sharks,Japan Rugby League One D2 2026,0.0,
+2026-04-25,Toshiba Brave Lupus,Yokohama Canon Eagles,Japan League One 2026,0.0,Japan
+2026-04-25,Kobelco Kobe Steelers,Tokyo Sungoliath,Japan League One 2026,0.0,Japan
+2026-04-25,Saitama Wild Knights,Mitsubishi Sagamihara Dynaboars,Japan League One 2026,0.0,Japan
+2026-04-25,Kubota Spears,Mie Honda Heat,Japan League One 2026,0.0,Japan
+2026-04-25,Blues,Queensland Reds,Super Rugby 2026,0.0,New Zealand
+2026-04-25,Slovenia,Slovakia,Rugby Europe Conference 2026,0.0,Slovenia
+2026-04-25,Stade Francais Paris,Section Paloise,Top 14 2026,0.0,France
+2026-04-25,Bulgaria,Moldova,Rugby Europe Conference 2026,0.0,Bulgaria
+2026-04-25,Harlequins,Sale Sharks,English Premiership 2026,0.0,England
+2026-04-25,Lions,Connacht,URC 2026,0.0,South Africa
+2026-04-25,Saracens,Leicester Tigers,English Premiership 2026,0.0,England
+2026-04-25,RC Toulonnais,Aviron Bayonnais,Top 14 2026,0.0,France
+2026-04-25,US Montauban,Racing 92,Top 14 2026,0.0,France
+2026-04-25,USA Perpignan,Stade Rochelais,Top 14 2026,0.0,France
+2026-04-25,Lyon Olympique Universitaire,Castres Olympique,Top 14 2026,0.0,France
+2026-04-25,Northampton Saints,Bath Rugby,English Premiership 2026,0.0,England
+2026-04-25,Stormers,Glasgow Warriors,URC 2026,0.0,South Africa
+2026-04-25,Munster,Ulster,URC 2026,0.0,Ireland
+2026-04-25,Benetton Rugby,Leinster,URC 2026,0.0,Italy
+2026-04-25,Scarlets,Bulls,URC 2026,0.0,Wales
+2026-04-25,Union Bordeaux-Begles,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
+2026-04-25,Guyana,Bermuda,Rugby Americas North Championship  2026,0.0,Guyana
+2026-04-25,Yacare XV,Selknam,Super Rugby Americas 2026,0.0,
+2026-04-26,Highlanders,Moana Pasifika,Super Rugby 2026,0.0,New Zealand
+2026-04-26,Chiefs,Fijian Drua,Super Rugby 2026,0.0,New Zealand
+2026-04-26,Black Rams Tokyo,Toyota Verblitz,Japan League One 2026,0.0,Japan
+2026-04-26,Gloucester Rugby,Exeter Chiefs,English Premiership 2026,0.0,England
+2026-04-26,Cobras,Capibaras XV,Super Rugby Americas 2026,0.0,
+2026-04-26,Stade Toulousain,ASM Clermont Auvergne,Top 14 2026,0.0,France
+2026-04-26,New England Free Jacks,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
+2026-04-26,Tarucas,Peñarol,Super Rugby Americas 2026,0.0,
+2026-04-27,Old Glory DC,California Legion,Major League Rugby 2026,0.0,United States
+2026-05-01,Hurricanes,Crusaders,Super Rugby 2026,0.0,New Zealand
+2026-05-01,NSW Waratahs,Force,Super Rugby 2026,0.0,Australia
+2026-05-01,Urayasu D-Rocks,Saitama Wild Knights,Japan League One 2026,0.0,Japan
+2026-05-01,Capibaras XV,Pampas,Super Rugby Americas 2026,0.0,
+2026-05-01,Yacare XV,Cobras,Super Rugby Americas 2026,0.0,
+2026-05-02,Shimizu Blue Sharks,Kyushudenryoku Kyuden Voltex,Japan Rugby League One D2 2026,0.0,
+2026-05-02,Toyota Industries Shuttles,Red Hurricanes Osaka,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-02,Fijian Drua,Highlanders,Super Rugby 2026,0.0,Fiji
+2026-05-02,NEC Green Rockets,Hanazono Kinetsu Liners,Japan Rugby League One D2 2026,0.0,
+2026-05-02,Toshiba Brave Lupus,Shizuoka Blue Revs,Japan League One 2026,0.0,Japan
+2026-05-02,Kobelco Kobe Steelers,Mie Honda Heat,Japan League One 2026,0.0,Japan
+2026-05-02,Toyota Verblitz,Tokyo Sungoliath,Japan League One 2026,0.0,Japan
+2026-05-02,Moana Pasifika,Blues,Super Rugby 2026,0.0,New Zealand
+2026-05-02,Montenegro,Kosovo,Rugby Europe Conference 2026,0.0,Montenegro
+2026-05-02,Queensland Reds,Brumbies,Super Rugby 2026,0.0,Australia
+2026-05-02,Estonia,Norway,Rugby Europe Conference 2026,0.0,Estonia
+2026-05-02,Cornish Pirates,Coventry,English Championship 2026,0.0,England
+2026-05-02,London Scottish,Richmond,English Championship 2026,0.0,England
+2026-05-02,Caldy,Doncaster Knights,English Championship 2026,0.0,England
+2026-05-02,Cambridge,Hartpury University RFC,English Championship 2026,0.0,England
+2026-05-02,Worcester Warriors,Ealing Trailfinders,English Championship 2026,0.0,England
+2026-05-02,Bedford Blues,Chinnor,English Championship 2026,0.0,England
+2026-05-02,Leinster,RC Toulonnais,EPCR Champions Cup 2026,0.0,Ireland
+2026-05-02,Ulster,Exeter Chiefs,EPCR Challenge Cup 2026,0.0,Northern Ireland
+2026-05-02,Selknam,Peñarol,Super Rugby Americas 2026,0.0,
+2026-05-02,Nottingham,Ampthill,English Championship 2026,0.0,England
+2026-05-02,Dogos,Tarucas,Super Rugby Americas 2026,0.0,
+2026-05-03,Hino Red Dolphins,Kamaishi Seawaves,Japan Rugby League One D2 2026,0.0,
+2026-05-03,Black Rams Tokyo,Kubota Spears,Japan League One 2026,0.0,Japan
+2026-05-03,Yokohama Canon Eagles,Mitsubishi Sagamihara Dynaboars,Japan League One 2026,0.0,Japan
+2026-05-03,Montpellier Herault Rugby Club,Dragons,EPCR Challenge Cup 2026,0.0,France
+2026-05-03,Union Bordeaux-Begles,Bath Rugby,EPCR Champions Cup 2026,0.0,France
+2026-05-03,New England Free Jacks,Seattle Seawolves,Major League Rugby 2026,0.0,United States
+2026-05-03,Chicago Hounds,Old Glory DC,Major League Rugby 2026,0.0,United States
+2026-05-07,Provence Rugby,RC Vannes,Pro D2 2026,0.0,France
+2026-05-08,Crusaders,Blues,Super Rugby 2026,0.0,New Zealand
+2026-05-08,Queensland Reds,Chiefs,Super Rugby 2026,0.0,Australia
+2026-05-08,Agen,Soyaux Angouleme,Pro D2 2026,0.0,France
+2026-05-08,Carcassonne,CA Brive,Pro D2 2026,0.0,France
+2026-05-08,US Dax,Valence Romans,Pro D2 2026,0.0,France
+2026-05-08,Aurillac,FC Grenoble,Pro D2 2026,0.0,France
+2026-05-08,Colomiers,Mont-de-Marsan,Pro D2 2026,0.0,France
+2026-05-08,USON Nevers,Oyonnax Rugby,Pro D2 2026,0.0,France
+2026-05-08,Glasgow Warriors,Cardiff Rugby,URC 2026,0.0,Scotland
+2026-05-08,Ulster,Stormers,URC 2026,0.0,Northern Ireland
+2026-05-08,Gloucester Rugby,Sale Sharks,English Premiership 2026,0.0,England
+2026-05-08,Beziers,Biarritz Olympique,Pro D2 2026,0.0,France
+2026-05-08,Capibaras XV,Yacare XV,Super Rugby Americas 2026,0.0,
+2026-05-09,Kyushudenryoku Kyuden Voltex,Hino Red Dolphins,Japan Rugby League One D2 2026,0.0,
+2026-05-09,Kamaishi Seawaves,Shimizu Blue Sharks,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-09,Highlanders,NSW Waratahs,Super Rugby 2026,0.0,New Zealand
+2026-05-09,Saitama Wild Knights,Toshiba Brave Lupus,Japan League One 2026,0.0,Japan
+2026-05-09,Shizuoka Blue Revs,Yokohama Canon Eagles,Japan League One 2026,0.0,Japan
+2026-05-09,Moana Pasifika,Hurricanes,Super Rugby 2026,0.0,New Zealand
+2026-05-09,Mie Honda Heat,Toyota Verblitz,Japan League One 2026,0.0,Japan
+2026-05-09,Brumbies,Force,Super Rugby 2026,0.0,Australia
+2026-05-09,Bulls,Zebre Rugby,URC 2026,0.0,South Africa
+2026-05-09,Section Paloise,Castres Olympique,Top 14 2026,0.0,France
+2026-05-09,Finland,Luxembourg,Rugby Europe Conference 2026,0.0,Finland
+2026-05-09,Ampthill,Cambridge,English Championship 2026,0.0,England
+2026-05-09,Chinnor,Richmond,English Championship 2026,0.0,England
+2026-05-09,Coventry,Worcester Warriors,English Championship 2026,0.0,England
+2026-05-09,Doncaster Knights,Nottingham,English Championship 2026,0.0,England
+2026-05-09,Ealing Trailfinders,Bedford Blues,English Championship 2026,0.0,England
+2026-05-09,Hartpury University RFC,Cornish Pirates,English Championship 2026,0.0,England
+2026-05-09,London Scottish,Caldy,English Championship 2026,0.0,England
+2026-05-09,Sharks,Benetton Rugby,URC 2026,0.0,South Africa
+2026-05-09,Leicester Tigers,Northampton Saints,English Premiership 2026,0.0,England
+2026-05-09,Montpellier Herault Rugby Club,US Montauban,Top 14 2026,0.0,France
+2026-05-09,Stade Francais Paris,Lyon Olympique Universitaire,Top 14 2026,0.0,France
+2026-05-09,Aviron Bayonnais,Union Bordeaux-Begles,Top 14 2026,0.0,France
+2026-05-09,ASM Clermont Auvergne,USA Perpignan,Top 14 2026,0.0,France
+2026-05-09,Austria,Serbia,Rugby Europe Conference 2026,0.0,Austria
+2026-05-09,Bristol Bears,Saracens,English Premiership 2026,0.0,England
+2026-05-09,Leinster,Lions,URC 2026,0.0,Ireland
+2026-05-09,Ospreys,Scarlets,URC 2026,0.0,Wales
+2026-05-09,Selknam,Dogos,Super Rugby Americas 2026,0.0,
+2026-05-09,Dragons,Edinburgh Rugby,URC 2026,0.0,Wales
+2026-05-09,Connacht,Munster,URC 2026,0.0,Ireland
+2026-05-09,RC Toulonnais,Stade Toulousain,Top 14 2026,0.0,France
+2026-05-09,New England Free Jacks,California Legion,Major League Rugby 2026,0.0,United States
+2026-05-10,Hanazono Kinetsu Liners,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,
+2026-05-10,Mitsubishi Sagamihara Dynaboars,Urayasu D-Rocks,Japan League One 2026,0.0,Japan
+2026-05-10,Tokyo Sungoliath,Black Rams Tokyo,Japan League One 2026,0.0,Japan
+2026-05-10,Kubota Spears,Kobelco Kobe Steelers,Japan League One 2026,0.0,Japan
+2026-05-10,Newcastle Red Bulls,Harlequins,English Premiership 2026,0.0,England
+2026-05-10,Exeter Chiefs,Bath Rugby,English Premiership 2026,0.0,England
+2026-05-10,Racing 92,Stade Rochelais,Top 14 2026,0.0,France
+2026-05-10,Old Glory DC,Seattle Seawolves,Major League Rugby 2026,0.0,United States
+2026-05-10,Cobras,Peñarol,Super Rugby Americas 2026,0.0,
+2026-05-10,Chicago Hounds,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
+2026-05-11,Red Hurricanes Osaka,NEC Green Rockets,Japan Rugby League One D2 2026,0.0,
+2026-05-11,Pampas,Tarucas,Super Rugby Americas 2026,0.0,
+2026-05-15,Chiefs,Highlanders,Super Rugby 2026,0.0,New Zealand
+2026-05-15,Qatar,Saudi Arabia,Men's Internationals 2026,0.0,Qatar
+2026-05-15,Northampton Saints,Bristol Bears,English Premiership 2026,0.0,England
+2026-05-15,Edinburgh Rugby,Connacht,URC 2026,0.0,Scotland
+2026-05-15,Ulster,Glasgow Warriors,URC 2026,0.0,Northern Ireland
+2026-05-15,Cardiff Rugby,Stormers,URC 2026,0.0,Wales
+2026-05-15,CA Brive,USON Nevers,Pro D2 2026,0.0,France
+2026-05-15,FC Grenoble,Colomiers,Pro D2 2026,0.0,France
+2026-05-15,Oyonnax Rugby,Aurillac,Pro D2 2026,0.0,France
+2026-05-15,RC Vannes,US Dax,Pro D2 2026,0.0,France
+2026-05-15,Soyaux Angouleme,Beziers,Pro D2 2026,0.0,France
+2026-05-15,Mont-de-Marsan,Agen,Pro D2 2026,0.0,France
+2026-05-15,Valence Romans,Provence Rugby,Pro D2 2026,0.0,France
+2026-05-15,Biarritz Olympique,Carcassonne,Pro D2 2026,0.0,France
+2026-05-15,Bermuda,Cayman Islands,Rugby Americas North Championship  2026,0.0,Bermuda
+2026-05-16,Fijian Drua,NSW Waratahs,Super Rugby 2026,0.0,Fiji
+2026-05-16,Force,Queensland Reds,Super Rugby 2026,0.0,Australia
+2026-05-16,Blues,Hurricanes,Super Rugby 2026,0.0,New Zealand
+2026-05-16,Sharks,Zebre Rugby,URC 2026,0.0,South Africa
+2026-05-16,Section Paloise,ASM Clermont Auvergne,Top 14 2026,0.0,France
+2026-05-16,Richmond,London Scottish,English Championship 2026,0.0,England
+2026-05-16,Bulls,Benetton Rugby,URC 2026,0.0,South Africa
+2026-05-16,Bath Rugby,Newcastle Red Bulls,English Premiership 2026,0.0,England
+2026-05-16,Union Bordeaux-Begles,USA Perpignan,Top 14 2026,0.0,France
+2026-05-16,Castres Olympique,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
+2026-05-16,Lyon Olympique Universitaire,Aviron Bayonnais,Top 14 2026,0.0,France
+2026-05-16,US Montauban,Stade Francais Paris,Top 14 2026,0.0,France
+2026-05-16,Harlequins,Exeter Chiefs,English Premiership 2026,0.0,England
+2026-05-16,Coventry,Hartpury University RFC,English Championship 2026,0.0,England
+2026-05-16,Scarlets,Dragons,URC 2026,0.0,Wales
+2026-05-16,Leinster,Ospreys,URC 2026,0.0,Ireland
+2026-05-16,Worcester Warriors,Chinnor,English Championship 2026,0.0,England
+2026-05-16,Saracens,Gloucester Rugby,English Premiership 2026,0.0,England
+2026-05-16,Munster,Lions,URC 2026,0.0,Ireland
+2026-05-16,Racing 92,RC Toulonnais,Top 14 2026,0.0,France
+2026-05-16,California Legion,Chicago Hounds,Major League Rugby 2026,0.0,United States
+2026-05-17,Sale Sharks,Leicester Tigers,English Premiership 2026,0.0,England
+2026-05-17,Stade Rochelais,Stade Toulousain,Top 14 2026,0.0,France
+2026-05-17,Seattle Seawolves,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
+2026-05-17,Old Glory DC,New England Free Jacks,Major League Rugby 2026,0.0,United States
+2026-05-21,Oyonnax Rugby,Valence Romans,Pro D2 2026,0.0,France
+2026-05-22,Crusaders,Chiefs,Super Rugby 2026,0.0,New Zealand
+2026-05-22,NSW Waratahs,Brumbies,Super Rugby 2026,0.0,Australia
+2026-05-22,Montpellier Herault Rugby Club,Ulster,EPCR Challenge Cup 2026,0.0,Spain
+2026-05-22,Bedford Blues,Coventry,English Championship 2026,0.0,England
+2026-05-22,Pampas,Cobras,Super Rugby Americas 2026,0.0,
+2026-05-22,Peñarol,Dogos,Super Rugby Americas 2026,0.0,
+2026-05-23,Moana Pasifika,Queensland Reds,Super Rugby 2026,0.0,New Zealand
+2026-05-23,Toyota Industries Shuttles,Mitsubishi Sagamihara Dynaboars,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-23,Tokyo Sungoliath,Black Rams Tokyo,Japan League One 2026,0.0,Japan
+2026-05-23,Shimizu Blue Sharks,Urayasu D-Rocks,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-23,Force,Fijian Drua,Super Rugby 2026,0.0,Australia
+2026-05-23,Hurricanes,Highlanders,Super Rugby 2026,0.0,New Zealand
+2026-05-23,Leinster,Union Bordeaux-Begles,EPCR Champions Cup 2026,0.0,Spain
+2026-05-23,London Scottish,Blackheath,English Championship 2026,0.0,England
+2026-05-23,Ealing Trailfinders,Worcester Warriors,English Championship 2026,0.0,England
+2026-05-23,Provence Rugby,CA Brive,Pro D2 2026,0.0,France
+2026-05-23,Capibaras XV,Selknam,Super Rugby Americas 2026,0.0,
+2026-05-23,Anthem Rugby Carolina,New England Free Jacks,Major League Rugby 2026,0.0,United States
+2026-05-23,Tarucas,Yacare XV,Super Rugby Americas 2026,0.0,
+2026-05-24,Kubota Spears,Toshiba Brave Lupus,Japan League One 2026,0.0,Japan
+2026-05-24,Sri Lanka,Hong Kong China,Asia Rugby Championship 2026,0.0,Sri Lanka
+2026-05-24,Malta,Austria,Rugby Europe Conference 2026,0.0,Malta
+2026-05-24,Chicago Hounds,Seattle Seawolves,Major League Rugby 2026,0.0,United States
+2026-05-25,California Legion,Old Glory DC,Major League Rugby 2026,0.0,United States
+2026-05-28,RC Vannes,Oyonnax Rugby,Pro D2 2026,0.0,France
+2026-05-29,Crusaders,Hurricanes,Super Rugby 2026,0.0,New Zealand
+2026-05-29,Queensland Reds,Fijian Drua,Super Rugby 2026,0.0,Australia
+2026-05-29,Glasgow Warriors,Connacht,URC 2026,0.0,Scotland
+2026-05-29,Bristol Bears,Bath Rugby,English Premiership 2026,0.0,England
+2026-05-29,Colomiers,Provence Rugby,Pro D2 2026,0.0,France
+2026-05-29,Capibaras XV,Dogos,Super Rugby Americas 2026,0.0,
+2026-05-29,Pampas,Selknam,Super Rugby Americas 2026,0.0,
+2026-05-30,Kobelco Kobe Steelers,Tokyo Sungoliath,Japan League One 2026,0.0,Japan
+2026-05-30,Mitsubishi Sagamihara Dynaboars,Toyota Industries Shuttles,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-30,Brumbies,Moana Pasifika,Super Rugby 2026,0.0,Australia
+2026-05-30,Urayasu D-Rocks,Shimizu Blue Sharks,Japan Rugby League One D2 2026,0.0,Japan
+2026-05-30,Chiefs,Blues,Super Rugby 2026,0.0,New Zealand
+2026-05-30,Force,NSW Waratahs,Super Rugby 2026,0.0,Australia
+2026-05-30,Bulls,Munster,URC 2026,0.0,South Africa
+2026-05-30,Saracens,Harlequins,English Premiership 2026,0.0,England
+2026-05-30,Stormers,Cardiff Rugby,URC 2026,0.0,South Africa
+2026-05-30,US Montauban,Stade Rochelais,Top 14 2026,0.0,France
+2026-05-30,Stade Francais Paris,Aviron Bayonnais,Top 14 2026,0.0,France
+2026-05-30,Stade Toulousain,Lyon Olympique Universitaire,Top 14 2026,0.0,France
+2026-05-30,USA Perpignan,Castres Olympique,Top 14 2026,0.0,France
+2026-05-30,Northampton Saints,Gloucester Rugby,English Premiership 2026,0.0,England
+2026-05-30,Cobras,Tarucas,Super Rugby Americas 2026,0.0,
+2026-05-30,Newcastle Red Bulls,Sale Sharks,English Premiership 2026,0.0,England
+2026-05-30,Leinster,Lions,URC 2026,0.0,Ireland
+2026-05-30,Montpellier Herault Rugby Club,Section Paloise,Top 14 2026,0.0,France
+2026-05-30,Old Glory DC,Chicago Hounds,Major League Rugby 2026,0.0,United States
+2026-05-30,St Lucia,Jamaica,Rugby Americas North Championship  2026,0.0,Saint Lucia
+2026-05-30,Yacare XV,Peñarol,Super Rugby Americas 2026,0.0,
+2026-05-31,Bedford Blues,Worcester Warriors,English Championship 2026,0.0,England
+2026-05-30,St Vincent and the Grenadines,Barbados,Rugby Americas North Championship  2026,0.0,St Vincent and the Grenadines
+2026-05-31,Saitama Wild Knights,Kubota Spears,Japan League One 2026,0.0,Japan
+2026-05-31,Stade Nicois,Stade Montois,Pro D2 2026,0.0,France
+2026-05-31,RC Toulonnais,Union Bordeaux-Begles,Top 14 2026,0.0,France
+2026-05-31,Leicester Tigers,Exeter Chiefs,English Premiership 2026,0.0,England
+2026-05-31,Anthem Rugby Carolina,California Legion,Major League Rugby 2026,0.0,United States
+2026-05-31,ASM Clermont Auvergne,Racing 92,Top 14 2026,0.0,France
+2026-05-31,Seattle Seawolves,New England Free Jacks,Major League Rugby 2026,0.0,United States
+2026-06-05,Hurricanes,Brumbies,Super Rugby 2026,0.0,New Zealand
+2026-06-05,Peñarol,Pampas,Super Rugby Americas 2026,0.0,
+2026-06-05,Dogos,Yacare XV,Super Rugby Americas 2026,0.0,
+2026-06-05,Tarucas,Capibaras XV,Super Rugby Americas 2026,0.0,
+2026-06-06,Tokyo Sungoliath,Saitama Wild Knights,Japan League One 2026,0.0,Japan
+2026-06-06,Crusaders,Blues,Super Rugby 2026,0.0,New Zealand
+2026-06-06,Chiefs,Queensland Reds,Super Rugby 2026,0.0,New Zealand
+2026-06-06,Bath Rugby,Leicester Tigers,English Premiership 2026,0.0,England
+2026-06-06,Exeter Chiefs,Saracens,English Premiership 2026,0.0,England
+2026-06-06,Gloucester Rugby,Newcastle Red Bulls,English Premiership 2026,0.0,England
+2026-06-06,Harlequins,Northampton Saints,English Premiership 2026,0.0,England
+2026-06-06,Sale Sharks,Bristol Bears,English Premiership 2026,0.0,England
+2026-06-06,Glasgow Warriors,Bulls,URC 2026,0.0,Scotland
+2026-06-06,RC Vannes,Provence Rugby,Pro D2 2026,0.0,France
+2026-06-06,Trinidad & Tobago,Mexico,Rugby Americas North Championship  2026,0.0,Trinidad & Tobago
+2026-06-06,Leinster,Stormers,URC 2026,0.0,Ireland
+2026-06-06,Castres Olympique,RC Toulonnais,Top 14 2026,0.0,France
+2026-06-06,Lyon Olympique Universitaire,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
+2026-06-06,Aviron Bayonnais,USA Perpignan,Top 14 2026,0.0,France
+2026-06-06,Stade Rochelais,Stade Francais Paris,Top 14 2026,0.0,France
+2026-06-06,Racing 92,Stade Toulousain,Top 14 2026,0.0,France
+2026-06-06,Union Bordeaux-Begles,ASM Clermont Auvergne,Top 14 2026,0.0,France
+2026-06-06,Section Paloise,US Montauban,Top 14 2026,0.0,France
+2026-06-06,Selknam,Cobras,Super Rugby Americas 2026,0.0,
+2026-06-06,Old Glory DC,Anthem Rugby Carolina,Major League Rugby 2026,0.0,United States
+2026-06-06,Barbados,Guyana,Rugby Americas North Championship  2026,0.0,Barbados
+2026-06-07,Kobelco Kobe Steelers,Kubota Spears,Japan League One 2026,0.0,Japan
+2026-06-07,Hong Kong China,Korea,Asia Rugby Championship 2026,0.0,Hong Kong China
+2026-06-07,New England Free Jacks,Chicago Hounds,Major League Rugby 2026,0.0,United States
+2026-06-08,Seattle Seawolves,California Legion,Major League Rugby 2026,0.0,United States
+2026-06-12,Chiefs,Crusaders,Super Rugby 2026,0.0,New Zealand
+2026-06-12,Northampton Saints,Leicester Tigers,English Premiership 2026,0.0,England
+2026-06-12,Dogos,Tarucas,Super Rugby Americas 2026,0.0,
+2026-06-12,Pampas,Capibaras XV,Super Rugby Americas 2026,0.0,
+2026-06-13,Hurricanes,Blues,Super Rugby 2026,0.0,New Zealand
+2026-06-13,Bath Rugby,Exeter Chiefs,English Premiership 2026,0.0,England
+2026-06-13,Section Paloise,Racing 92,Top 14 2026,0.0,France
+2026-06-13,Cayman Islands,Barbados,Rugby Americas North Championship  2026,0.0,Cayman Islands
+2026-06-14,Provence Rugby,USA Perpignan,Top 14 2026,0.0,France
+2026-06-14,Seattle Seawolves,California Legion,Major League Rugby 2026,0.0,United States
+2026-06-15,Stade Francais Paris,Stade Rochelais,Top 14 2026,0.0,France
+2026-06-15,Chicago Hounds,Old Glory DC,Major League Rugby 2026,0.0,United States
+2026-06-19,France A,England XV,Men's Internationals 2026,0.0,France
+2026-06-19,Leinster,Bulls,URC 2026,0.0,Ireland
+2026-06-19,Stade Toulousain,Racing 92,Top 14 2026,0.0,France
+2026-06-19,Dogos,Pampas,Super Rugby Americas 2026,0.0,Argentina
+2026-06-20,Hurricanes,Chiefs,Super Rugby 2026,0.0,New Zealand
+2026-06-20,South Africa A,Zimbabwe,Men's Internationals 2026,0.0,South Africa
+2026-06-20,South Africa,Barbarians,Men's Internationals 2026,0.0,South Africa
+2026-06-20,Northampton Saints,Exeter Chiefs,English Premiership 2026,0.0,England
+2026-06-20,Montpellier Herault Rugby Club,Stade Francais Paris,Top 14 2026,0.0,France
+2026-06-21,Chicago Hounds,California Legion,Major League Rugby 2026,0.0,United States
+2026-06-27,Japan XV,Maori All Blacks,Men's Internationals 2026,0.0,Japan
+2026-06-27,Barbarians,Wales,Men's Internationals 2026,0.0,England
+2026-06-27,Stade Toulousain,Montpellier Herault Rugby Club,Top 14 2026,0.0,France
+2026-07-04,New Zealand,France,Nations Championship 2026,0.0,New Zealand
+2026-07-04,Japan,Italy,Nations Championship 2026,0.0,Japan
+2026-07-04,Australia,Ireland,Nations Championship 2026,0.0,Australia
+2026-07-04,Fiji,Wales,Nations Championship 2026,0.0,Wales
+2026-07-04,South Africa,England,Nations Championship 2026,0.0,South Africa
+2026-07-04,Uruguay,Georgia,World Rugby Nations Cup 2026,0.0,Uruguay
+2026-07-04,Samoa,Hong Kong China,World Rugby Nations Cup 2026,0.0,Chile
+2026-07-04,Argentina,Scotland,Nations Championship 2026,0.0,Argentina
+2026-07-04,Chile,Romania,World Rugby Nations Cup 2026,0.0,Chile
+2026-07-04,Tonga,Zimbabwe,World Rugby Nations Cup 2026,0.0,United States
+2026-07-04,Canada,Spain,World Rugby Nations Cup 2026,0.0,Canada
+2026-07-04,USA,Portugal,World Rugby Nations Cup 2026,0.0,United States
+2026-07-11,New Zealand,Italy,Nations Championship 2026,0.0,New Zealand
+2026-07-11,Australia,France,Nations Championship 2026,0.0,Australia
+2026-07-11,Japan,Ireland,Nations Championship 2026,0.0,Australia
+2026-07-11,Fiji,England,Nations Championship 2026,0.0,England
+2026-07-11,South Africa,Scotland,Nations Championship 2026,0.0,South Africa
+2026-07-11,Uruguay,Romania,World Rugby Nations Cup 2026,0.0,Uruguay
+2026-07-11,Samoa,Georgia,World Rugby Nations Cup 2026,0.0,Chile
+2026-07-11,Argentina,Wales,Nations Championship 2026,0.0,Argentina
+2026-07-11,Tonga,Spain,World Rugby Nations Cup 2026,0.0,Canada
+2026-07-11,Chile,Hong Kong China,World Rugby Nations Cup 2026,0.0,Chile
+2026-07-11,USA,Zimbabwe,World Rugby Nations Cup 2026,0.0,United States
+2026-07-11,Canada,Portugal,World Rugby Nations Cup 2026,0.0,Canada
+2026-07-12,Chinese Taipei,Guam,Unions Cup 2026,0.0,Thailand
+2026-07-12,Philippines,Laos,Unions Cup 2026,0.0,Thailand
+2026-07-12,Singapore,Barbarian Asia,Unions Cup 2026,0.0,Thailand
+2026-07-12,Thailand,Malaysia,Unions Cup 2026,0.0,Thailand

@@ -1,49 +1,52 @@
-# Super Rugby Match Prediction & Spread Model
+# Rugby Match Betting Model
 
-Match outcome and point spread prediction for Super Rugby (2015–2026). Includes backtesting against bookmaker odds.
+Match outcome prediction and betting-value backtesting, built on top of the ELOR rating
+system. Backtests against real bookmaker odds where available.
 
 ## Files
 
-### Data Pipeline
 | File | Description |
 |------|-------------|
-| `fetch_match_meta.py` | Retrieves match metadata |
-| `fetch_odds.py` | Collects bookmaker odds from aussportsbetting.com |
-| `merge_odds.py` | Consolidates odds data |
-| `build_comparison_dataset.py` | Builds the model comparison dataset |
-| `features.py` | Feature engineering — ELO differentials, form, momentum, H2H |
+| `fetch_match_meta.py` | Retrieves match metadata (competition weight, venue country) from the World Rugby API |
+| `features.py` | Feature engineering — ELO differentials, form, momentum, H2H, joined with `../ELOR/data/output/ELO.csv` |
+| `backtest.py` | Walk-forward backtest (XGBoost, Logistic Regression, and an ELO-only baseline), year by year |
+| `fetch_aussportsbetting_odds.py` | Parses a manually-downloaded historical odds spreadsheet from aussportsbetting.com |
+| `merge_odds.py` | Joins real bookmaker odds onto the backtest results |
+| `real_odds_backtest.py` | Re-computes backtest P&L using real bookmaker odds instead of ELO-implied odds |
+| `predict.py` | CLI inference for a single upcoming match — works today, but see the frozen-model note below |
+| `six_nations_live.py` | Fetches live Six Nations odds and surfaces value bets against ELO-implied probabilities |
+| `requirements.txt` | Python dependencies |
 
-### Models
-| File | Description |
-|------|-------------|
-| `model.py` | Logistic Regression and XGBoost outcome models |
-| `spread_model.py` | Point spread prediction model |
-| `predict.py` | Prediction inference |
-| `model_xgb.json` | Trained XGBoost weights |
-| `spread_model.json` | Trained spread model weights |
-| `model_lr.pkl` | Trained Logistic Regression |
-| `calibrator.pkl` | Isotonic probability calibrator |
+`archive/` holds superseded work kept for reference only (not read by anything above):
+- `archive/superseded_model/` — an earlier XGBoost/LR outcome model (`model.py` and its
+  trained weights) that was removed from git history before this reorg but left on disk.
+  `predict.py` still points at this archived model's weights — see the note below.
+- `archive/spread_model_experiment/` — a point-spread prediction experiment, likewise removed
+  from git history but left on disk.
+- `archive/comparison_dashboard/` — a Streamlit comparison dashboard and its builder script;
+  had two broken paths (a nonexistent `../New Work/` directory and a stale `ELOR/Datasets/`
+  reference) even before this reorg, confirming it was already dead.
+- `archive/fetch_odds.py` — an older odds fetcher superseded by `fetch_aussportsbetting_odds.py`
+  (both wrote the same `odds_raw.csv`, only one was still current).
 
-### Evaluation
-| File | Description |
-|------|-------------|
-| `backtest.py` | Backtesting framework |
-| `real_odds_backtest.py` | Backtest against actual bookmaker odds |
-| `comparison_dashboard.py` | Streamlit dashboard — 6 analytical tabs |
+> **`predict.py` runs against a frozen, unmaintained model.** It loads `model_xgb.json` and
+> `calibrator.pkl` from `archive/superseded_model/` — outputs of the archived `model.py`, which
+> was removed from git history before this reorg. It works (verified), but there is no live
+> script in this repo that retrains it, so its predictions don't reflect anything learned since
+> whatever data `model.py` was last run on. Retrain from scratch if you need current predictions.
 
-### Datasets
-| File | Description |
+## data/
+
+| Path | Description |
 |------|-------------|
-| `features.csv` | 13 engineered features per match |
-| `match_meta.csv` | Match metadata |
-| `super_rugby_raw.xlsx` | Raw Super Rugby results |
-| `comparison_dataset.csv` | Model comparison data |
-| `backtest_results.csv` | Detailed backtest outcomes |
-| `backtest_summary.csv` | Backtest summary metrics |
-| `model_eval.csv` | Per-game model predictions |
-| `spread_predictions.csv` | Spread model predictions |
-| `spread_summary.csv` | Spread model summary |
-| `feature_importance.csv` | XGBoost feature importances |
+| `data/input/match_meta.csv` | Match metadata, fetched by `fetch_match_meta.py` |
+| `data/input/rugby_union.xlsx` | Manually-downloaded historical odds spreadsheet (see `fetch_aussportsbetting_odds.py`'s docstring for the download step) |
+| `data/input/odds_raw.csv` | Parsed odds, output of `fetch_aussportsbetting_odds.py` |
+| `data/output/features.csv` | 13 engineered features per match |
+| `data/output/backtest_results.csv` / `backtest_summary.csv` | Walk-forward backtest output |
+| `data/output/backtest_with_odds.csv` | Backtest results joined with real odds |
+| `data/output/real_odds_results.csv` / `real_odds_summary.csv` | Backtest P&L using real odds |
+| `data/output/six_nations_picks.csv` | Output of `six_nations_live.py` (generated on demand, not committed) |
 
 ## Features
 - ELO differential and implied win probability
@@ -61,74 +64,49 @@ pip install -r requirements.txt
 
 ## Execution Order
 
-The pipeline has two tracks that converge before the dashboard. Run the **Core Track** first. The **Odds Track** is optional — it enriches the backtest with real bookmaker odds.
+The pipeline has two tracks. Run the **Core Track** first — the **Odds Track** is optional
+and enriches the backtest with real bookmaker odds.
 
 ### Core Track (required)
 
-**Step 1 — Fetch match metadata** (competition weights, venue country):
+**Step 1 — Fetch match metadata:**
 ```bash
 python fetch_match_meta.py
 ```
-Outputs: `match_meta.csv`
 
-**Step 2 — Build feature matrix** (ELO differentials, form, momentum, H2H):
+**Step 2 — Build feature matrix:**
 ```bash
 python features.py
 ```
-Requires: `../ELOR/Datasets/ELO.csv`, `match_meta.csv`
-Outputs: `features.csv`
+Requires `../ELOR/data/output/ELO.csv` (run `python update_data.py` in `ELOR/` first if it's stale).
 
-**Step 3 — Train outcome and spread models:**
-```bash
-python model.py
-python spread_model.py
-```
-Outputs: `model_xgb.json`, `model_lr.pkl`, `calibrator.pkl`, `spread_model.json`, `model_eval.csv`, `feature_importance.csv`, `spread_predictions.csv`
-
-**Step 4 — Run backtest** (walk-forward, year by year):
+**Step 3 — Run backtest** (walk-forward, year by year):
 ```bash
 python backtest.py
 ```
-Outputs: `backtest_results.csv`, `backtest_summary.csv`
 
 ### Odds Track (optional — enriches backtest with real bookmaker odds)
 
-**Step 5a — Fetch real bookmaker odds:**
+**Step 4a — Get real bookmaker odds:**
+Manually download the historical odds spreadsheet (see docstring in
+`fetch_aussportsbetting_odds.py`) to `data/input/rugby_union.xlsx`, then:
 ```bash
-python fetch_odds.py
+python fetch_aussportsbetting_odds.py
 ```
-Outputs: `odds_raw.csv`
 
-**Step 5b — Merge odds onto backtest results:**
+**Step 4b — Merge odds onto backtest results:**
 ```bash
 python merge_odds.py
 ```
-Outputs: `backtest_with_odds.csv`
 
-**Step 5c — Re-run backtest against real odds:**
+**Step 4c — Re-run backtest against real odds:**
 ```bash
 python real_odds_backtest.py
 ```
 
-### Final Step — Build comparison dataset and launch dashboard
+### Live tools (standalone, not part of the pipeline above)
 
-**Step 6 — Build master comparison dataset** (combines ELO, model, and real odds):
 ```bash
-python build_comparison_dataset.py
+python six_nations_live.py --api-key YOUR_ODDS_API_KEY
+python predict.py --home "New Zealand" --away "South Africa"   # currently non-functional, see note above
 ```
-Requires: `comparison_dataset.csv`, trained models (`model_xgb.json`, `calibrator.pkl`, `spread_model.json`)
-Outputs: `comparison_dataset.csv`
-
-**Step 7 — Launch the dashboard:**
-```bash
-streamlit run comparison_dashboard.py
-```
-
-## Dashboard Tabs
-
-1. **Calibration** — Brier scores measuring prediction accuracy vs outcomes
-2. **Win Probability** — Scatter plots: ELO vs XGBoost vs market odds
-3. **Spread Comparison** — Predicted vs actual game margins
-4. **Value Bets** — High-confidence disagreements between model and bookmakers
-5. **ROI Curves** — Simulated returns at varying probability thresholds
-6. **Game Explorer** — Drill-down for individual matchups

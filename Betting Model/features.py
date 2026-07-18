@@ -39,9 +39,9 @@ import numpy as np
 from datetime import datetime
 from collections import defaultdict, deque
 
-ELO_PATH    = os.path.join("..", "ELOR", "Datasets", "ELO.csv")
-META_PATH   = "match_meta.csv"
-OUT_PATH    = "features.csv"
+ELO_PATH    = os.path.join("..", "ELOR", "data", "output", "ELO.csv")
+META_PATH   = os.path.join("data", "input", "match_meta.csv")
+OUT_PATH    = os.path.join("data", "output", "features.csv")
 
 DATE_FORMATS = ["%m/%d/%Y", "%d/%m/%Y", "%d %b %Y", "%Y-%m-%d"]
 

@@ -1,11 +1,12 @@
 # Article drafts (local only)
 Articles/
 
-# Reinforcement Learning raw frames and large model files
-Reinforcement Learning/frames_raw/
-Reinforcement Learning/videos/
-Reinforcement Learning/artefact/
-Reinforcement Learning/yolov8m.pt
+# Reinforcement Learning raw frames and large model files (project archived,
+# see archive/Reinforcement Learning/README.md)
+archive/Reinforcement Learning/frames_raw/
+archive/Reinforcement Learning/videos/
+archive/Reinforcement Learning/artefact/
+archive/Reinforcement Learning/yolov8m.pt
 
 # Python cache
 __pycache__/
@@ -16,31 +17,37 @@ __pycache__/
 .ipynb_checkpoints/
 *_executed.ipynb
 
-# Local backups and temp files
-ELOR/Datasets/fixtures_backup.csv
-ELOR/Datasets/fixtures_pre_github_merge.csv
-ELOR/Datasets/ELO_save.csv
+# Local backups and temp files -- pre-API-migration fixtures snapshots, kept for
+# provenance but not tracked (see ELOR/README.md)
+ELOR/archive/datasets_backups/fixtures_backup.csv
+ELOR/archive/datasets_backups/fixtures_pre_github_merge.csv
+ELOR/archive/datasets_backups/ELO_save.csv
+
+# Diagnostic run log, overwritten every pipeline run, nothing reads it back --
+# previously grew to 74MB tracked in git before this was ignored
+ELOR/data/output/elo_log.txt
 
 # Source data files (download manually)
-Betting Model/rugby_union.xlsx
-Betting Model/super_rugby_raw.xlsx
+Betting Model/data/input/rugby_union.xlsx
+Betting Model/archive/comparison_dashboard/super_rugby_raw.xlsx
 
-# Removed/superseded scripts and artefacts (kept locally, not tracked)
-Betting Model/model.py
-Betting Model/model_xgb.json
-Betting Model/model_lr.pkl
-Betting Model/calibrator.pkl
-Betting Model/model_eval.csv
-Betting Model/fetch_odds.py
-Betting Model/build_comparison_dataset.py
-Betting Model/comparison_dashboard.py
-Betting Model/comparison_dataset.csv
-Betting Model/spread_model.py
-Betting Model/spread_model.json
-Betting Model/spread_predictions.csv
-Betting Model/spread_summary.csv
-ELOR/Datasets/fixtures_api.csv
-ELOR/Datasets/results.csv
+# Removed/superseded scripts and artefacts (kept locally, not tracked; see
+# Betting Model/README.md's archive/ section)
+Betting Model/archive/superseded_model/model.py
+Betting Model/archive/superseded_model/model_xgb.json
+Betting Model/archive/superseded_model/model_lr.pkl
+Betting Model/archive/superseded_model/calibrator.pkl
+Betting Model/archive/superseded_model/model_eval.csv
+Betting Model/archive/fetch_odds.py
+Betting Model/archive/comparison_dashboard/build_comparison_dataset.py
+Betting Model/archive/comparison_dashboard/comparison_dashboard.py
+Betting Model/archive/comparison_dashboard/comparison_dataset.csv
+Betting Model/archive/spread_model_experiment/spread_model.py
+Betting Model/archive/spread_model_experiment/spread_model.json
+Betting Model/archive/spread_model_experiment/spread_predictions.csv
+Betting Model/archive/spread_model_experiment/spread_summary.csv
+ELOR/archive/datasets_backups/fixtures_api.csv
+ELOR/archive/datasets_backups/results.csv
 
 # Rugby data collection (rugby_data_collection_instructions.md)
 # Python venv used for the collection scripts -- reproducible via requirements, not tracked
