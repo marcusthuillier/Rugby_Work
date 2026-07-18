@@ -15,8 +15,8 @@ Outputs: era_rankings.csv  (columns: Era, Rank, Team, Avg_ELO)
 import pandas as pd
 import os
 
-ELO_PATH = os.path.join("Datasets", "ELO.csv")
-OUT_PATH = "era_rankings.csv"
+ELO_PATH = os.path.join("data", "output", "ELO.csv")
+OUT_PATH = os.path.join("data", "output", "era_rankings.csv")
 
 ERAS = [
     ("Pre-WW1",       lambda y: y <= 1914),

@@ -13,13 +13,13 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
-DATASETS = os.path.join("Datasets")
-ELO_CSV         = os.path.join(DATASETS, "ELO.csv")
-RANKINGS_CSV    = os.path.join(DATASETS, "get_rank.csv")
-PERFORMANCE_CSV = os.path.join(DATASETS, "performance.csv")
-UPSETS_CSV      = "upsets.csv"
-HISTORY_CSV     = "elo_history.csv"
-ERA_CSV         = "era_rankings.csv"
+DATA_OUT = os.path.join("data", "output")
+ELO_CSV         = os.path.join(DATA_OUT, "ELO.csv")
+RANKINGS_CSV    = os.path.join(DATA_OUT, "get_rank.csv")
+PERFORMANCE_CSV = os.path.join(DATA_OUT, "performance.csv")
+UPSETS_CSV      = os.path.join(DATA_OUT, "upsets.csv")
+HISTORY_CSV     = os.path.join(DATA_OUT, "elo_history.csv")
+ERA_CSV         = os.path.join(DATA_OUT, "era_rankings.csv")
 
 HOME_ADVANTAGE = 75
 

@@ -6,9 +6,10 @@ from tqdm import tqdm
 from typing import Tuple
 import logging
 
-# Set up logging configuration
-logging.basicConfig(filename='elo_log.txt', level=logging.INFO,
-                    format='%(asctime)s - %(levelname)s - %(message)s')
+# Set up logging configuration (overwrite each run -- nothing reads this file back,
+# it's diagnostic only, and it grew to 74MB over ~20 months of unbounded appending)
+logging.basicConfig(filename='data/output/elo_log.txt', level=logging.INFO,
+                    format='%(asctime)s - %(levelname)s - %(message)s', filemode='w')
 
 # Function to initialize ELO ratings and calculate the game margin
 def set_ELO(df: pd.DataFrame) -> pd.DataFrame:

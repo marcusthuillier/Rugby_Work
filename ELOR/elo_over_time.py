@@ -8,8 +8,8 @@ Outputs: elo_history.csv  (columns: Date, Year, Team, ELO)
 import pandas as pd
 import os
 
-ELO_PATH = os.path.join("Datasets", "ELO.csv")
-OUT_PATH = "elo_history.csv"
+ELO_PATH = os.path.join("data", "output", "ELO.csv")
+OUT_PATH = os.path.join("data", "output", "elo_history.csv")
 
 DATE_FORMATS = ["%m/%d/%Y", "%d/%m/%Y", "%d %b %Y", "%Y-%m-%d"]
 
@@ -44,7 +44,7 @@ def main():
     history.to_csv(OUT_PATH, index=False)
 
     last_date = history["Date"].max().date()
-    with open("last_updated.txt", "w") as f:
+    with open(os.path.join("data", "output", "last_updated.txt"), "w") as f:
         f.write(str(last_date))
 
     print(f"Saved {len(history):,} rows to {OUT_PATH}")

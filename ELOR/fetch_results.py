@@ -180,7 +180,7 @@ def main():
                         help="Full rebuild: fetch all history from the API and replace fixtures.csv")
     args = parser.parse_args()
 
-    fixtures_path = os.path.join("Datasets", "fixtures.csv")
+    fixtures_path = os.path.join("data", "input", "fixtures.csv")
     end_date = datetime.today().strftime("%Y-%m-%d")
 
     if args.replace:
