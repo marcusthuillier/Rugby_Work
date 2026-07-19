@@ -1,0 +1,10 @@
+{
+  "K_att": 20,
+  "K_def": 20,
+  "home_advantage_points": 30,
+  "baseline_score": 22.56,
+  "calibration_coef": 0.009839115495926233,
+  "calibration_intercept": 0.3355770793688105,
+  "cv_brier": 0.1864,
+  "full_history_brier": 0.1822
+}

@@ -31,7 +31,7 @@ SPORT_KEY     = "rugbyunion_six_nations"
 BASE_URL      = "https://api.the-odds-api.com/v4"
 ELO_PATH      = os.path.join("..", "ELOR", "data", "output", "get_rank.csv")
 OUT_PATH      = os.path.join("data", "output", "six_nations_picks.csv")
-HOME_ADVANTAGE = 75.0  # ELO points — matches ELOR system
+HOME_ADVANTAGE = 125.0  # ELO points — matches ELOR system (recalibrated 2026-07-19)
 
 # Map from The Odds API team names to our ELO team names
 TEAM_ALIASES = {

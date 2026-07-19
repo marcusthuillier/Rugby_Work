@@ -41,7 +41,10 @@ def Probability(teamhome: float, teamaway: float) -> float:
         return 0.5  # Default probability in case of an error
 
 # Function to update ELO ratings after a game
-def EloRating(Rating_home: float, Rating_away: float, diff: int, K: int, d: float, home_advantage: float = 75) -> Tuple[float, float, float, float]: 
+# home_advantage default recalibrated 2026-07-19 from 75 -> 125 via grid search
+# against Brier score over the full match history (see elo_calibration_check.py);
+# 75 was never tuned, just the value the system happened to launch with.
+def EloRating(Rating_home: float, Rating_away: float, diff: int, K: int, d: float, home_advantage: float = 125) -> Tuple[float, float, float, float]:
     try:
         # Adjust Home rating to simulate home advantage
         Rating_home += home_advantage
@@ -115,7 +118,11 @@ def update_ELO(df: pd.DataFrame) -> pd.DataFrame:
             # Retrieve game margin and outcome type
             diff = int(df.at[x, 'Margin'])
             d = df.at[x, 'Home_Away_Draw']
-            K = 40
+            # Recalibrated 2026-07-19 from 40 -> 20 via grid search against Brier
+            # score over the full match history (see elo_calibration_check.py):
+            # K=40/home_adv=75 (the launch defaults, never tuned) scored Brier
+            # 0.1901; K=20/home_adv=125 scores 0.1842.
+            K = 20
 
             # Calculate updated ELO ratings and win probabilities for the current game
             Home_Rating_Updated, Away_Rating_Updated, Prob_Home, Prob_Away = EloRating(Ratinghome, Ratingaway, diff, K, d)

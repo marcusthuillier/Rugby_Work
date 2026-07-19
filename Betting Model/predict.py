@@ -43,7 +43,7 @@ FEATURE_COLS = [
     "away_experience",
 ]
 
-HOME_ADVANTAGE = 75
+HOME_ADVANTAGE = 125  # matches ELOR/functions.py (recalibrated 2026-07-19)
 
 COMPETITION_WEIGHTS = {
     "rugby world cup": 1.0,

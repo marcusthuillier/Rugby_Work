@@ -1,0 +1,10 @@
+{
+  "current_K": 40,
+  "current_home_advantage": 75,
+  "current_brier": 0.1901,
+  "best_K": 20,
+  "best_home_advantage": 125,
+  "best_brier": 0.1842,
+  "improvement": 0.0059,
+  "note": "cor correction factor in EloRating() is effectively a no-op (~1.0 always) due to a 0.001 scaling factor applied to a value bounded [-1,1] -- flagged, not changed, in this pass."
+}

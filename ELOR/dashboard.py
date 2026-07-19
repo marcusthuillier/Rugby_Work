@@ -21,7 +21,7 @@ UPSETS_CSV      = os.path.join(DATA_OUT, "upsets.csv")
 HISTORY_CSV     = os.path.join(DATA_OUT, "elo_history.csv")
 ERA_CSV         = os.path.join(DATA_OUT, "era_rankings.csv")
 
-HOME_ADVANTAGE = 75
+HOME_ADVANTAGE = 125  # recalibrated 2026-07-19, see functions.py
 
 
 # ── Loaders ────────────────────────────────────────────────────────────────────

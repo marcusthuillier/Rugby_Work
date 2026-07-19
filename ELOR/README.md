@@ -18,6 +18,8 @@ Publication: [Northwestern MSIA Blog, January 2019](https://sites.northwestern.e
 | `functions.py` | Core ELO calculation functions |
 | `main.ipynb` | Main ELO processing notebook — canonical source, executed in place by `update_data.py` |
 | `calibration_plot.py` | Optional/manual diagnostic — plots predicted vs. observed win probability. Not part of the automated pipeline; run by hand when you want to sanity-check calibration. |
+| `elo_calibration_check.py` | Diagnostic — grid-searches K/home_advantage against the existing `EloRating()` formula to check the hyperparameters are actually tuned, not just launch defaults. Not part of the automated pipeline. |
+| `attack_defense_elo.py` | Separate, additive model — splits the single ELO rating into per-team Attack/Defense sub-ratings. Independent of the main pipeline (reads the same `data/input/fixtures.csv`, writes its own output files). See "Attack/Defense split" below. |
 
 `archive/` holds superseded/dead files kept for reference only (not read by anything):
 one-time backup snapshots of the fixtures data from before the World Rugby API migration,
@@ -39,6 +41,9 @@ manual notebook-execution snapshot.
 | `data/output/last_updated.txt` | Date of the most recent match in `elo_history.csv` |
 | `data/output/calibration_plot.png` | Output of the optional `calibration_plot.py` diagnostic |
 | `data/output/elo_log.txt` | Diagnostic run log — overwritten each run, nothing reads it back |
+| `data/output/elo_calibration_check.json` | Output of the K/home_advantage grid search diagnostic |
+| `data/output/attack_defense_ratings.csv` | Per-team Attack, Defense, Net, and Imbalance ratings from `attack_defense_elo.py` |
+| `data/output/attack_defense_meta.json` | Attack/Defense model's calibrated hyperparameters and fit quality |
 
 ## Setup
 
@@ -73,6 +78,73 @@ streamlit run dashboard.py
 python predictor.py --home "New Zealand" --away "South Africa"
 python predictor.py --home "Ireland" --away "England" --neutral
 ```
+
+## Hyperparameter recalibration (2026-07-19)
+
+`functions.py`'s K-factor and home-advantage constant were launch defaults (K=40,
+home_advantage=75) that had never actually been checked against the data. Ran a grid
+search (`elo_calibration_check.py`, reusing the exact existing `EloRating()` formula, not
+a reimplementation) scoring every combination by Brier score over the complete match
+history:
+
+| | K | home_advantage | Brier score |
+|---|---|---|---|
+| Old default | 40 | 75 | 0.1901 |
+| **Recalibrated (now live)** | **20** | **125** | **0.1842** |
+
+Applied to `functions.py` and every other file that hardcoded the old home-advantage
+value for consistency (`dashboard.py`, `predictor.py`, `Betting Model/predict.py`,
+`Betting Model/six_nations_live.py`). Verified live: the regenerated `data/output/ELO.csv`
+scores exactly 0.1842, matching the diagnostic's prediction.
+
+One thing found but **not** changed: `EloRating()`'s `cor` correction factor
+(`2.2 / ((P_home - P_away) * 0.001 + 2.2)`) is effectively a no-op — the `0.001` scaling
+means it always evaluates to ~1.0 regardless of the actual probability gap, even though
+it's clearly meant to dampen updates when the model is already confident. Flagged for a
+future pass, not fixed here (changing the formula itself, vs. tuning its existing
+knobs, is a bigger design decision).
+
+## Attack/Defense split (`attack_defense_elo.py`)
+
+A second, independent rating per team — **Attack** (scoring ability) and **Defense**
+(ability to prevent scoring) — instead of one blended overall rating. Fully additive:
+reads the same `data/input/fixtures.csv`, writes its own output files, does not touch
+or depend on the main single-Elo pipeline. Each match is treated as two sub-games (Home's
+attack vs. Away's defense, and vice versa), with expected score computed the same
+Elo-style way as the main system, applied to a league-average baseline score instead of
+to a win probability.
+
+**This went through two real bugs before it worked, both worth knowing about if you touch
+this file:**
+
+1. **Wrong probability conversion.** The first version reused the main system's `/400`
+   win-probability convention on the new attack/defense rating scale — but that convention
+   was never validated for this different scale, and it scored *worse* than the existing
+   single Elo (Brier 0.2001 vs. 0.1901). Fix: fit a proper logistic regression (net
+   attack-defense differential → win probability) instead of assuming `/400` carries over.
+   This alone flipped it to beating the single-Elo system.
+2. **Asymmetric residual.** Scores can't go below zero but can go arbitrarily above
+   expectation, so updating ratings from a raw point difference structurally inflates a
+   blowout winner's Attack more than it deflates their Defense (and the reverse for the
+   loser) — confirmed by checking that the "defense-heavy" list was dominated entirely by
+   weak nations even restricted to teams with 100+ matches, which is a real bias, not
+   noise. Fix: use a log-ratio residual (`log(actual/expected)`), symmetric regardless of
+   which side of "expected" a score falls on.
+3. **(Separate bug, in the reporting code, not the ratings themselves)**: the "imbalance"
+   metric was originally `(Attack-1500)-(1500-Defense)`, which algebraically collapses to
+   `Attack+Defense-3000` — identical to `Net`, i.e. it wasn't measuring attack-vs-defense
+   skill at all, just re-deriving overall team strength. Fixed to the correct
+   `Attack - Defense`. Caught because the "attack-heavy" and "top by Net" leaderboards were
+   suspiciously identical.
+
+**Current state**: Brier score 0.1822 — genuinely beats the (now also recalibrated)
+single-Elo system's 0.1842. Imbalance leaderboard (50+ matches only — noisy below that)
+is now sensibly mixed by team strength rather than just re-sorting by who's good overall:
+Barbarians/Argentina/France/Spain read as attack-heavy, Sale/Lyon/Cardiff Blues/Moldova as
+defense-heavy relative to their own attack.
+
+Run standalone: `python attack_defense_elo.py` (not part of `update_data.py`'s chain yet —
+re-run by hand after refreshing `fixtures.csv`).
 
 ## Dashboard Tabs
 

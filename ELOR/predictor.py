@@ -17,7 +17,7 @@ import os
 import pandas as pd
 
 RANKINGS_PATH = os.path.join("data", "output", "get_rank.csv")
-HOME_ADVANTAGE = 75  # ELO points, same as functions.py
+HOME_ADVANTAGE = 125  # ELO points, same as functions.py (recalibrated 2026-07-19)
 
 
 def _probability(rating_a: float, rating_b: float) -> float:
