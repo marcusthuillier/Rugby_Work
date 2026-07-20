@@ -20,6 +20,8 @@ Publication: [Northwestern MSIA Blog, January 2019](https://sites.northwestern.e
 | `calibration_plot.py` | Optional/manual diagnostic — plots predicted vs. observed win probability. Not part of the automated pipeline; run by hand when you want to sanity-check calibration. |
 | `elo_calibration_check.py` | Diagnostic — grid-searches K/home_advantage against the existing `EloRating()` formula to check the hyperparameters are actually tuned, not just launch defaults. Not part of the automated pipeline. |
 | `attack_defense_elo.py` | Separate, additive model — splits the single ELO rating into per-team Attack/Defense sub-ratings. Independent of the main pipeline (reads the same `data/input/fixtures.csv`, writes its own output files). See "Attack/Defense split" below. |
+| `combined_rating_test.py` | Tests whether combining single-Elo and Attack/Defense actually beats either alone (it does — but a naive fitted blend overfits; a plain 50/50 average wins under cross-validation). See "Combining all three ratings" below. |
+| `predict_upcoming.py` | Predicts not-yet-played matches, fetched live from the World Rugby API. See "Predicting upcoming matches" below. |
 
 `archive/` holds superseded/dead files kept for reference only (not read by anything):
 one-time backup snapshots of the fixtures data from before the World Rugby API migration,
@@ -145,6 +147,53 @@ defense-heavy relative to their own attack.
 
 Run standalone: `python attack_defense_elo.py` (not part of `update_data.py`'s chain yet —
 re-run by hand after refreshing `fixtures.csv`).
+
+## Combining all three ratings (`combined_rating_test.py`)
+
+Tested empirically, not assumed: does combining single-Elo with Attack/Defense actually
+predict better than either alone?
+
+| Method | Brier score |
+|---|---|
+| Single Elo alone | 0.1842 |
+| Attack/Defense alone | 0.1822 |
+| **Simple 50/50 average** | **0.1798** ← best |
+| Fitted logistic blend (in-sample) | 0.1803 |
+| Fitted logistic blend (5-fold CV) | 0.1843 |
+
+The plain unweighted average wins. A "smarter" fitted blend (learning optimal weights for
+each) looks good in-sample but is actually the *worst* method once properly
+cross-validated — the two probability estimates are correlated enough that there isn't
+much independent signal for 2 free parameters to learn from, so the fit picks up noise.
+Don't reach for a fancier combination without checking it beats plain averaging first.
+
+Only the Attack/Defense side can produce an actual predicted score/margin (single Elo only
+gives win/loss/draw probability) — see `predict_upcoming.py` below for where that gets used.
+
+## Predicting upcoming matches (`predict_upcoming.py`)
+
+Fetches not-yet-played fixtures directly from the World Rugby API (read-only, never
+touches `fixtures.csv`) and predicts each one using the current ratings: single-Elo win
+probability, Attack/Defense win probability *and* predicted score, and the combined
+(50/50 average) probability.
+
+```bash
+python predict_upcoming.py --days 90
+```
+
+**Neutral-venue handling, added after a real bug was found**: the script originally
+trusted the API's team order (`teams[0]` = home) unconditionally. Checking the API's own
+`venue` field directly showed this is wrong for competitions with centralized/rotating
+venues — e.g. a Pacific Nations Cup fixture listed as "Fiji vs Canada" was actually being
+played in Japan, so Fiji was getting a home-advantage boost it doesn't get. Fixed:
+home advantage (in both the Elo and Attack/Defense terms) is now only applied when the
+venue's country actually matches the listed home team's country (via
+`TEAM_COUNTRY_ALIASES` for non-country teams like NZ provincial sides); everything else
+is treated as neutral. Every prediction records `venue` and `neutral_venue` so this is
+auditable per match, not a silent assumption.
+
+Matches where either team has no current rating (data/output/upcoming_predictions_skipped.csv)
+are skipped, not guessed.
 
 ## Dashboard Tabs
 

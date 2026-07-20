@@ -1,0 +1,31 @@
+date,competition,home_team,away_team,venue,neutral_venue,home_elo,away_elo,p_home_elo,p_home_attack_defense,p_home_combined,predicted_home_score,predicted_away_score,predicted_margin
+2026-09-12,Bunnings Warehouse NPC 2026,Northland,Waikato,Semenoff Stadium,False,1505,1581,0.57,0.619,0.595,23.0,21.1,2.0
+2026-09-12,Pacific Nations Cup 2026,Fiji,Canada,Hanazono Rugby Stadium,True,2046,1428,0.972,0.929,0.951,49.6,13.4,36.1
+2026-09-12,Bunnings Warehouse NPC 2026,Canterbury,Wellington,One New Zealand Stadium,False,1811,1535,0.91,0.807,0.859,40.0,21.1,19.0
+2026-09-12,Pacific Nations Cup 2026,Japan,USA,Hanazono Rugby Stadium,False,1864,1707,0.835,0.9,0.868,40.3,13.5,26.8
+2026-09-13,Bunnings Warehouse NPC 2026,Hawke's Bay,North Harbour,McLean Park,False,1608,1362,0.894,0.852,0.873,35.4,15.5,19.9
+2026-09-13,Bunnings Warehouse NPC 2026,Southland,Bay of Plenty,Invercargill Rugby Park,False,1432,1603,0.434,0.288,0.361,12.6,26.0,-13.4
+2026-09-17,Bunnings Warehouse NPC 2026,Counties Manukau,Otago,Navigation Homes Stadium,False,1572,1763,0.406,0.462,0.434,28.5,37.9,-9.4
+2026-09-18,Bunnings Warehouse NPC 2026,Tasman,Auckland,Lansdowne Park,False,1518,1546,0.636,0.553,0.594,26.8,28.8,-2.0
+2026-09-19,Bunnings Warehouse NPC 2026,Bay of Plenty,Hawke's Bay,Tauranga Domain,False,1603,1608,0.666,0.701,0.684,23.6,17.5,6.2
+2026-09-19,Bunnings Warehouse NPC 2026,Waikato,Manawatu,FMG Stadium,False,1581,1416,0.841,0.773,0.807,36.4,21.6,14.7
+2026-09-19,Bunnings Warehouse NPC 2026,Wellington,Northland,Sky Stadium,False,1535,1505,0.709,0.759,0.734,36.2,22.5,13.7
+2026-09-20,Bunnings Warehouse NPC 2026,North Harbour,Canterbury,North Harbour Stadium,False,1362,1811,0.134,0.259,0.197,15.3,34.5,-19.1
+2026-09-20,Bunnings Warehouse NPC 2026,Taranaki,Southland,Stadium Taranaki,False,1583,1432,0.83,0.869,0.85,32.3,13.0,19.4
+2026-09-24,Bunnings Warehouse NPC 2026,Tasman,Bay of Plenty,Trafalgar Park,False,1518,1603,0.557,0.413,0.485,19.2,28.7,-9.5
+2026-09-25,Bunnings Warehouse NPC 2026,Auckland,Manawatu,Eden Park,False,1546,1416,0.813,0.817,0.815,41.5,21.0,20.5
+2026-09-26,Bunnings Warehouse NPC 2026,Northland,Counties Manukau,Semenoff Stadium,False,1505,1572,0.583,0.559,0.571,25.9,27.5,-1.5
+2026-09-26,Bunnings Warehouse NPC 2026,Canterbury,Southland,One New Zealand Stadium,False,1811,1432,0.948,0.925,0.936,38.6,10.8,27.7
+2026-09-26,Bunnings Warehouse NPC 2026,North Harbour,Otago,North Harbour Stadium,False,1362,1763,0.17,0.288,0.229,19.3,39.9,-20.6
+2026-09-27,Bunnings Warehouse NPC 2026,Wellington,Waikato,Sky Stadium,False,1535,1581,0.612,0.732,0.672,35.2,23.8,11.4
+2026-09-27,Bunnings Warehouse NPC 2026,Hawke's Bay,Taranaki,McLean Park,False,1608,1583,0.703,0.664,0.684,25.5,20.8,4.7
+2026-09-27,Men's Internationals 2026,Australia,South Africa,Perth Stadium,False,2048,2543,0.106,0.201,0.154,14.1,38.3,-24.3
+2026-10-01,Bunnings Warehouse NPC 2026,Otago,Auckland,Forsyth Barr Stadium,False,1763,1546,0.877,0.8,0.839,38.8,20.9,17.9
+2026-10-02,Bunnings Warehouse NPC 2026,Southland,Northland,Invercargill Rugby Park,False,1432,1505,0.574,0.519,0.546,18.6,21.6,-3.1
+2026-10-03,Bunnings Warehouse NPC 2026,Manawatu,Canterbury,CET Arena,False,1416,1811,0.174,0.242,0.208,18.3,43.4,-25.1
+2026-10-03,Bunnings Warehouse NPC 2026,Counties Manukau,Hawke's Bay,Navigation Homes Stadium,False,1572,1608,0.625,0.566,0.595,27.1,28.3,-1.2
+2026-10-03,Bunnings Warehouse NPC 2026,Waikato,Tasman,FMG Stadium,False,1581,1518,0.747,0.685,0.716,30.0,23.2,6.8
+2026-10-04,Bunnings Warehouse NPC 2026,Taranaki,Wellington,Stadium Taranaki,False,1583,1535,0.73,0.695,0.712,33.6,25.3,8.3
+2026-10-04,Bunnings Warehouse NPC 2026,Bay of Plenty,North Harbour,Tauranga Domain,False,1603,1362,0.892,0.878,0.885,32.8,12.6,20.2
+2026-10-10,Bledisloe Cup 2026,New Zealand,Australia,Eden Park,False,2432,2048,0.949,0.836,0.893,38.6,18.1,20.5
+2026-10-17,Bledisloe Cup 2026,Australia,New Zealand,Stadium Australia,False,2048,2432,0.184,0.409,0.296,21.5,32.5,-11.0
