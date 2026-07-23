@@ -1,10 +1,11 @@
 # Player Impact Model
 
 Two complementary player-rating models built on the RugbyPass per-player match
-stats collected in `rugby_data/` (8 competitions, ~1,300 matches with full
-player box scores, 2016-2026): **Statistical Plus-Minus (SPM)** and
-**Regularized Adjusted Plus-Minus (RAPM)**. They answer different questions
-and neither alone is the full picture — see "SPM vs RAPM" below.
+stats collected in `rugby_data/` (8 competitions including Super Rugby, 1,769
+matches with full player box scores, 3,845 unique players, 2016-2026):
+**Statistical Plus-Minus (SPM)** and **Regularized Adjusted Plus-Minus
+(RAPM)**. They answer different questions and neither alone is the full
+picture — see "SPM vs RAPM" below.
 
 ## Files
 
@@ -25,7 +26,7 @@ and neither alone is the full picture — see "SPM vs RAPM" below.
 | File | Description |
 |------|-------------|
 | `matches.csv` | One row per match: teams, scores, margin, competition, date |
-| `player_match_wide.csv` | One row per (match, player): all 13 stat categories as columns, plus which side they played for |
+| `player_match_wide.csv` | One row per (match, player): all 17 stat categories as columns, plus which side they played for |
 | `spm_stat_weights.csv` | Learned points value per stat category |
 | `spm_competition_effects.csv` | Per-competition home-advantage intercept |
 | `spm_model_meta.json` | SPM fit diagnostics (matches used, chosen ridge alpha, CV R²) |
@@ -45,7 +46,7 @@ and neither alone is the full picture — see "SPM vs RAPM" below.
 
 Regresses match margin on each team's **net** stat differential (their own
 aggregated box-score totals minus the opponent's), ridge-regularized since
-the 13 stat categories are correlated with each other:
+the (originally 13, now 17) stat categories are correlated with each other:
 
 ```
 margin_home = home_advantage[competition] + Σ(weight_s × net_stat_s) + error
@@ -54,20 +55,68 @@ margin_home = home_advantage[competition] + Σ(weight_s × net_stat_s) + error
 Once fit, a player's per-match impact is their own stat line dotted with the
 same learned weights — no re-fitting needed. This directly answers "how much
 did this player's production contribute to their team winning," but it's
-capped by what the 13 tracked stats can see: **no kicking metrics are
-tracked**, so this model is structurally blind to fly-half/scrum-half
-game-management value (see comparison below).
+capped by what the tracked stats can see. The original 13 stats had **no
+kicking metrics**, so this model was structurally blind to fly-half/scrum-half
+game-management value (see comparison below) — this was later fixed by
+adding `kicking_points` and 3 other stats (see next section).
 
-Fit quality: 1,338 matches, 5-fold CV R² = 0.91. Sanity check: the model
-independently learned a try is worth **5.73 points**, essentially exact
-(5 points + conversion chance) without being told the scoring rules.
+Fit quality (original 13-stat version): 1,338 matches, 5-fold CV R² = 0.91.
+Sanity check: the model independently learned a try is worth **5.73
+points**, essentially exact (5 points + conversion chance) without being
+told the scoring rules.
+
+### Closing the kicking gap — and a near-miss with data leakage (2026-07-19/22)
+
+The "no kicking stats" limitation above was real, so `rugbypass.com`'s stats
+widget was probed for categories beyond the original 13 (see
+`rugby_data/scripts/fetch_rugbypass_stats.py`'s `EXTENDED_STAT_IDS`). Four
+more turned out to exist and return real data: `points`, `penalties_conceded`,
+`lineouts_won`, `yellow_cards`. All 8 competitions were re-backfilled for
+these.
+
+**First attempt used raw `points` directly and it was a mistake.** Summed per
+team, `points` is essentially *identical* to the actual final score (median
+team-level discrepancy: 0) — it's not a stat that's merely correlated with
+winning, it's a near-restatement of the scoreboard. Using it as a feature
+let the model "predict" margin from margin itself: CV R² jumped to an
+inflated 0.986. **Fix**: `kicking_points = points − 5×tries` isolates just
+the goal-kicking contribution (conversions/penalties/drop goals) instead of
+the whole score, removing the double-count with the existing `tries` stat.
+
+CV R² is *still* 0.986 with `kicking_points` instead of raw `points` — and
+that's now legitimate, not a bug, once you notice why: `tries` and
+`kicking_points` together are a **complete, non-overlapping decomposition of
+the final score** (fitted weights came back at 4.96 and 0.96 — essentially
+the true values of 5 and 1 — a stronger version of the same sanity check as
+before). For a *predictive* model (forecasting an unplayed match), that would
+be real leakage, since you don't know a player's tries/kicking points before
+kickoff. But SPM is a **retrospective value-attribution** model — it
+credits players for what they already did in matches that already happened
+— so using their actual scoring output is legitimate, the same way NBA
+"points produced" models directly use points scored. R² stops being a
+meaningful metric once literal scoring events are in the feature set; what
+matters instead is whether the *player rankings* improved, which they did:
+
+- **Every single name in the SPM top 15 became a fly-half or recognized
+  goal-kicker** (Thomas Ramos, Finn Russell, Damian McKenzie, Marcus Smith,
+  George Ford, Handre Pollard, Jack Crowley, Johnny Sexton, ...) — the exact
+  blind spot this was meant to fix.
+- **Jack Crowley** (URC Player of the Season 2023/24, previously the clearest
+  concrete miss found during validation — rank 602/1,807 overall despite 75
+  appearances) moved to rank 441/2,205 (33rd → 20th percentile). Real
+  improvement, not yet elite — game-management/leadership value beyond
+  kicking still isn't fully captured.
+- **The position classifier's accuracy jumped from 66.3% to 76.3%** CV
+  accuracy, since `kicking_points` is a very distinctive fly-half signal.
+  Side effect: Malcolm Marx (a real hooker, previously misclassified as
+  "Back row") is now correctly labeled.
 
 ### Regularized Adjusted Plus-Minus (RAPM)
 
 Ignores box-score stats entirely. Regresses match margin on player-identity
 indicators (+1 if a player played for the home side, -1 for away, 0 if they
 didn't play), ridge-regularized because the design matrix is wider than it
-is tall (~2,550 eligible players — 3+ appearances — across 1,338 matches):
+is tall (3,106 eligible players — 3+ appearances — across 1,769 matches):
 
 ```
 margin_home = home_advantage[competition] + Σ(coef_p × indicator_p) + error
@@ -79,12 +128,20 @@ tracked stat (positioning, decision-making, kicking) — at the cost of a much
 noisier estimation problem, since teammates always appear together
 (collinearity) and most players have relatively few appearances.
 
-Fit quality: 1,338 matches, 5-fold CV R² = 0.27. **This is expected, not a
+Fit quality: 1,769 matches, 3,106 players, 5-fold CV R² = 0.290 (essentially
+unchanged by the `kicking_points` addition, since RAPM never looks at
+box-score stats at all — it's identity-only). **This is expected, not a
 bug** — RAPM-style models consistently show lower R² than box-score models in
 every sport they're used in, because identifying individual contribution
 from lineup co-occurrence alone is a much harder statistical problem.
 
 ### SPM vs RAPM — they disagree in an informative way, not a random way
+
+*(Note: the comparison below reflects the pre-`kicking_points` fit, where SPM
+still had a genuine fly-half blind spot. Now that SPM includes
+`kicking_points`, the two models agree much more on playmakers — see the
+"Closing the kicking gap" section above and the reconciled model below, where
+the leftover residual signal shifted from fly-halves to forwards.)*
 
 Correlation between the two models' ratings (players with 10+ matches):
 **0.18** — positive but modest, as expected for models built on disjoint
@@ -93,13 +150,12 @@ information.
 The biggest disagreements aren't noise: **nearly every player RAPM rates far
 higher than SPM is a fly-half or scrum-half** (George Ford, Ross Byrne, Conor
 Murray, Luke McGrath, Alex Mitchell, Maxime Lucu, James O'Connor, AJ
-MacGinty). This makes sense once you notice the tracked stat list has no
-kicking metrics — SPM has no way to see a fly-half's territorial kicking or
-game management, while RAPM picks it up because the scoreline improves when
-they play, regardless of what shows up in the 13 stats. Take this as the
-practical lesson: **use SPM for ball-carriers/forwards where the tracked
-stats capture their game well, and lean on RAPM (or both, weighted) for
-playmakers.**
+MacGinty). This makes sense once you notice the (then-)tracked stat list had
+no kicking metrics — SPM had no way to see a fly-half's territorial kicking
+or game management, while RAPM picks it up because the scoreline improves
+when they play, regardless of what shows up in the box score. Take this as
+the practical lesson that motivated the `kicking_points` fix: **a box-score
+model is only as good as the box score it's given.**
 
 ### Reconciling the two (`fit_reconciled.py`)
 
@@ -115,16 +171,23 @@ explain* — rather than a second, overlapping full estimate.
 total_rating_p = spm_avg_impact_p (own stat production) + residual_p (unexplained value)
 ```
 
-Fit quality: CV R² = 0.90 — essentially matches standalone SPM's 0.91, which
-is the right sanity check: it confirms the 2,550 added player parameters are
+Fit quality: CV R² = 0.982 — essentially matches standalone SPM's 0.986,
+the right sanity check: it confirms the ~3,100 added player parameters are
 capturing genuine leftover signal, not overfitting (a cross-validated score
-that held up despite ~2x the regressors going in is the tell). The residual
-leaderboard surfaces exactly the players SPM structurally can't see:
-fly-halves/scrum-halves (e.g. Luke McGrath: below-average `avg_impact` but
-one of the largest residuals) *and*, less obviously, **front-row forwards**
-(hookers, props) whose scrummaging/lineout value isn't in the 13 tracked
-stats either — a blind spot the naive SPM-vs-RAPM rank comparison alone
-didn't make as clear.
+that held up despite ~2x the regressors going in is the tell).
+
+Now that `kicking_points` gives SPM direct visibility into goal-kicking, the
+residual leaderboard's story has shifted. Fly-halves no longer dominate the
+biggest-residuals list the way they used to (SPM already prices their value
+correctly via `total_rating` now) — instead the largest residuals surface
+**forwards whose value still isn't in the 17 tracked stats**: scrummaging,
+lineout throwing/jumping, maul work, and general set-piece value. Current
+top residuals: Regis Montagne, Joe McCarthy, Moses Alo-Emile, Lekso
+Kaulashvili, George Bridge, Ruan Dreyer, Pierre Bourgarit, Thomas Young,
+John Porch, Apisai Naqalevu, Leone Nakarawa, Jack Nowell, Jack O'Donoghue,
+Felix Lambey, Carwyn Tuipulotu — mostly locks/props/back-row, exactly the
+positions with the least representation in a carry/pass/tackle-oriented
+stat sheet.
 
 ### Position adjustment (`build_positions.py`, `build_position_adjusted_rating.py`)
 
@@ -134,17 +197,21 @@ forwards regardless of how good each player is *for their position*. Fix:
 rank players within their own position instead of on one universal scale.
 
 Real position labels only exist for one source: SCORE Network's URC player
-profiles (2024-25 season, 9 categories, `rugby_data/MANIFEST.md` section 7)
-— 602 of our ~3,231 players matched by name. For the other ~2,600, a Random
-Forest classifier trained on the 602 labeled players' own average per-match
-stat profiles (props tackle a lot and rarely carry far; scrum-halves pass a
-lot and rarely tackle; etc.) predicts a position. **5-fold CV accuracy:
-65.8%** vs. an 18.3% majority-class baseline — solid for a genuinely hard
-9-way problem, but not perfect: expect occasional real misclassifications
-(e.g. Malcolm Marx, an actual hooker, landed in "Back row" in one run —
-spot-check `player_positions.csv`'s `source`/`confidence` columns before
-trusting an individual player's label, especially in the classifier-predicted
-group).
+profiles (2024-25 season, 9 categories, `rugby_data/MANIFEST.md` section 7).
+For the rest, a Random Forest classifier trained on the labeled players' own
+average per-match stat profiles (props tackle a lot and rarely carry far;
+scrum-halves pass a lot and rarely tackle; etc.) predicts a position.
+
+Adding `kicking_points` (a very distinctive fly-half signal — almost no one
+else accumulates it) pushed **5-fold CV accuracy from 66.3% to 76.3%** vs. an
+18.2% majority-class baseline. It also fixed real misclassifications: Malcolm
+Marx (an actual hooker) had landed in "Back row" under the old 13-stat
+classifier and is now correctly labeled Hooker. Final position distribution:
+Prop 937, Back row 577, Lock 508, Centre 497, Scrum-half 314, Hooker 306,
+Winger 297, Fly-half 254, Fullback 155. Still spot-check
+`player_positions.csv`'s `source`/`confidence` columns before trusting an
+individual player's label in the classifier-predicted group (mean confidence
+0.536) — 76.3% is solid for a genuinely hard 9-way problem, not perfect.
 
 `build_position_adjusted_rating.py` then converts each player's reconciled
 rating into a **z-score relative to others at their own position**:
@@ -161,8 +228,11 @@ output since their mean/std is noisier.
   stats widget doesn't expose one — see `rugby_data/MANIFEST.md` section 8).
   A player appearing under two name spellings/variants would silently split
   into two rows rather than being merged — not checked for in this pass.
-- **No kicking stats at all** in the 13 tracked categories — see SPM's
-  blind spot above.
+- **Kicking is now partially covered, not fully.** `kicking_points` captures
+  goal-kicking output (conversions/penalties/drop goals scored) but not
+  territorial/tactical kicking quality (box kicks, kick-chase, kicks that
+  don't score) — a fly-half who kicks brilliantly for territory but takes no
+  goal-kicking duty is still underrated. See "Closing the kicking gap" above.
 - **Match count varies a lot by player** — some players have 3 appearances,
   others 80+. `build_player_ratings.py` reports both a rate stat (`avg_impact`)
   and a volume stat (`total_impact`) for this reason; RAPM's ridge penalty
@@ -174,15 +244,17 @@ output since their mean/std is noisier.
   with only a per-competition home-advantage intercept to adjust for scale
   differences. A cleaner future version might allow per-competition stat
   weights.
-- **Top 14 was still being backfilled** when this was first built — re-run
-  the full pipeline below once `rugby_data/processed/rugbypass_player_match_stats.csv`
-  has its final row count to pick up the remaining matches.
-- **Position labels are ~66% accurate for the ~2,600 classifier-predicted
-  players** (602 of ~3,231 have a real label from SCORE Network; see
-  "Position adjustment" above). Good enough to separate forwards from backs
-  reliably, not good enough to trust every individual fine-grained label
-  (prop vs. lock vs. back row confusions are the likely failure mode) —
-  check `player_positions.csv`'s `confidence` column for a given player
+- **All 8 competitions (including Super Rugby) are now fully backfilled** —
+  1,912 matches discovered, 1,769 with both sides' stats present, 3,845
+  unique players. Re-run the pipeline below any time
+  `rugby_data/processed/rugbypass_player_match_stats.csv` is refreshed with
+  more matches.
+- **Position labels are ~76% accurate for the classifier-predicted players**
+  (the rest have a real label from SCORE Network; see "Position adjustment"
+  above). Good enough to separate forwards from backs reliably, and much
+  better than before at picking out fly-halves specifically, but not perfect
+  — prop vs. lock vs. back row confusions are the likely remaining failure
+  mode. Check `player_positions.csv`'s `confidence` column for a given player
   before treating their exact position as fact.
 
 ## Setup

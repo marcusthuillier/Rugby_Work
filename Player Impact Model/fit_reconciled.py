@@ -51,6 +51,7 @@ STAT_COLS = [
     "defenders_beaten", "tries", "try_assists",
     "completed_tackles", "missed_tackles", "dominant_tackles",
     "turnovers_won", "turnovers_conceded", "passes",
+    "kicking_points", "penalties_conceded", "lineouts_won", "yellow_cards",
 ]
 MIN_APPEARANCES = 3
 

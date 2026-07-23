@@ -1636,3 +1636,278 @@ game_id,competition,date,home_team,away_team,home_score,away_score,margin
 943617,Gallagher Premiership,2025-04-25,Sale,Saracens,25,7,18
 943550,Gallagher Premiership,2024-09-28,Saracens,Sale,45,26,19
 939027,Gallagher Premiership,2024-05-18,Saracens,Sale,10,20,-10
+949222,Super Rugby Pacific,2026-02-28,Brumbies,Blues,30,27,3
+945279,Super Rugby Pacific,2025-03-07,Blues,Brumbies,20,21,-1
+942187,Super Rugby Pacific,2024-06-14,Blues,Brumbies,34,20,14
+939547,Super Rugby Pacific,2024-04-20,Blues,Brumbies,46,7,39
+933884,Super Rugby Pacific,2023-03-04,Blues,Brumbies,20,25,-5
+949283,Super Rugby Pacific,2026-05-30,Chiefs,Blues,59,34,25
+949211,Super Rugby Pacific,2026-02-14,Blues,Chiefs,15,19,-4
+946940,Super Rugby Pacific,2025-06-07,Chiefs,Blues,19,20,-1
+945287,Super Rugby Pacific,2025-03-15,Chiefs,Blues,32,31,1
+945267,Super Rugby Pacific,2025-02-15,Blues,Chiefs,14,25,-11
+949287,Super Rugby Pacific,2026-06-06,Crusaders,Blues,52,31,21
+949266,Super Rugby Pacific,2026-05-08,Crusaders,Blues,36,20,16
+949226,Super Rugby Pacific,2026-03-07,Blues,Crusaders,29,13,16
+946943,Super Rugby Pacific,2025-06-13,Crusaders,Blues,21,14,7
+945308,Super Rugby Pacific,2025-04-18,Crusaders,Blues,25,22,3
+949241,Super Rugby Pacific,2026-03-28,Blues,Fijian Drua,40,15,25
+945323,Super Rugby Pacific,2025-05-09,Fijian Drua,Blues,5,34,-29
+942183,Super Rugby Pacific,2024-06-08,Blues,Fijian Drua,36,5,31
+939504,Super Rugby Pacific,2024-02-23,Blues,Fijian Drua,34,10,24
+933924,Super Rugby Pacific,2023-04-28,Fijian Drua,Blues,14,30,-16
+949216,Super Rugby Pacific,2026-02-21,Force,Blues,32,42,-10
+945318,Super Rugby Pacific,2025-05-02,Blues,Force,40,19,21
+939537,Super Rugby Pacific,2024-04-05,Blues,Force,50,3,47
+933903,Super Rugby Pacific,2023-03-25,Blues,Force,30,17,13
+523112,Super Rugby Pacific,2022-04-29,Force,Blues,18,22,-4
+949251,Super Rugby Pacific,2026-04-17,Blues,Highlanders,47,40,7
+945272,Super Rugby Pacific,2025-02-22,Highlanders,Blues,29,21,8
+939571,Super Rugby Pacific,2024-05-18,Blues,Highlanders,47,13,34
+939507,Super Rugby Pacific,2024-03-01,Highlanders,Blues,29,37,-8
+933952,Super Rugby Pacific,2023-06-02,Blues,Highlanders,16,9,7
+949288,Super Rugby Pacific,2026-06-13,Hurricanes,Blues,57,21,36
+949273,Super Rugby Pacific,2026-05-16,Blues,Hurricanes,24,47,-23
+949249,Super Rugby Pacific,2026-04-11,Hurricanes,Blues,42,19,23
+945301,Super Rugby Pacific,2025-04-05,Blues,Hurricanes,19,18,1
+945277,Super Rugby Pacific,2025-03-01,Hurricanes,Blues,29,33,-4
+949264,Super Rugby Pacific,2026-05-02,Moana Pasifika,Blues,19,45,-26
+949232,Super Rugby Pacific,2026-03-14,Blues,Moana Pasifika,43,7,36
+945330,Super Rugby Pacific,2025-05-17,Moana Pasifika,Blues,27,21,6
+945305,Super Rugby Pacific,2025-04-12,Blues,Moana Pasifika,36,17,19
+939534,Super Rugby Pacific,2024-03-29,Moana Pasifika,Blues,8,47,-39
+949258,Super Rugby Pacific,2026-04-25,Blues,Reds,36,33,3
+945314,Super Rugby Pacific,2025-04-25,Reds,Blues,35,21,14
+939554,Super Rugby Pacific,2024-04-27,Reds,Blues,34,41,-7
+933941,Super Rugby Pacific,2023-05-19,Reds,Blues,26,45,-19
+523134,Super Rugby Pacific,2022-05-14,Blues,Reds,53,26,27
+949237,Super Rugby Pacific,2026-03-21,Waratahs,Blues,20,35,-15
+945338,Super Rugby Pacific,2025-05-31,Blues,Waratahs,46,6,40
+939524,Super Rugby Pacific,2024-03-16,Waratahs,Blues,10,12,-2
+937142,Super Rugby Pacific,2023-06-09,Blues,Waratahs,41,12,29
+933920,Super Rugby Pacific,2023-04-22,Blues,Waratahs,55,21,34
+949234,Super Rugby Pacific,2026-03-20,Brumbies,Chiefs,33,24,9
+946944,Super Rugby Pacific,2025-06-14,Chiefs,Brumbies,37,17,20
+945276,Super Rugby Pacific,2025-02-28,Chiefs,Brumbies,49,34,15
+939511,Super Rugby Pacific,2024-03-02,Chiefs,Brumbies,46,12,34
+937147,Super Rugby Pacific,2023-06-17,Chiefs,Brumbies,19,6,13
+949217,Super Rugby Pacific,2026-02-21,Crusaders,Brumbies,24,50,-26
+945337,Super Rugby Pacific,2025-05-30,Brumbies,Crusaders,31,33,-2
+939570,Super Rugby Pacific,2024-05-18,Brumbies,Crusaders,31,24,7
+933898,Super Rugby Pacific,2023-03-24,Crusaders,Brumbies,35,17,18
+523132,Super Rugby Pacific,2022-05-13,Brumbies,Crusaders,26,37,-11
+949254,Super Rugby Pacific,2026-04-18,Brumbies,Fijian Drua,28,33,-5
+949229,Super Rugby Pacific,2026-03-13,Fijian Drua,Brumbies,42,27,15
+945285,Super Rugby Pacific,2025-03-14,Brumbies,Fijian Drua,38,21,17
+945266,Super Rugby Pacific,2025-02-14,Fijian Drua,Brumbies,32,36,-4
+939560,Super Rugby Pacific,2024-05-04,Brumbies,Fijian Drua,28,20,8
+949270,Super Rugby Pacific,2026-05-09,Brumbies,Force,32,15,17
+949212,Super Rugby Pacific,2026-02-14,Force,Brumbies,24,56,-32
+945326,Super Rugby Pacific,2025-05-10,Force,Brumbies,14,33,-19
+945273,Super Rugby Pacific,2025-02-22,Brumbies,Force,42,45,-3
+939584,Super Rugby Pacific,2024-06-01,Force,Brumbies,19,24,-5
+949246,Super Rugby Pacific,2026-04-10,Highlanders,Brumbies,10,14,-4
+945295,Super Rugby Pacific,2025-03-28,Brumbies,Highlanders,34,27,7
+942184,Super Rugby Pacific,2024-06-08,Brumbies,Highlanders,32,16,16
+939522,Super Rugby Pacific,2024-03-15,Highlanders,Brumbies,21,27,-6
+933939,Super Rugby Pacific,2023-05-14,Brumbies,Highlanders,48,32,16
+949285,Super Rugby Pacific,2026-06-05,Hurricanes,Brumbies,66,12,54
+949257,Super Rugby Pacific,2026-04-25,Hurricanes,Brumbies,45,12,33
+946942,Super Rugby Pacific,2025-06-07,Brumbies,Hurricanes,35,28,7
+945317,Super Rugby Pacific,2025-04-26,Brumbies,Hurricanes,29,35,-6
+939552,Super Rugby Pacific,2024-04-27,Brumbies,Hurricanes,27,19,8
+949282,Super Rugby Pacific,2026-05-30,Brumbies,Moana Pasifika,19,21,-2
+945309,Super Rugby Pacific,2025-04-19,Moana Pasifika,Brumbies,0,24,-24
+939526,Super Rugby Pacific,2024-03-22,Brumbies,Moana Pasifika,60,21,39
+933895,Super Rugby Pacific,2023-03-18,Brumbies,Moana Pasifika,62,36,26
+523153,Super Rugby Pacific,2022-05-28,Moana Pasifika,Brumbies,32,22,10
+949265,Super Rugby Pacific,2026-05-02,Reds,Brumbies,30,21,9
+949227,Super Rugby Pacific,2026-03-07,Brumbies,Reds,31,34,-3
+945331,Super Rugby Pacific,2025-05-17,Brumbies,Reds,24,14,10
+945307,Super Rugby Pacific,2025-04-12,Reds,Brumbies,26,39,-13
+939536,Super Rugby Pacific,2024-03-30,Reds,Brumbies,19,20,-1
+949276,Super Rugby Pacific,2026-05-22,Waratahs,Brumbies,14,21,-7
+949239,Super Rugby Pacific,2026-03-27,Brumbies,Waratahs,28,30,-2
+945321,Super Rugby Pacific,2025-05-03,Brumbies,Waratahs,40,17,23
+945292,Super Rugby Pacific,2025-03-22,Waratahs,Brumbies,28,23,5
+939565,Super Rugby Pacific,2024-05-11,Waratahs,Brumbies,21,29,-8
+949289,Super Rugby Pacific,2026-06-12,Chiefs,Crusaders,49,12,37
+949275,Super Rugby Pacific,2026-05-22,Crusaders,Chiefs,36,32,4
+949221,Super Rugby Pacific,2026-02-28,Chiefs,Crusaders,33,43,-10
+946945,Super Rugby Pacific,2025-06-21,Crusaders,Chiefs,16,12,4
+945325,Super Rugby Pacific,2025-05-10,Crusaders,Chiefs,19,35,-16
+949260,Super Rugby Pacific,2026-04-26,Chiefs,Fijian Drua,42,22,20
+945280,Super Rugby Pacific,2025-03-07,Fijian Drua,Chiefs,28,24,4
+939523,Super Rugby Pacific,2024-03-16,Chiefs,Fijian Drua,46,29,17
+933918,Super Rugby Pacific,2023-04-21,Chiefs,Fijian Drua,50,17,33
+523152,Super Rugby Pacific,2022-05-27,Fijian Drua,Chiefs,34,35,-1
+949242,Super Rugby Pacific,2026-03-28,Force,Chiefs,14,24,-10
+945313,Super Rugby Pacific,2025-04-25,Chiefs,Force,56,22,34
+939559,Super Rugby Pacific,2024-05-04,Chiefs,Force,56,7,49
+933957,Super Rugby Pacific,2023-06-03,Force,Chiefs,19,43,-24
+523143,Super Rugby Pacific,2022-05-21,Chiefs,Force,54,21,33
+949271,Super Rugby Pacific,2026-05-15,Chiefs,Highlanders,42,12,30
+949215,Super Rugby Pacific,2026-02-21,Highlanders,Chiefs,23,26,-3
+945336,Super Rugby Pacific,2025-05-30,Highlanders,Chiefs,24,41,-17
+945311,Super Rugby Pacific,2025-04-19,Chiefs,Highlanders,46,10,36
+939528,Super Rugby Pacific,2024-03-22,Chiefs,Highlanders,28,21,7
+949290,Super Rugby Pacific,2026-06-20,Hurricanes,Chiefs,60,5,55
+949253,Super Rugby Pacific,2026-04-18,Chiefs,Hurricanes,22,17,5
+945320,Super Rugby Pacific,2025-05-03,Hurricanes,Chiefs,35,17,18
+942186,Super Rugby Pacific,2024-06-15,Hurricanes,Chiefs,19,30,-11
+939573,Super Rugby Pacific,2024-05-24,Chiefs,Hurricanes,17,20,-3
+949247,Super Rugby Pacific,2026-04-10,Moana Pasifika,Chiefs,17,62,-45
+949223,Super Rugby Pacific,2026-03-06,Chiefs,Moana Pasifika,57,24,33
+945334,Super Rugby Pacific,2025-05-24,Chiefs,Moana Pasifika,85,7,78
+945289,Super Rugby Pacific,2025-03-21,Moana Pasifika,Chiefs,35,50,-15
+939561,Super Rugby Pacific,2024-05-10,Moana Pasifika,Chiefs,7,43,-36
+949286,Super Rugby Pacific,2026-06-06,Chiefs,Reds,46,24,22
+949267,Super Rugby Pacific,2026-05-08,Reds,Chiefs,21,31,-10
+945298,Super Rugby Pacific,2025-04-04,Chiefs,Reds,27,15,12
+942185,Super Rugby Pacific,2024-06-07,Chiefs,Reds,43,21,22
+939518,Super Rugby Pacific,2024-03-09,Reds,Chiefs,25,19,6
+949244,Super Rugby Pacific,2026-04-04,Chiefs,Waratahs,42,14,28
+945304,Super Rugby Pacific,2025-04-11,Waratahs,Chiefs,21,14,7
+939550,Super Rugby Pacific,2024-04-26,Waratahs,Chiefs,22,38,-16
+933899,Super Rugby Pacific,2023-03-24,Waratahs,Chiefs,14,24,-10
+523163,Super Rugby Pacific,2022-06-04,Chiefs,Waratahs,39,15,24
+949243,Super Rugby Pacific,2026-04-03,Crusaders,Fijian Drua,69,26,43
+945300,Super Rugby Pacific,2025-04-04,Fijian Drua,Crusaders,14,31,-17
+939515,Super Rugby Pacific,2024-03-08,Fijian Drua,Crusaders,20,10,10
+937144,Super Rugby Pacific,2023-06-10,Crusaders,Fijian Drua,49,8,41
+933888,Super Rugby Pacific,2023-03-10,Fijian Drua,Crusaders,25,24,1
+949255,Super Rugby Pacific,2026-04-18,Force,Crusaders,31,26,5
+945286,Super Rugby Pacific,2025-03-14,Crusaders,Force,55,33,22
+939548,Super Rugby Pacific,2024-04-20,Force,Crusaders,37,15,22
+933930,Super Rugby Pacific,2023-05-06,Crusaders,Force,48,13,35
+523125,Super Rugby Pacific,2022-05-07,Force,Crusaders,15,53,-38
+949230,Super Rugby Pacific,2026-03-14,Crusaders,Highlanders,29,18,11
+949208,Super Rugby Pacific,2026-02-13,Highlanders,Crusaders,25,23,2
+945332,Super Rugby Pacific,2025-05-23,Crusaders,Highlanders,15,12,3
+945316,Super Rugby Pacific,2025-04-26,Highlanders,Crusaders,10,43,-33
+939564,Super Rugby Pacific,2024-05-11,Highlanders,Crusaders,32,29,3
+949280,Super Rugby Pacific,2026-05-29,Crusaders,Hurricanes,47,14,33
+949261,Super Rugby Pacific,2026-05-01,Hurricanes,Crusaders,38,31,7
+945303,Super Rugby Pacific,2025-04-11,Hurricanes,Crusaders,24,31,-7
+945264,Super Rugby Pacific,2025-02-14,Crusaders,Hurricanes,33,25,8
+939519,Super Rugby Pacific,2024-03-15,Crusaders,Hurricanes,10,14,-4
+949236,Super Rugby Pacific,2026-03-21,Moana Pasifika,Crusaders,21,50,-29
+945296,Super Rugby Pacific,2025-03-29,Crusaders,Moana Pasifika,29,45,-16
+939579,Super Rugby Pacific,2024-05-31,Crusaders,Moana Pasifika,43,10,33
+933940,Super Rugby Pacific,2023-05-19,Moana Pasifika,Crusaders,7,41,-34
+933910,Super Rugby Pacific,2023-04-07,Crusaders,Moana Pasifika,38,21,17
+949250,Super Rugby Pacific,2026-04-11,Reds,Crusaders,31,26,5
+946941,Super Rugby Pacific,2025-06-06,Crusaders,Reds,32,12,20
+945283,Super Rugby Pacific,2025-03-08,Crusaders,Reds,43,19,24
+939558,Super Rugby Pacific,2024-05-04,Crusaders,Reds,28,33,-5
+933905,Super Rugby Pacific,2023-03-31,Reds,Crusaders,12,25,-13
+949256,Super Rugby Pacific,2026-04-24,Crusaders,Waratahs,35,20,15
+945328,Super Rugby Pacific,2025-05-16,Waratahs,Crusaders,33,48,-15
+939542,Super Rugby Pacific,2024-04-12,Waratahs,Crusaders,43,40,3
+939510,Super Rugby Pacific,2024-03-02,Crusaders,Waratahs,24,37,-13
+933949,Super Rugby Pacific,2023-05-27,Crusaders,Waratahs,42,18,24
+949279,Super Rugby Pacific,2026-05-23,Force,Fijian Drua,19,15,4
+949248,Super Rugby Pacific,2026-04-11,Fijian Drua,Force,24,22,2
+945329,Super Rugby Pacific,2025-05-16,Fijian Drua,Force,38,7,31
+945293,Super Rugby Pacific,2025-03-23,Force,Fijian Drua,52,15,37
+939566,Super Rugby Pacific,2024-05-11,Force,Fijian Drua,48,10,38
+949263,Super Rugby Pacific,2026-05-02,Fijian Drua,Highlanders,24,14,10
+945306,Super Rugby Pacific,2025-04-12,Highlanders,Fijian Drua,43,20,23
+939578,Super Rugby Pacific,2024-05-25,Highlanders,Fijian Drua,39,3,36
+933900,Super Rugby Pacific,2023-03-24,Highlanders,Fijian Drua,57,24,33
+523113,Super Rugby Pacific,2022-04-30,Fijian Drua,Highlanders,24,27,-3
+949220,Super Rugby Pacific,2026-02-27,Fijian Drua,Hurricanes,25,20,5
+945271,Super Rugby Pacific,2025-02-21,Hurricanes,Fijian Drua,38,34,4
+939545,Super Rugby Pacific,2024-04-19,Fijian Drua,Hurricanes,15,38,-23
+933929,Super Rugby Pacific,2023-05-05,Fijian Drua,Hurricanes,27,24,3
+523126,Super Rugby Pacific,2022-05-07,Hurricanes,Fijian Drua,67,5,62
+949210,Super Rugby Pacific,2026-02-13,Fijian Drua,Moana Pasifika,26,40,-14
+945315,Super Rugby Pacific,2025-04-26,Moana Pasifika,Fijian Drua,34,15,19
+939551,Super Rugby Pacific,2024-04-26,Fijian Drua,Moana Pasifika,24,17,7
+939509,Super Rugby Pacific,2024-03-02,Moana Pasifika,Fijian Drua,39,36,3
+933948,Super Rugby Pacific,2023-05-26,Fijian Drua,Moana Pasifika,47,46,1
+949281,Super Rugby Pacific,2026-05-29,Reds,Fijian Drua,45,24,21
+949235,Super Rugby Pacific,2026-03-20,Fijian Drua,Reds,6,21,-15
+945340,Super Rugby Pacific,2025-05-31,Reds,Fijian Drua,52,7,45
+945319,Super Rugby Pacific,2025-05-02,Fijian Drua,Reds,36,33,3
+939569,Super Rugby Pacific,2024-05-17,Fijian Drua,Reds,28,19,9
+949272,Super Rugby Pacific,2026-05-16,Fijian Drua,Waratahs,35,50,-15
+949214,Super Rugby Pacific,2026-02-20,Waratahs,Fijian Drua,36,13,23
+945310,Super Rugby Pacific,2025-04-18,Fijian Drua,Waratahs,28,14,14
+945275,Super Rugby Pacific,2025-02-28,Waratahs,Fijian Drua,29,24,5
+939527,Super Rugby Pacific,2024-03-22,Fijian Drua,Waratahs,39,36,3
+949225,Super Rugby Pacific,2026-03-06,Highlanders,Force,39,31,8
+945302,Super Rugby Pacific,2025-04-05,Force,Highlanders,29,20,9
+939553,Super Rugby Pacific,2024-04-27,Highlanders,Force,7,6,1
+933921,Super Rugby Pacific,2023-04-22,Force,Highlanders,30,17,13
+933896,Super Rugby Pacific,2023-03-18,Highlanders,Force,43,35,8
+949228,Super Rugby Pacific,2026-03-13,Hurricanes,Force,31,23,8
+945312,Super Rugby Pacific,2025-04-19,Force,Hurricanes,17,17,0
+939503,Super Rugby Pacific,2024-02-23,Force,Hurricanes,14,44,-30
+933909,Super Rugby Pacific,2023-04-01,Hurricanes,Force,45,42,3
+523155,Super Rugby Pacific,2022-05-28,Force,Hurricanes,27,22,5
+949218,Super Rugby Pacific,2026-02-27,Moana Pasifika,Force,19,35,-16
+945268,Super Rugby Pacific,2025-02-15,Force,Moana Pasifika,45,44,1
+939521,Super Rugby Pacific,2024-03-15,Force,Moana Pasifika,14,22,-8
+933891,Super Rugby Pacific,2023-03-11,Force,Moana Pasifika,21,18,3
+523102,Super Rugby Pacific,2022-05-24,Moana Pasifika,Force,28,48,-20
+949274,Super Rugby Pacific,2026-05-16,Force,Reds,19,14,5
+949245,Super Rugby Pacific,2026-04-04,Reds,Force,19,42,-23
+945297,Super Rugby Pacific,2025-03-29,Reds,Force,28,24,4
+945278,Super Rugby Pacific,2025-03-01,Force,Reds,24,28,-4
+939577,Super Rugby Pacific,2024-05-25,Reds,Force,59,13,46
+949284,Super Rugby Pacific,2026-05-30,Force,Waratahs,31,25,6
+949262,Super Rugby Pacific,2026-05-01,Waratahs,Force,17,20,-3
+945335,Super Rugby Pacific,2025-05-24,Force,Waratahs,17,22,-5
+945282,Super Rugby Pacific,2025-03-08,Waratahs,Force,34,10,24
+939572,Super Rugby Pacific,2024-05-18,Force,Waratahs,27,7,20
+949278,Super Rugby Pacific,2026-05-23,Hurricanes,Highlanders,45,28,17
+949233,Super Rugby Pacific,2026-03-20,Highlanders,Hurricanes,7,50,-43
+945327,Super Rugby Pacific,2025-05-16,Hurricanes,Highlanders,24,20,4
+945284,Super Rugby Pacific,2025-03-14,Highlanders,Hurricanes,18,20,-2
+939582,Super Rugby Pacific,2024-06-01,Hurricanes,Highlanders,41,14,27
+949259,Super Rugby Pacific,2026-04-25,Highlanders,Moana Pasifika,27,17,10
+949238,Super Rugby Pacific,2026-03-27,Moana Pasifika,Highlanders,19,39,-20
+945322,Super Rugby Pacific,2025-05-03,Highlanders,Moana Pasifika,29,34,-5
+945274,Super Rugby Pacific,2025-02-28,Moana Pasifika,Highlanders,29,31,-2
+939557,Super Rugby Pacific,2024-05-03,Moana Pasifika,Highlanders,17,28,-11
+949219,Super Rugby Pacific,2026-02-27,Reds,Highlanders,31,14,17
+945290,Super Rugby Pacific,2025-03-21,Highlanders,Reds,23,29,-6
+939546,Super Rugby Pacific,2024-04-19,Reds,Highlanders,31,0,31
+933946,Super Rugby Pacific,2023-05-26,Highlanders,Reds,35,30,5
+523122,Super Rugby Pacific,2022-05-06,Reds,Highlanders,19,27,-8
+949268,Super Rugby Pacific,2026-05-09,Highlanders,Waratahs,31,26,5
+945265,Super Rugby Pacific,2025-02-14,Waratahs,Highlanders,37,36,1
+939514,Super Rugby Pacific,2024-03-08,Waratahs,Highlanders,21,23,-2
+933923,Super Rugby Pacific,2023-04-28,Waratahs,Highlanders,21,20,1
+523146,Super Rugby Pacific,2022-05-21,Highlanders,Waratahs,20,32,-12
+949269,Super Rugby Pacific,2026-05-09,Moana Pasifika,Hurricanes,17,50,-33
+949213,Super Rugby Pacific,2026-02-20,Hurricanes,Moana Pasifika,52,10,42
+945339,Super Rugby Pacific,2025-05-31,Hurricanes,Moana Pasifika,64,12,52
+945281,Super Rugby Pacific,2025-03-08,Moana Pasifika,Hurricanes,40,31,9
+939567,Super Rugby Pacific,2024-05-17,Hurricanes,Moana Pasifika,32,24,8
+949240,Super Rugby Pacific,2026-03-27,Hurricanes,Reds,52,14,38
+945333,Super Rugby Pacific,2025-05-23,Reds,Hurricanes,27,31,-4
+939512,Super Rugby Pacific,2024-03-03,Hurricanes,Reds,38,33,5
+933878,Super Rugby Pacific,2023-02-25,Reds,Hurricanes,13,47,-34
+523104,Super Rugby Pacific,2022-04-23,Hurricanes,Reds,30,17,13
+949224,Super Rugby Pacific,2026-03-06,Waratahs,Hurricanes,19,59,-40
+945294,Super Rugby Pacific,2025-03-28,Hurricanes,Waratahs,57,12,45
+939555,Super Rugby Pacific,2024-05-03,Hurricanes,Waratahs,41,12,29
+933892,Super Rugby Pacific,2023-03-17,Hurricanes,Waratahs,34,17,17
+523135,Super Rugby Pacific,2022-05-14,Waratahs,Hurricanes,18,22,-4
+949277,Super Rugby Pacific,2026-05-23,Moana Pasifika,Reds,31,33,-2
+945270,Super Rugby Pacific,2025-02-21,Reds,Moana Pasifika,56,36,20
+939541,Super Rugby Pacific,2024-04-12,Moana Pasifika,Reds,17,14,3
+933914,Super Rugby Pacific,2023-04-14,Moana Pasifika,Reds,28,40,-12
+523142,Super Rugby Pacific,2022-05-20,Reds,Moana Pasifika,34,22,12
+949252,Super Rugby Pacific,2026-04-17,Waratahs,Moana Pasifika,29,14,15
+945299,Super Rugby Pacific,2025-04-04,Moana Pasifika,Waratahs,45,28,17
+939575,Super Rugby Pacific,2024-05-25,Moana Pasifika,Waratahs,27,12,15
+933956,Super Rugby Pacific,2023-06-03,Waratahs,Moana Pasifika,24,33,-9
+523123,Super Rugby Pacific,2022-05-07,Moana Pasifika,Waratahs,20,26,-6
+949231,Super Rugby Pacific,2026-03-14,Reds,Waratahs,26,17,9
+949209,Super Rugby Pacific,2026-02-13,Waratahs,Reds,36,12,24
+945324,Super Rugby Pacific,2025-05-09,Waratahs,Reds,21,28,-7
+945288,Super Rugby Pacific,2025-03-15,Reds,Waratahs,35,15,20
+939580,Super Rugby Pacific,2024-05-31,Waratahs,Reds,26,27,-1

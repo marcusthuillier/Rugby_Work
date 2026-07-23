@@ -31,6 +31,7 @@ MATCH_FILES = [
     "rugbypass_rugby_world_cup_matches.json",
     "rugbypass_top14_matches.json",
     "rugbypass_premiership_matches.json",
+    "rugbypass_super_rugby_matches.json",
 ]
 
 STAT_COLS = [
@@ -38,7 +39,16 @@ STAT_COLS = [
     "defenders_beaten", "tries", "try_assists",
     "completed_tackles", "missed_tackles", "dominant_tackles",
     "turnovers_won", "turnovers_conceded", "passes",
+    "kicking_points", "penalties_conceded", "lineouts_won", "yellow_cards",
 ]
+# "points" (raw, from the widget) is NOT used directly -- summed per team it's
+# essentially identical to the actual final score (verified: median team-level
+# discrepancy is 0), so using it as a feature would let the model "predict"
+# margin from a near-restatement of margin itself, not from genuine process
+# stats. kicking_points = points - 5*tries isolates just the goal-kicking
+# contribution (conversions/penalties/drop goals), which is the actual signal
+# this was added for (see the fly-half blind spot in README.md), without the
+# circularity.
 
 
 def build_matches():
@@ -79,6 +89,10 @@ def build_player_match_wide(matches_df):
         index=["game_id", "player_name", "team"],
         columns="stat_name", values="stat_value", aggfunc="first",
     ).reset_index()
+    for col in ["points", "tries"]:
+        if col not in wide.columns:
+            wide[col] = 0
+    wide["kicking_points"] = (wide["points"].fillna(0) - 5 * wide["tries"].fillna(0)).clip(lower=0)
     for col in STAT_COLS:
         if col not in wide.columns:
             wide[col] = 0
