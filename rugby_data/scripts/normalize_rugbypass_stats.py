@@ -42,6 +42,7 @@ RAW_STAT_FILES = [
     "rugby_world_cup_player_stats.json",
     "top14_player_stats.json",
     "premiership_player_stats.json",
+    "super_rugby_player_stats.json",
 ]
 
 OUT_COLUMNS = [

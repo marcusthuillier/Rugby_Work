@@ -50,7 +50,7 @@ import argparse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
-from fetch_rugbypass_stats import fetch_stat, STAT_IDS  # reuse proven call
+from fetch_rugbypass_stats import fetch_stat, EXTENDED_STAT_IDS as STAT_IDS  # reuse proven call
 
 RAW_DIR = os.path.join(ROOT, "rugby_data", "raw", "rugbypass")
 MATCHES_PATH = os.path.join(RAW_DIR, "rugbypass_champions_cup_matches.json")

@@ -1,221 +1,32 @@
 {
-  "six_nations": {
-    "competition_key": "six_nations",
-    "season_used_for_candidates": null,
-    "candidate_teams": 6,
+  "super_rugby": {
+    "competition_key": "super_rugby",
+    "season_used_for_candidates": "2025-2026",
+    "candidate_teams": 11,
     "unmapped_teams": [],
-    "candidate_pairings_checked": 15,
-    "matches_discovered": 66,
+    "candidate_pairings_checked": 55,
+    "matches_discovered": 275,
     "by_competition_label": {
-      "Six Nations": 66
+      "Super Rugby Pacific": 275
     },
     "game_id_length_distribution": {
-      "6": 66
+      "6": 275
     },
     "validation": {
-      "competition_key": "six_nations",
-      "total_matches": 66,
-      "short_id_count": 66,
+      "competition_key": "super_rugby",
+      "total_matches": 275,
+      "short_id_count": 275,
       "long_id_count": 0,
       "short_sample_result": [
         {
-          "game_id": "947118",
-          "slug": "england-vs-france",
-          "rows": 42
-        },
-        {
-          "game_id": "941793",
-          "slug": "england-vs-france",
-          "rows": 40
-        }
-      ],
-      "long_sample_result": []
-    }
-  },
-  "rugby_championship": {
-    "competition_key": "rugby_championship",
-    "season_used_for_candidates": null,
-    "candidate_teams": 4,
-    "unmapped_teams": [],
-    "candidate_pairings_checked": 6,
-    "matches_discovered": 26,
-    "by_competition_label": {
-      "Rugby Championship": 26
-    },
-    "game_id_length_distribution": {
-      "6": 26
-    },
-    "validation": {
-      "competition_key": "rugby_championship",
-      "total_matches": 26,
-      "short_id_count": 26,
-      "long_id_count": 0,
-      "short_sample_result": [
-        {
-          "game_id": "945412",
-          "slug": "argentina-vs-australia",
-          "rows": 46
-        },
-        {
-          "game_id": "945411",
-          "slug": "argentina-vs-australia",
-          "rows": 44
-        }
-      ],
-      "long_sample_result": []
-    }
-  },
-  "urc": {
-    "competition_key": "urc",
-    "season_used_for_candidates": null,
-    "candidate_teams": 16,
-    "unmapped_teams": [],
-    "candidate_pairings_checked": 122,
-    "matches_discovered": 565,
-    "by_competition_label": {
-      "United Rugby Championship": 565
-    },
-    "game_id_length_distribution": {
-      "6": 534,
-      "14": 31
-    },
-    "validation": {
-      "competition_key": "urc",
-      "total_matches": 565,
-      "short_id_count": 534,
-      "long_id_count": 31,
-      "short_sample_result": [
-        {
-          "game_id": "947268",
-          "slug": "benetton-vs-bulls",
-          "rows": 41
-        },
-        {
-          "game_id": "942267",
-          "slug": "benetton-vs-bulls",
-          "rows": 41
-        }
-      ],
-      "long_sample_result": [
-        {
-          "game_id": "20220326138310",
-          "slug": "benetton-vs-munster",
-          "rows": 0
-        },
-        {
-          "game_id": "20211022138312",
-          "slug": "benetton-vs-scarlets",
-          "rows": 0
-        }
-      ]
-    }
-  },
-  "rugby_world_cup": {
-    "competition_key": "rugby_world_cup",
-    "season_used_for_candidates": null,
-    "candidate_teams": 10,
-    "unmapped_teams": [],
-    "candidate_pairings_checked": 45,
-    "matches_discovered": 17,
-    "by_competition_label": {
-      "Rugby World Cup": 17
-    },
-    "game_id_length_distribution": {
-      "6": 14,
-      "14": 3
-    },
-    "validation": {
-      "competition_key": "rugby_world_cup",
-      "total_matches": 17,
-      "short_id_count": 14,
-      "long_id_count": 3,
-      "short_sample_result": [
-        {
-          "game_id": "102347",
-          "slug": "argentina-vs-england",
-          "rows": 43
-        },
-        {
-          "game_id": "102305",
-          "slug": "argentina-vs-england",
-          "rows": 41
-        }
-      ],
-      "long_sample_result": [
-        {
-          "game_id": "20190921111806",
-          "slug": "argentina-vs-france",
-          "rows": 0
-        },
-        {
-          "game_id": "20191004111815",
-          "slug": "italy-vs-south-africa",
-          "rows": 0
-        }
-      ]
-    }
-  },
-  "top14": {
-    "competition_key": "top14",
-    "season_used_for_candidates": "2024-2025",
-    "candidate_teams": 14,
-    "unmapped_teams": [],
-    "candidate_pairings_checked": 97,
-    "matches_discovered": 412,
-    "by_competition_label": {
-      "Top 14": 412
-    },
-    "game_id_length_distribution": {
-      "6": 412
-    },
-    "validation": {
-      "competition_key": "top14",
-      "total_matches": 412,
-      "short_id_count": 412,
-      "long_id_count": 0,
-      "short_sample_result": [
-        {
-          "game_id": "948079",
-          "slug": "bayonne-vs-bordeaux",
-          "rows": 42
-        },
-        {
-          "game_id": "947978",
-          "slug": "bayonne-vs-bordeaux",
+          "game_id": "949222",
+          "slug": "blues-vs-brumbies",
           "rows": 45
-        }
-      ],
-      "long_sample_result": []
-    }
-  },
-  "premiership": {
-    "competition_key": "premiership",
-    "season_used_for_candidates": "2024-2025",
-    "candidate_teams": 10,
-    "unmapped_teams": [],
-    "candidate_pairings_checked": 45,
-    "matches_discovered": 221,
-    "by_competition_label": {
-      "Gallagher Premiership": 221
-    },
-    "game_id_length_distribution": {
-      "6": 221
-    },
-    "validation": {
-      "competition_key": "premiership",
-      "total_matches": 221,
-      "short_id_count": 221,
-      "long_id_count": 0,
-      "short_sample_result": [
-        {
-          "game_id": "948568",
-          "slug": "bath-vs-bristol",
-          "rows": 41
         },
         {
-          "game_id": "948511",
-          "slug": "bath-vs-bristol",
-          "rows": 37
+          "game_id": "945279",
+          "slug": "blues-vs-brumbies",
+          "rows": 44
         }
       ],
       "long_sample_result": []

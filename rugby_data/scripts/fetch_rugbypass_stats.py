@@ -105,6 +105,30 @@ STAT_IDS = [
     "turnovers_won", "turnovers_conceded", "passes",
 ]
 
+# Added 2026-07-19: found by probing the AJAX endpoint with candidate stat
+# ids beyond the original list (see Player Impact Model/README.md's
+# "Filling the fly-half gap" section for why this was worth doing --
+# short version: none of the 13 stats above capture kicking, which
+# structurally undervalues fly-halves/scrum-halves in every model built on
+# STAT_IDS). All four confirmed to return real, correctly-attributed data
+# (not just a non-empty response) before being trusted:
+#   points              -- tries*5 + conversions*2 + penalties*3 + drop_goals*3,
+#                          the closest available proxy to "goal-kicking value"
+#                          since there's no separate conversions/penalty-goal
+#                          count; verified fly-halves/kickers show the highest
+#                          per-match values, forwards near zero
+#   penalties_conceded  -- discipline; verified realistic small per-player counts
+#   lineouts_won        -- verified locks/back-rowers dominate this, as expected
+#   yellow_cards        -- discipline
+# Candidates that were tried and do NOT exist as separate categories (empty
+# response, not silently assumed absent): kicks, kick_metres,
+# kicks_from_hand, conversions, penalty_goals, drop_goals, territory_kicks,
+# box_kicks, kick_success, metres_kicked, successful_kicks, kicking_metres,
+# red_cards, runs, metres, tackles (subsumed by completed/missed already),
+# lineouts_lost, scrums_won/conceded, rucks, mauls, and several more --
+# `points` is genuinely the only kicking-adjacent signal the widget exposes.
+EXTENDED_STAT_IDS = STAT_IDS + ["points", "penalties_conceded", "lineouts_won", "yellow_cards"]
+
 DELAY = 1.8
 
 
@@ -174,10 +198,10 @@ def fetch_stat(slug: str, game_id: str, stat: str, team: str = "0"):
     return rows
 
 
-def scrape_match(slug: str, game_id: str, competition: str, kickoff_iso: str):
+def scrape_match(slug: str, game_id: str, competition: str, kickoff_iso: str, stat_ids=None):
     print(f"  Fetching player stats for {slug} (g={game_id}) ...")
     all_rows = []
-    for stat in STAT_IDS:
+    for stat in (stat_ids if stat_ids is not None else STAT_IDS):
         polite_sleep()
         try:
             rows = fetch_stat(slug, game_id, stat)

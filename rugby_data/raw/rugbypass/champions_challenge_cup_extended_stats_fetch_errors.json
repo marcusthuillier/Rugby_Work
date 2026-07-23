@@ -1,0 +1,16 @@
+[
+  {
+    "game_id": "221804",
+    "slug": "bath-vs-leinster",
+    "stat": "lineouts_won",
+    "reason": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+    "checked_at": "2026-07-18"
+  },
+  {
+    "game_id": "948482",
+    "slug": "glasgow-vs-toulon",
+    "stat": "yellow_cards",
+    "reason": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+    "checked_at": "2026-07-18"
+  }
+]
