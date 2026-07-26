@@ -1,0 +1,37 @@
+{
+  "n_games": 25612,
+  "date_range": [
+    "1893-01-07",
+    "2026-07-04"
+  ],
+  "trained_at": "2026-07-25T21:10:17",
+  "feature_cols": [
+    "elo_diff",
+    "home_prob_elo",
+    "home_form_5",
+    "home_form_10",
+    "away_form_5",
+    "away_form_10",
+    "home_elo_momentum",
+    "away_elo_momentum",
+    "h2h_home_winrate",
+    "h2h_n_games",
+    "rankings_weight",
+    "home_experience",
+    "away_experience",
+    "home_rest_days",
+    "away_rest_days",
+    "home_margin_form_5",
+    "away_margin_form_5",
+    "home_home_form_5",
+    "away_away_form_5"
+  ],
+  "xgb_cv_accuracy": 0.7149773543651413,
+  "xgb_cv_brier": 0.18778025591626651,
+  "xgb_cv_logloss": 0.5546310343838017,
+  "lr_cv_accuracy": 0.7113462439481493,
+  "lr_cv_brier": 0.1893769062086659,
+  "lr_cv_logloss": 0.5587361597764806,
+  "elo_baseline_accuracy": 0.7077541777291895,
+  "elo_baseline_brier": 0.19225622864282368
+}

@@ -9,18 +9,21 @@ system. Backtests against real bookmaker odds where available.
 |------|-------------|
 | `fetch_match_meta.py` | Retrieves match metadata (competition weight, venue country) from the World Rugby API |
 | `features.py` | Feature engineering — ELO differentials, form, momentum, H2H, joined with `../ELOR/data/output/ELO.csv` |
-| `backtest.py` | Walk-forward backtest (XGBoost, Logistic Regression, and an ELO-only baseline), year by year |
+| `model.py` | Trains the live match-outcome model (XGBoost + LR, calibrated) on the full feature history and saves it for `predict.py` |
+| `backtest.py` | Walk-forward backtest (XGBoost, Logistic Regression, and an ELO-only baseline), year by year — evaluation only, doesn't feed `predict.py` |
 | `fetch_aussportsbetting_odds.py` | Parses a manually-downloaded historical odds spreadsheet from aussportsbetting.com |
 | `merge_odds.py` | Joins real bookmaker odds onto the backtest results |
 | `real_odds_backtest.py` | Re-computes backtest P&L using real bookmaker odds instead of ELO-implied odds |
-| `predict.py` | CLI inference for a single upcoming match — works today, but see the frozen-model note below |
+| `predict.py` | CLI inference for a single upcoming match, using the model trained by `model.py` |
 | `six_nations_live.py` | Fetches live Six Nations odds and surfaces value bets against ELO-implied probabilities |
 | `requirements.txt` | Python dependencies |
 
 `archive/` holds superseded work kept for reference only (not read by anything above):
-- `archive/superseded_model/` — an earlier XGBoost/LR outcome model (`model.py` and its
-  trained weights) that was removed from git history before this reorg but left on disk.
-  `predict.py` still points at this archived model's weights — see the note below.
+- `archive/superseded_model/` — the original XGBoost/LR outcome model (`model.py` and its
+  trained weights) that `predict.py` used to point at. That `model.py` was removed from git
+  history before the 2026-07-13 reorg, so those weights were frozen and unretrainable;
+  **replaced 2026-07-25** by the live `model.py` in this directory's root, which `predict.py`
+  now uses instead (`data/output/model_xgb.json` / `calibrator_xgb.pkl`).
 - `archive/spread_model_experiment/` — a point-spread prediction experiment, likewise removed
   from git history but left on disk.
 - `archive/comparison_dashboard/` — a Streamlit comparison dashboard and its builder script;
@@ -29,12 +32,6 @@ system. Backtests against real bookmaker odds where available.
 - `archive/fetch_odds.py` — an older odds fetcher superseded by `fetch_aussportsbetting_odds.py`
   (both wrote the same `odds_raw.csv`, only one was still current).
 
-> **`predict.py` runs against a frozen, unmaintained model.** It loads `model_xgb.json` and
-> `calibrator.pkl` from `archive/superseded_model/` — outputs of the archived `model.py`, which
-> was removed from git history before this reorg. It works (verified), but there is no live
-> script in this repo that retrains it, so its predictions don't reflect anything learned since
-> whatever data `model.py` was last run on. Retrain from scratch if you need current predictions.
-
 ## data/
 
 | Path | Description |
@@ -42,7 +39,10 @@ system. Backtests against real bookmaker odds where available.
 | `data/input/match_meta.csv` | Match metadata, fetched by `fetch_match_meta.py` |
 | `data/input/rugby_union.xlsx` | Manually-downloaded historical odds spreadsheet (see `fetch_aussportsbetting_odds.py`'s docstring for the download step) |
 | `data/input/odds_raw.csv` | Parsed odds, output of `fetch_aussportsbetting_odds.py` |
-| `data/output/features.csv` | 13 engineered features per match |
+| `data/output/features.csv` | 19 engineered features per match (see `features.py`'s docstring for the full list) |
+| `data/output/model_xgb.json` / `calibrator_xgb.pkl` | Trained + calibrated XGBoost model, output of `model.py` — what `predict.py` loads |
+| `data/output/model_lr.pkl` | Trained Logistic Regression pipeline, output of `model.py` (not currently used by `predict.py`, kept for comparison) |
+| `data/output/model_meta.json` | Training diagnostics: date range, row count, 5-fold CV accuracy/Brier/log-loss for both models vs. the ELO baseline |
 | `data/output/backtest_results.csv` / `backtest_summary.csv` | Walk-forward backtest output |
 | `data/output/backtest_with_odds.csv` | Backtest results joined with real odds |
 | `data/output/real_odds_results.csv` / `real_odds_summary.csv` | Backtest P&L using real odds |
@@ -50,11 +50,28 @@ system. Backtests against real bookmaker odds where available.
 
 ## Features
 - ELO differential and implied win probability
-- Form: 5-game and 10-game win rates
+- Form: 5-game and 10-game win rates, plus 5-game average point-margin
+- Venue-specific form: win rate in the team's last 5 games specifically at that venue (home/away)
 - Momentum: ELO change over last 5 games
 - Head-to-head win rate (last 10 meetings)
 - Competition weight (World Rugby rankings weight)
 - Games played (home and away)
+- Rest days since each team's last game (capped at 60)
+
+## Model (`model.py` → `predict.py`)
+
+The live model is XGBoost, calibrated with 5-fold cross-validated isotonic
+regression (`CalibratedClassifierCV(cv=5)` — not calibrated on its own
+training data, which would understate real-world calibration error). Current
+5-fold CV performance on the full history (see `data/output/model_meta.json`
+for the exact numbers from the last training run): **~71.5% accuracy / 0.188
+Brier**, vs. the ELO-only baseline's ~70.8% / 0.192 — a modest but real edge,
+consistent with the walk-forward backtest (`backtest.py`), which shows the
+edge concentrated in recent years (2025: XGB 75.4% vs. ELO 72.5%).
+
+Re-run `model.py` any time `features.py` is refreshed with new results —
+it always retrains on the full history, so there's no staleness beyond
+whenever you last ran it.
 
 ## Setup
 
@@ -80,26 +97,32 @@ python features.py
 ```
 Requires `../ELOR/data/output/ELO.csv` (run `python update_data.py` in `ELOR/` first if it's stale).
 
-**Step 3 — Run backtest** (walk-forward, year by year):
+**Step 3 — Train the live model:**
+```bash
+python model.py
+```
+Saves `model_xgb.json`, `calibrator_xgb.pkl`, `model_lr.pkl`, `model_meta.json` to `data/output/` — this is what `predict.py` loads.
+
+**Step 4 — (optional) Walk-forward backtest** for accuracy/ROI evaluation (year by year, doesn't feed `predict.py`):
 ```bash
 python backtest.py
 ```
 
 ### Odds Track (optional — enriches backtest with real bookmaker odds)
 
-**Step 4a — Get real bookmaker odds:**
+**Step 5a — Get real bookmaker odds:**
 Manually download the historical odds spreadsheet (see docstring in
 `fetch_aussportsbetting_odds.py`) to `data/input/rugby_union.xlsx`, then:
 ```bash
 python fetch_aussportsbetting_odds.py
 ```
 
-**Step 4b — Merge odds onto backtest results:**
+**Step 5b — Merge odds onto backtest results:**
 ```bash
 python merge_odds.py
 ```
 
-**Step 4c — Re-run backtest against real odds:**
+**Step 5c — Re-run backtest against real odds:**
 ```bash
 python real_odds_backtest.py
 ```
@@ -108,5 +131,5 @@ python real_odds_backtest.py
 
 ```bash
 python six_nations_live.py --api-key YOUR_ODDS_API_KEY
-python predict.py --home "New Zealand" --away "South Africa"   # currently non-functional, see note above
+python predict.py --home "New Zealand" --away "South Africa"
 ```

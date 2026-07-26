@@ -1,13 +1,9 @@
 """
 predict.py
-Predict the outcome of an upcoming match using the trained XGBoost model.
-
-NOTE (2026-07-13 reorg): model.py -- the script that trained model_xgb.json and
-calibrator.pkl -- was already removed from the repo before this reorg (see
-archive/superseded_model/). This script still runs against those archived
-weights (verified), but there is no live script in this repo that regenerates
-them -- the model is effectively frozen at whatever model.py last produced.
-Retrain from scratch if you need it to reflect current data.
+Predict the outcome of an upcoming match using the live, retrainable XGBoost
+model from model.py (data/output/model_xgb.json + calibrator_xgb.pkl) -- this
+replaced the old frozen archive/superseded_model/ weights (2026-07-25 rebuild).
+Re-run model.py after refreshing features.csv to keep this current.
 
 Usage:
     python predict.py --home "New Zealand" --away "South Africa"
@@ -19,13 +15,14 @@ import argparse
 import os
 import pickle
 import math
+from datetime import datetime
 import numpy as np
 import pandas as pd
 import xgboost as xgb
 
 FEATURES_PATH  = os.path.join("data", "output", "features.csv")
-MODEL_PATH     = os.path.join("archive", "superseded_model", "model_xgb.json")
-CALIBRATOR_PATH = os.path.join("archive", "superseded_model", "calibrator.pkl")
+MODEL_PATH     = os.path.join("data", "output", "model_xgb.json")
+CALIBRATOR_PATH = os.path.join("data", "output", "calibrator_xgb.pkl")
 
 FEATURE_COLS = [
     "elo_diff",
@@ -41,7 +38,14 @@ FEATURE_COLS = [
     "rankings_weight",
     "home_experience",
     "away_experience",
+    "home_rest_days",
+    "away_rest_days",
+    "home_margin_form_5",
+    "away_margin_form_5",
+    "home_home_form_5",
+    "away_away_form_5",
 ]
+REST_CAP = 60
 
 HOME_ADVANTAGE = 125  # matches ELOR/functions.py (recalibrated 2026-07-19)
 
@@ -116,12 +120,14 @@ def main():
                 "form_10": 0.5,
                 "momentum": 0.0,
                 "experience": 0,
+                "rest_days": float(REST_CAP),
+                "margin_form_5": 0.0,
+                "home_venue_form_5": 0.5,
+                "away_venue_form_5": 0.5,
             }
 
         last = all_games.iloc[-1]
         if last["Home_Team"] == team:
-            current_elo = last["pre_home_elo"] + (last["pre_home_elo"] * 0.01)  # rough
-            # Use pre_home_elo as best approximation
             current_elo = float(last["pre_home_elo"])
         else:
             current_elo = float(last["pre_away_elo"])
@@ -136,14 +142,18 @@ def main():
 
         # Form: last N games as home or away
         results = []
+        margins = []
         for _, row in all_games.iterrows():
             if row["Home_Team"] == team:
                 results.append(float(row["home_win"]))
+                margins.append(float(row["Home_Score"]) - float(row["Away_Score"]))
             else:
                 results.append(1.0 - float(row["home_win"]) if row["away_win"] else 0.5)
+                margins.append(float(row["Away_Score"]) - float(row["Home_Score"]))
 
         form_5  = float(np.mean(results[-5:]))  if len(results) >= 1 else 0.5
         form_10 = float(np.mean(results[-10:])) if len(results) >= 1 else 0.5
+        margin_form_5 = float(np.mean(margins[-5:])) if len(margins) >= 1 else 0.0
 
         # ELO momentum (approx from pre-game ELOs)
         elo_series = []
@@ -154,12 +164,32 @@ def main():
 
         experience = len(df[(df["Home_Team"] == team) | (df["Away_Team"] == team)])
 
+        # Rest days: real days since the team's last recorded game (matches
+        # features.py's definition, which uses the next match's date -- here
+        # that's "today", since we're predicting an upcoming match).
+        rest_days = min((datetime.now() - last["Date"]).days, REST_CAP)
+        rest_days = float(max(rest_days, 0))
+
+        # Venue-specific form: win rate in the team's last 5 games AT THIS
+        # SIDE specifically (home_home_form_5 if team is home, away_away_form_5
+        # if team is away) -- computed by the caller depending on which side
+        # `team` ends up on, so both slices are returned here.
+        home_only_results = [float(r["home_win"]) for _, r in home_games.iterrows()]
+        away_only_results = [1.0 - float(r["home_win"]) if r["away_win"] else 0.5
+                              for _, r in away_games.iterrows()]
+        home_venue_form_5 = float(np.mean(home_only_results[-5:])) if home_only_results else 0.5
+        away_venue_form_5 = float(np.mean(away_only_results[-5:])) if away_only_results else 0.5
+
         return {
             "elo": current_elo,
             "form_5": form_5,
             "form_10": form_10,
             "momentum": momentum,
             "experience": experience,
+            "rest_days": rest_days,
+            "margin_form_5": margin_form_5,
+            "home_venue_form_5": home_venue_form_5,
+            "away_venue_form_5": away_venue_form_5,
         }
 
     home_stats = get_team_stats(home)
@@ -198,6 +228,12 @@ def main():
         competition_weight,
         home_stats["experience"],
         away_stats["experience"],
+        home_stats["rest_days"],
+        away_stats["rest_days"],
+        home_stats["margin_form_5"],
+        away_stats["margin_form_5"],
+        home_stats["home_venue_form_5"],
+        away_stats["away_venue_form_5"],
     ]])
 
     prob_home = calibrator.predict_proba(features)[0][1]
