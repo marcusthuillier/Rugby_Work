@@ -14,7 +14,8 @@ system. Backtests against real bookmaker odds where available.
 | `fetch_aussportsbetting_odds.py` | Parses a manually-downloaded historical odds spreadsheet from aussportsbetting.com |
 | `merge_odds.py` | Joins real bookmaker odds onto the backtest results |
 | `real_odds_backtest.py` | Re-computes backtest P&L using real bookmaker odds instead of ELO-implied odds |
-| `predict.py` | CLI inference for a single upcoming match, using the model trained by `model.py` |
+| `predict.py` | CLI inference for a single upcoming match, using the model trained by `model.py`; optionally applies a lineup/injury adjustment (see below) |
+| `lineup_strength.py` | Tests whether fielded-lineup strength (from Player Impact Model ratings) explains match outcomes beyond ELO; produces the coefficient `predict.py`'s lineup adjustment uses |
 | `six_nations_live.py` | Fetches live Six Nations odds and surfaces value bets against ELO-implied probabilities |
 | `requirements.txt` | Python dependencies |
 
@@ -46,6 +47,7 @@ system. Backtests against real bookmaker odds where available.
 | `data/output/backtest_results.csv` / `backtest_summary.csv` | Walk-forward backtest output |
 | `data/output/backtest_with_odds.csv` | Backtest results joined with real odds |
 | `data/output/real_odds_results.csv` / `real_odds_summary.csv` | Backtest P&L using real odds |
+| `data/output/lineup_strength.csv` | Per-match fielded-lineup strength and deficit vs. each team's own baseline, output of `lineup_strength.py` |
 | `data/output/six_nations_picks.csv` | Output of `six_nations_live.py` (generated on demand, not committed) |
 
 ## Features
@@ -72,6 +74,52 @@ edge concentrated in recent years (2025: XGB 75.4% vs. ELO 72.5%).
 Re-run `model.py` any time `features.py` is refreshed with new results —
 it always retrains on the full history, so there's no staleness beyond
 whenever you last ran it.
+
+## Lineup/injury adjustment (`lineup_strength.py` → `predict.py --missing-home/--missing-away`)
+
+Tests whether *who actually plays* carries signal beyond what team-level ELO
+already captures — the hypothesis being that a team missing key players
+(injury, rest, suspension) is weaker than its ELO reflects, since ELO only
+updates after results, not before a weakened lineup takes the field.
+
+**Method**: for each of the 104 Six Nations / Rugby Championship / Rugby
+World Cup matches that both this project and the Player Impact Model cover
+(2019–2026, the 10 traditional Tier-1 nations), sum each fielded 23-player
+squad's Player Impact **position-adjusted** rating (`total_rating_z` from
+`../Player Impact Model/data/output/player_position_adjusted_rating.csv` —
+position-adjusted specifically so a lock and a winger contribute on the same
+scale). Compare that to the team's own expanding-mean lineup strength from
+their *prior* matches (no lookahead) — the deviation ("deficit") is the
+rotation/injury signal for that specific match: a team fielding a
+weaker-than-usual XV has a negative deficit that day, independent of its
+season-long ELO.
+
+**Honest result (n=104, small sample)**: correlation between this signal and
+the part of the outcome ELO doesn't already explain is weak (+0.05). Adding
+it to a joint logistic regression alongside `elo_diff` doesn't move 5-fold CV
+accuracy (73.1% either way) and only marginally improves Brier score (0.1909
+→ 0.1901). The learned coefficient's sign matches the hypothesis (a
+stronger-than-usual lineup → higher win probability), but at this sample
+size that's a screening result, not a validated effect — **treat
+`predict.py`'s lineup adjustment as a directional nudge, not a
+production-grade correction.**
+
+**Usage** — supply comma-separated names of unavailable players per side; the
+tool looks up each player's `total_rating_z`, estimates the mean-lineup-
+strength impact of swapping them for a replacement-level player, and shows
+the resulting shift alongside the unadjusted model probability (never
+silently applied):
+
+```bash
+python predict.py --home "France" --away "Ireland" \
+    --missing-home "Antoine Dupont,Gregory Alldritt" --missing-away "Caelan Doris"
+```
+
+Re-run `lineup_strength.py` any time the Player Impact Model's ratings or
+this project's `features.csv` are refreshed — its printed coefficient is
+hardcoded into `predict.py` as `LINEUP_COEF` and should be updated by hand if
+it moves meaningfully (more international matches accumulating over time is
+the main way this estimate will firm up).
 
 ## Setup
 
@@ -132,4 +180,7 @@ python real_odds_backtest.py
 ```bash
 python six_nations_live.py --api-key YOUR_ODDS_API_KEY
 python predict.py --home "New Zealand" --away "South Africa"
+python predict.py --home "France" --away "Ireland" \
+    --missing-home "Antoine Dupont" --missing-away "Caelan Doris"   # lineup-adjusted, see below
+python lineup_strength.py   # re-calibrates the lineup adjustment; requires ../Player Impact Model to be built
 ```

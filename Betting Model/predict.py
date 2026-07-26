@@ -5,10 +5,18 @@ model from model.py (data/output/model_xgb.json + calibrator_xgb.pkl) -- this
 replaced the old frozen archive/superseded_model/ weights (2026-07-25 rebuild).
 Re-run model.py after refreshing features.csv to keep this current.
 
+Optionally applies a lineup/injury adjustment (--missing-home / --missing-away)
+using Player Impact Model's position-adjusted player ratings -- see
+lineup_strength.py for how the adjustment is calibrated and its honesty
+caveats (n=104 international matches; treat the shift as directional, not
+precise).
+
 Usage:
     python predict.py --home "New Zealand" --away "South Africa"
     python predict.py --home "Ireland" --away "England" --neutral
     python predict.py --home "France" --away "Argentina" --competition "Rugby World Cup"
+    python predict.py --home "France" --away "Ireland" \\
+        --missing-home "Antoine Dupont,Gregory Alldritt" --missing-away "Caelan Doris"
 """
 
 import argparse
@@ -23,6 +31,19 @@ import xgboost as xgb
 FEATURES_PATH  = os.path.join("data", "output", "features.csv")
 MODEL_PATH     = os.path.join("data", "output", "model_xgb.json")
 CALIBRATOR_PATH = os.path.join("data", "output", "calibrator_xgb.pkl")
+RATINGS_PATH   = os.path.join("..", "Player Impact Model", "data", "output",
+                               "player_position_adjusted_rating.csv")
+
+# Fitted on lineup_strength.py's 104-match sample (elo_diff + lineup_edge
+# joint logistic regression, full-sample fit -- see that script's output).
+# Small sample: treat this as a rough, directional screening estimate, not a
+# precise calibration. lineup_edge is in "mean position-adjusted z-score per
+# squad member" units; SQUAD_SIZE converts a single missing player's rating
+# into that unit (removing one player from a 23-man squad and replacing them
+# with a hypothetical replacement-level (z=0) player shifts the mean by
+# -rating/23).
+LINEUP_COEF = 0.4191
+SQUAD_SIZE = 23
 
 FEATURE_COLS = [
     "elo_diff",
@@ -79,12 +100,36 @@ def get_competition_weight(competition: str) -> float:
     return 0.5  # Default: unknown competition
 
 
+def lineup_deficit(missing_csv: str, ratings: pd.DataFrame | None) -> tuple[float, list]:
+    """Returns (deficit, [(name, rating_z_or_None), ...]) for a comma-separated
+    list of missing player names. deficit is the drop in mean per-player
+    lineup strength from swapping each named player out for a hypothetical
+    replacement-level (z=0) player -- 0.0 if no names given or ratings unavailable."""
+    names = [n.strip() for n in missing_csv.split(",") if n.strip()]
+    if not names or ratings is None:
+        return 0.0, [(n, None) for n in names]
+    found = []
+    total = 0.0
+    for name in names:
+        match = ratings[ratings["player_name"] == name]
+        rating_z = float(match.iloc[0]["total_rating_z"]) if not match.empty else None
+        found.append((name, rating_z))
+        if rating_z is not None:
+            total += rating_z
+    return -total / SQUAD_SIZE, found
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--home",        required=True)
     parser.add_argument("--away",        required=True)
     parser.add_argument("--neutral",     action="store_true")
     parser.add_argument("--competition", default="", help="Competition name (optional)")
+    parser.add_argument("--missing-home", default="",
+                         help="Comma-separated players unavailable for the home team "
+                              "(injury/rest/suspension) -- e.g. \"Antoine Dupont,Gregory Alldritt\"")
+    parser.add_argument("--missing-away", default="",
+                         help="Comma-separated players unavailable for the away team")
     args = parser.parse_args()
 
     if not os.path.exists(MODEL_PATH) or not os.path.exists(CALIBRATOR_PATH):
@@ -260,6 +305,45 @@ def main():
     print()
     print(f"  H2H ({h2h_total} games): {home} win rate {h2h_winrate*100:.0f}%")
     print()
+
+    if args.missing_home or args.missing_away:
+        ratings = None
+        if os.path.exists(RATINGS_PATH):
+            ratings = pd.read_csv(RATINGS_PATH)
+        else:
+            print(f"  WARNING: {RATINGS_PATH} not found -- lineup adjustment skipped "
+                  f"(run the Player Impact Model pipeline first)")
+
+        home_deficit, home_missing = lineup_deficit(args.missing_home, ratings)
+        away_deficit, away_missing = lineup_deficit(args.missing_away, ratings)
+        lineup_edge = home_deficit - away_deficit
+
+        def print_missing(team_label, missing):
+            for name, rating_z in missing:
+                if rating_z is None:
+                    print(f"    {name}: NOT FOUND in player ratings -- ignored")
+                else:
+                    print(f"    {name} ({team_label}): position-adjusted rating {rating_z:+.2f}")
+
+        print("  --- Lineup adjustment (Player Impact Model ratings) ---")
+        print_missing(home, home_missing)
+        print_missing(away, away_missing)
+
+        if lineup_edge != 0.0:
+            log_odds = math.log(prob_home / (1 - prob_home))
+            adjusted_log_odds = log_odds + LINEUP_COEF * lineup_edge
+            adjusted_prob_home = 1.0 / (1.0 + math.exp(-adjusted_log_odds))
+            print()
+            print(f"  {'Lineup-adjusted: ' + home:<36} {adjusted_prob_home*100:.1f}%  "
+                  f"({(adjusted_prob_home - prob_home)*100:+.1f}pp vs. unadjusted model)")
+            print(f"  {'Lineup-adjusted: ' + away:<36} {(1-adjusted_prob_home)*100:.1f}%")
+            print()
+            print("  CAVEAT: this shift is fitted on only 104 international matches "
+                  "(lineup_strength.py) -- directional, not a precise calibration. "
+                  "Treat it as a nudge, not a replacement for the base model.")
+        else:
+            print("  No matched missing players with a known rating -- no adjustment applied.")
+        print()
 
 
 if __name__ == "__main__":
