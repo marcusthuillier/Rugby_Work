@@ -14,6 +14,7 @@ system. Backtests against real bookmaker odds where available.
 | `fetch_aussportsbetting_odds.py` | Parses a manually-downloaded historical odds spreadsheet from aussportsbetting.com |
 | `merge_odds.py` | Joins real bookmaker odds onto the backtest results |
 | `real_odds_backtest.py` | Re-computes backtest P&L using real bookmaker odds instead of ELO-implied odds |
+| `sweep_real_odds.py` | Sweeps bet-selection thresholds against the real-odds subset and checks year-by-year stability (see "Does this model actually make money?" below) |
 | `predict.py` | CLI inference for a single upcoming match, using the model trained by `model.py`; optionally applies a lineup/injury adjustment (see below) |
 | `lineup_strength.py` | Tests whether fielded-lineup strength (from Player Impact Model ratings) explains match outcomes beyond ELO; produces the coefficient `predict.py`'s lineup adjustment uses |
 | `six_nations_live.py` | Fetches live Six Nations odds and surfaces value bets against ELO-implied probabilities |
@@ -48,6 +49,7 @@ system. Backtests against real bookmaker odds where available.
 | `data/output/backtest_with_odds.csv` | Backtest results joined with real odds |
 | `data/output/real_odds_results.csv` / `real_odds_summary.csv` | Backtest P&L using real odds |
 | `data/output/lineup_strength.csv` | Per-match fielded-lineup strength and deficit vs. each team's own baseline, output of `lineup_strength.py` |
+| `data/output/real_odds_sweep.csv` | Bet-selection threshold sweep with year-by-year stability check, output of `sweep_real_odds.py` |
 | `data/output/six_nations_picks.csv` | Output of `six_nations_live.py` (generated on demand, not committed) |
 
 ## Features
@@ -74,6 +76,43 @@ edge concentrated in recent years (2025: XGB 75.4% vs. ELO 72.5%).
 Re-run `model.py` any time `features.py` is refreshed with new results —
 it always retrains on the full history, so there's no staleness beyond
 whenever you last ran it.
+
+## Does this model actually make money? (honest answer: not shown to, no)
+
+The accuracy/Brier numbers above are real, but they're not the same question
+as "is this profitable to bet with" — that requires real bookmaker odds
+(which include their ~5-8% margin), not ELO-implied ones.
+
+**Real-odds coverage is worse than it looks, but not for the reason you'd
+guess.** `merge_odds.py` matches only 13% of all backtest games to real odds
+— but that's because aussportsbetting.com's historical spreadsheet covers
+**Super Rugby only** (its 20 franchises), not because the join is broken:
+restricted to just Super Rugby games, the match rate is **97%** (1,170 of
+1,206). Every real-odds bet in this project's backtests is a Super Rugby bet,
+whether that's stated explicitly or not.
+
+**On that correct, clean universe, the model does not show a profitable
+edge.** `real_odds_backtest.py`'s default selection rule (threshold=0.58,
+min_edge=0.03) loses **-4.17%** on 489 bets. `sweep_real_odds.py` checked
+whether a stricter or looser selection rule does better, across 42
+threshold/min-edge combinations restricted to the real-odds-only Super Rugby
+subset — 9 of 42 show a positive aggregate ROI (up to +10%), but **none of
+them hold up year-by-year**: every "profitable" combination includes
+individual years as bad as -52% to -100% ROI on thin per-year samples (as few
+as 3-8 bets), meaning the aggregate is being carried by a couple of lucky
+years (mostly 2016-2017), not a real, stable effect. Requiring a combination
+to be profitable in ≥60% of individual years with no year worse than -25%
+leaves **zero** surviving combinations.
+
+**Bottom line**: the model is a genuine, modest statistical improvement over
+ELO (see "Model" above), and useful for match analysis/predictions, but this
+project has not found a validated, real-money profitable betting strategy —
+and actively checked for one across a reasonable search space rather than
+just not looking. If you want to keep pushing on this, the real bottleneck
+is data: Super Rugby is the only competition with a genuine historical odds
+source here, and it's a small dataset (~100-140 games/year) — a broader real
+odds source (Six Nations, Rugby Championship, European club odds) would be
+needed to test this properly outside Super Rugby.
 
 ## Lineup/injury adjustment (`lineup_strength.py` → `predict.py --missing-home/--missing-away`)
 
