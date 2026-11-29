@@ -109,6 +109,7 @@ vt,clock,half,team,event,d,d2,conf,note
 1015,12:55,1,FRA,lineout,80,,high,thrower Mauvaka
 1020,13:00,1,FRA,maul,81,,med,
 1030,13:10,1,FRA,ruck,82,,high,one continuous France possession (confirmed by user)
+1041,13:21,1,FRA,kick,84,92,high,Dupont cross-field kick REGATHERED by Grandidier-Nkanang (commentary)
 1042.5,13:22,1,FRA,ruck,84,,med,phase counter restarts here (phase 5 at 13:45)
 1050,13:30,1,FRA,ruck,85,,med,
 1057.5,13:37,1,FRA,ruck,87,,med,
@@ -216,6 +217,7 @@ vt,clock,half,team,event,d,d2,conf,note
 2425,33:45,1,FRA,ruck,46,,low,
 2440,33:57,1,RSA,lineout,50,,high,France kicked to touch; SA throw after the stoppage (confirmed by user)
 2520,34:10,1,RSA,lineout,50,,med,SA throw (SA 16) after the stoppage and SA front-row subs
+2524,34:14,1,RSA,kick,52,66,high,SA box kick; came off a SA head and Woki knocked on (commentary 'to the air once more')
 2527.5,34:17,1,RSA,note,52,,high,NOT a penalty: France knock-on (Woki); advantage played then pulled back (commentary: 'hand to the head and then Woki forward ... referee rightly pulling it back')
 2535,34:25,1,RSA,ruck,55,,low,SA play on
 2545,34:35,1,RSA,ruck,62,,low,
@@ -364,7 +366,7 @@ vt,clock,half,team,event,d,d2,conf,note
 5310,64:13,2,RSA,ruck,95,,med,scrum wins; SA attack by the posts
 5322,64:25,2,RSA,ruck,97,,med,
 5332,64:35,2,FRA,turnover,3,,high,SA held up over the line (confirmed by user)
-5355,64:57,2,FRA,restart,3,40,high,goal-line drop-out (confirmed by user)
+5355,64:57,2,FRA,restart,3,60,high,goal-line drop-out (confirmed by user) (landing corrected to match SA's catch at their 40)
 5362,65:05,2,RSA,kickrecv,40,,low,
 5370,65:13,2,RSA,ruck,45,,low,
 5380,65:20,2,RSA,ruck,45,,med,SA phases after the drop-out
@@ -404,12 +406,12 @@ vt,clock,half,team,event,d,d2,conf,note
 6015,74:20,2,RSA,ruck,68,,med,
 6025,74:30,2,RSA,ruck,70,,med,
 6033,74:38,2,RSA,ruck,72,,med,
-6040,74:43,2,FRA,turnover,15,,high,SA knock-on: France scrum (confirmed by user)
-6110,75:06,2,FRA,scrum,15,,high,France scrum (confirmed by user)
-6125,75:20,2,FRA,ruck,18,30,med,"France play from the scrum: Moafana carry (commentary), no kick"
-6140,75:28,2,FRA,ruck,22,,med,Falatea carry (commentary)
-6150,75:38,2,FRA,ruck,25,,med,
-6162,75:50,2,RSA,turnover,75,,high,du Toit wins the ball at the breakdown (commentary: 'never going to get him off the ball')
+6040,74:43,2,FRA,turnover,28,,high,SA knock-on: France scrum (confirmed by user)
+6110,75:06,2,FRA,scrum,28,,high,France scrum (confirmed by user); at the knock-on spot
+6125,75:20,2,FRA,ruck,30,30,med,"France play from the scrum: Moafana carry (commentary), no kick"
+6140,75:28,2,FRA,ruck,33,,med,Falatea carry (commentary)
+6150,75:38,2,FRA,ruck,36,,med,
+6162,75:50,2,RSA,turnover,64,,high,du Toit wins the ball at the breakdown (commentary: 'never going to get him off the ball')
 6164,75:48,2,RSA,ruck,75,,med,
 6175,76:03,2,RSA,penalty,74,,high,REFEREE DECISION: France off feet
 6185,76:14,2,RSA,kick,74,88,high,penalty kicked to touch

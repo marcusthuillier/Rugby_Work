@@ -60,7 +60,7 @@ def main():
         cards.append(f"""<section class="card" data-id="{d['id']}">
 <h2>#{d['id']} · match clock {html.escape(d['clock'])}{link}</h2>
 <p class="q">{html.escape(d['q'])}</p>
-<img src="{img}" alt="Frames around {html.escape(d['clock'])}">
+<img src="{img}" alt="Frames around {html.escape(d['clock'])}">{('<p class="said"><b>Commentary:</b> ' + html.escape(d['said']) + '</p>') if d.get('said') else ''}
 <div class="opts">{opts}
 <label class="opt"><input type="radio" name="d{d['id']}" value="x"> <span>Other / not sure (write below)</span></label></div>
 <textarea placeholder="Optional note"></textarea></section>""")
@@ -71,7 +71,7 @@ body{{margin:0;background:#121820;color:#F2F2F0;font-family:"Segoe UI",system-ui
 main{{max-width:1000px;margin:0 auto;padding:24px 16px 120px}}
 h1{{font-size:22px}} .card{{background:#1A222C;border:1px solid #2A3440;border-radius:8px;padding:16px;margin:18px 0}}
 h2{{font-size:15px;color:#8A93A0;font-weight:600;margin:0 0 6px}} a{{color:#7CC4F2}}
-.q{{font-size:17px;margin:4px 0 12px}} img{{width:100%;border-radius:4px;display:block}}
+.q{{font-size:17px;margin:4px 0 12px}} .said{{color:#C9CFD6;font-size:14px;line-height:1.5;margin:10px 0 0}} img{{width:100%;border-radius:4px;display:block}}
 .opts{{display:grid;gap:6px;margin-top:12px}} .opt{{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;
 border:1px solid #2A3440;border-radius:6px;cursor:pointer}} .opt:has(input:checked){{border-color:#FFB81C;background:#241F12}}
 em{{color:#FFB81C;font-style:normal;font-size:13px;margin-left:6px}}

@@ -36,7 +36,7 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache"
 OUT = HERE / "output"
 
-BG = "#F2EDE3"      # off-white paper
+BG = "#F3E8D4"      # warm off-white paper
 INK = "#1E2228"
 MUTED = "#6B6F76"
 GRID = "#1E2228"
@@ -212,6 +212,7 @@ def build_rows(tl, names):
         start_d = kept[0][0]
         end = how_ended(p)
         far = 100 if end == "try" else max(reach + [start_d])
+        ended = 100 if end == "try" else kept[-1][0]          # where the possession actually finished
         last = p["ev"][-1]
         label, conv = None, None
         if last["typeLabel"] in SCORES:
@@ -230,10 +231,17 @@ def build_rows(tl, names):
             label = f"{kind}: {names.get(last.get('playerId'), '')}"
             if conv is not None:
                 label += f", converted by {cname}" if conv else ", conversion missed"
-        rows.append(dict(team=s, phase=ph, start=how_started(p), end=end, a=start_d, b=max(far, start_d + 1.5),
+        rows.append(dict(team=s, phase=ph, start=how_started(p), end=end, a=start_d, b=max(far, start_d + 1.5), ended=max(ended, start_d),
                          label=label, conv=conv, score=tuple(score), secs=p["ev"][0]["time"]["secs"],
                          kick_spot=nx(pos(last)[0]) if end in ("goal", "miss") and pos(last)[0] is not None else None))
     return rows, tuple(score)
+
+
+def tint(hex_c, k=0.38):
+    """Team colour mixed toward the paper colour: a pale version that still reads as the team."""
+    a = [int(hex_c[i:i + 2], 16) for i in (1, 3, 5)]
+    b = [int(BG[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x * k + y * (1 - k)):02X}" for x, y in zip(a, b))
 
 
 # ================================================================ glyphs
@@ -263,19 +271,19 @@ def end_glyph(ax, reason, x, y, c, opp_c, rm, ms, facing, gid=None):
     elif reason in ("goal", "miss"):
         posts(ax, x, y, c if reason == "goal" else MUTED, rm * 0.62, lw=2.2 if reason == "goal" else 1.6, gid=gid)
     elif reason == "kick":
-        arts.append(ax.scatter(x + 0.16 * facing, y, s=ms * 0.95, marker=">" if facing == 1 else "<",
+        arts.append(ax.scatter(x + 0.12 * facing, y, s=ms * 0.95, marker=">" if facing == 1 else "<",
                                color=c, zorder=6, linewidths=0))
     elif reason == "pen":
-        flag(ax, x + 0.1 * facing, y - rm * 0.4, opp_c, rm * 0.85, gid=gid)
+        flag(ax, x + 0.04 * facing, y - rm * 0.4, opp_c, rm * 0.85, gid=gid)
     elif reason == "error":
-        h, xx = rm * 0.3, x + 0.22 * facing
+        h, xx = rm * 0.3, x + 0.13 * facing
         arts += ax.plot([xx - h, xx + h], [y - h, y + h], color=c, lw=2.4, zorder=6, solid_capstyle="round")
         arts += ax.plot([xx - h, xx + h], [y + h, y - h], color=c, lw=2.4, zorder=6, solid_capstyle="round")
     elif reason == "turnover":
-        arts.append(ax.scatter(x + 0.22 * facing, y, s=ms * 0.9, marker="D", facecolor=opp_c, edgecolor=BG,
+        arts.append(ax.scatter(x + 0.13 * facing, y, s=ms * 0.9, marker="D", facecolor=opp_c, edgecolor=BG,
                                linewidths=1.2, zorder=6))
     elif reason == "half":
-        arts += ax.plot([x + 0.12 * facing] * 2, [y - rm * 0.25, y + rm * 0.25], color=MUTED, lw=2, zorder=6)
+        arts += ax.plot([x + 0.06 * facing] * 2, [y - rm * 0.25, y + rm * 0.25], color=MUTED, lw=2, zorder=6)
     for a in arts:
         a.set_gid(gid)
 
@@ -360,11 +368,25 @@ def build(match_id, title=None, tagline=None, colors=None, out=None):
         yc, y = y - rh / 2, y - rh
         t, c, gid, fc = r["team"], cols[r["team"]], f"pos{k}", (1 if r["team"] == 0 else -1)
         e = r["end"]
-        xa, xb = X(r["a"], t), X(r["b"], t)
+        xa, xb = X(r["a"], t), X(r["ended"] if e not in ("goal", "miss") else min(r["b"], r["kick_spot"] or r["b"]), t)
+        fold = e == "kick" and r["b"] - r["a"] < 10 and not r["label"]
+        if fold:                                   # kick caught and kicked straight back: a quiet tick
+            x0 = X(r["a"], t)
+            x1 = x0 + max(X(r["ended"], t) - x0, 0.22 * fc, key=lambda v: v * fc)
+            ln, = ax.plot([x0, x1], [yc, yc], color=c, lw=1.6, solid_capstyle="round", zorder=4)
+            ln.set_gid(gid)
+            tips.append(dict(id=gid, minute=int(r["secs"] // 60) + 1, team=teams[t], start=START_LABELS[r["start"]],
+                             gain=round(max(r["ended"] - r["a"], 0)), reached=round(min(r["b"], 100)),
+                             end="kicked straight back", label="", score=f"{r['score'][0]}–{r['score'][1]}"))
+            continue
+        given_back = r["b"] - r["ended"] if e != "try" else 0
+        if given_back >= 8:                         # shadow: how far the attack got before going backwards
+            ln, = ax.plot([xa, X(r["b"], t)], [yc, yc], color=tint(c), lw=bar_lw, solid_capstyle="round", zorder=2)
+            ln.set_gid(gid)
         if e not in ("goal", "miss", "half"):      # stop short so the end symbol stands alone
-            xb -= ((0.42 if e == "try" else 0.12) + bar_lw / 72 / 2) * fc
-            if (xb - xa) * fc < 0.05:
-                xb = xa + 0.05 * fc
+            xb -= ((0.30 if e == "try" else 0.03) + bar_lw / 72 / 2) * fc
+            if (xb - xa) * fc < 0.12:                 # very short possession: keep a visible stub
+                xb = xa + 0.12 * fc
         ln, = ax.plot([xa, xb], [yc, yc], color=c, lw=bar_lw, solid_capstyle="round", zorder=4)
         ln.set_gid(gid)
         if e in ("goal", "miss"):
@@ -372,36 +394,42 @@ def build(match_id, title=None, tagline=None, colors=None, out=None):
             ln, = ax.plot([ks, X(100, t)], [yc, yc], color=c if e == "goal" else MUTED, lw=1.2,
                           ls=(0, (2, 3)), zorder=3)
             ln.set_gid(gid)
-            end_glyph(ax, e, X(100, t), yc, c, cols[1 - t], rm, ms, fc, gid)
+            end_glyph(ax, e, X(100, t), yc, c, c, rm, ms, fc, gid)
         elif e == "try":
-            end_glyph(ax, "try", X(100, t), yc, c, cols[1 - t], rm, ms, fc, gid)
+            end_glyph(ax, "try", X(100, t), yc, c, c, rm, ms, fc, gid)
             if r["conv"] is not None:
-                posts(ax, X(100, t) + 0.46 * fc, yc - rm * 0.2, c if r["conv"] else MUTED, rm * 0.55,
+                posts(ax, X(100, t) + 0.36 * fc, yc - rm * 0.2, c if r["conv"] else MUTED, rm * 0.55,
                       lw=2.0 if r["conv"] else 1.4, gid=gid)
         else:
-            end_glyph(ax, e, X(r["b"], t), yc, c, cols[1 - t], rm, ms, fc, gid)
+            gx = X(r["ended"], t)
+            if (gx - (xb + (0.03 + bar_lw / 72 / 2) * fc)) * fc < 0:   # stub was lengthened: move the symbol with it
+                gx = xb + (0.03 + bar_lw / 72 / 2) * fc
+            end_glyph(ax, e, gx, yc, c, c, rm, ms, fc, gid)
         if r["label"]:
             ax.text(R + 0.5 if t == 0 else L - 0.5, yc, f"{r['score'][0]}–{r['score'][1]}", fontsize=10,
                     weight="bold", ha="left" if t == 0 else "right", va="center", family=FONT, color=c)
         tips.append(dict(id=gid, minute=int(r["secs"] // 60) + 1, team=teams[t], start=START_LABELS[r["start"]],
-                         gain=round(max(r["b"] - r["a"], 0)), reached=round(min(r["b"], 100)),
+                         gain=round(max(r["ended"] - r["a"], 0)), reached=round(min(r["b"], 100)),
                          end=END_LABELS[e], label=r["label"] or "", score=f"{r['score'][0]}–{r['score'][1]}"))
 
     # legend
     ly = 3.35
-    items = [("bar", "GROUND GAINED"), ("try", "TRY"), ("goal", "GOAL / CONVERSION"),
-             ("miss", "MISSED GOAL / CONV."), ("kick", "KICKED AWAY"), ("pen", "PENALTY CONCEDED"),
-             ("error", "KNOCK-ON / ERROR"), ("turnover", "TURNED OVER")]
-    xs = [3.2 + i * (W - 6.4) / (len(items) - 1) for i in range(len(items))]
+    items = [("bar", "GROUND GAINED"), ("back", "GROUND GIVEN BACK"), ("try", "TRY"),
+             ("goal", "PENALTY / CONVERSION"), ("miss", "MISSED PEN. / CONV."), ("kick", "KICKED AWAY"), ("pen", "PENALTY CONCEDED"),
+             ("error", "KNOCK-ON / ERROR"), ("turnover", "TURNED OVER"), ("tick", "KICKED STRAIGHT BACK")]
+    xs = [2.4 + i * (W - 4.8) / (len(items) - 1) for i in range(len(items))]
     for (kd, lab), lx in zip(items, xs):
         gy = ly + 0.32
-        if kd == "bar":
-            ax.plot([lx - 0.32, lx + 0.32], [gy, gy], color=INK, lw=bar_lw, solid_capstyle="round")
+        if kd == "tick":
+            ax.plot([lx - 0.2, lx + 0.2], [gy, gy], color=INK, lw=1.6, solid_capstyle="round")
+        elif kd in ("bar", "back"):
+            ax.plot([lx - 0.32, lx + 0.32], [gy, gy], color=tint(INK) if kd == "back" else INK, lw=bar_lw,
+                    solid_capstyle="round")
         else:
             off = {"try": 0, "goal": 0, "miss": 0}.get(kd, -0.15)
             end_glyph(ax, kd, lx + off, gy - (0.08 if kd in ("pen", "goal", "miss") else 0), INK, INK,
                       0.4, 160 if kd == "try" else 200, 1)
-        ax.text(lx, ly - 0.05, lab, fontsize=9.5, ha="center", va="top", color=MUTED, family=FONT)
+        ax.text(lx, ly - 0.05, lab, fontsize=8.5, ha="center", va="top", color=MUTED, family=FONT)
     ax.text(W / 2, ly - 0.42, "POSITIONS ESTIMATED FROM BROADCAST VIDEO" if video
             else "PITCH POSITIONS: WORLD RUGBY EVENT FEED", fontsize=8, ha="center", va="top", color=MUTED,
             family=FONT)
