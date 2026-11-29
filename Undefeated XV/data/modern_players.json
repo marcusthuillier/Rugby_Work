@@ -1,0 +1,6262 @@
+[
+  {
+    "name": "Brodie Retallick",
+    "nation": "New Zealand",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 9,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Carlo Tizzano",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Dan Sheehan",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Louis Bielle-Biarrey",
+    "nation": "France",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Melvyn Jaminet",
+    "nation": "France",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Nathan Doak",
+    "nation": "Ireland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 75,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Rhys Carr\u00e9",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Samisoni Taukei'aho",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Thomas Ramos",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 79,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Thomas du Toit",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Tommy Freeman",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 100
+  },
+  {
+    "name": "Alex Dombrandt",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Allan Alaalatoa",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Edwin Edogbo",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 26,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Evan Roos",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Gael Drean",
+    "nation": "France",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "George Horne",
+    "nation": "Scotland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 77,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Henry Pollock",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Jordie Barrett",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Leroy Carter",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Malcolm Marx",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Michael Milne",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Richie Mo'unga",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Taine Plumtree",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 99
+  },
+  {
+    "name": "Beno Obano",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Damian McKenzie",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Emiliano Boffelli",
+    "nation": "Argentina",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Harry Potter",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Juan Martin Gonzalez",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Kyle Steyn",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Pierre Schoeman",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Pieter-Steph du Toit",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Ryan Lonergan",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Sacha Feinberg-Mngomezulu",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Sevu Reece",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Theo Attissogbe",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Thibaud Flament",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 78,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Tom Stewart",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Will Jordan",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 98
+  },
+  {
+    "name": "Andre Esterhuizen",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Ardie Savea",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Baptiste Couilloud",
+    "nation": "France",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Boan Venter",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Codie Taylor",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Cormac Izuchukwu",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Dane Coles",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 8,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Henry Arundell",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Johan Grobbelaar",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Johnny Sexton",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Josh Kemeny",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Joshua Brennan",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Mako Vunipola",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Regis Montagne",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 97
+  },
+  {
+    "name": "Ange Capuozzo",
+    "nation": "Italy",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Baptiste Serin",
+    "nation": "France",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Emmanuel Meafou",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Fin Smith",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Finn Russell",
+    "nation": "Scotland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Fraser Brown",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Immanuel Feyi-Waboso",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Luke Cowan-Dickie",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Mark Tele'a",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 25,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Pierre Bourgarit",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Scott Cummings",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Taniela Tupou",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Vincent Koch",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 96
+  },
+  {
+    "name": "Cam Roigard",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Damian Penaud",
+    "nation": "France",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Eben Etzebeth",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Ewan Ashman",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Josh van der Flier",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 81,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Magnus Bradbury",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Mark Telea",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 10,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Nathan McBeth",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Nolann Le Garrec",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Siya Kolisi",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Tadhg Beirne",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Tamaiti Williams",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Tommy O'Brien",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "WP Nel",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 95
+  },
+  {
+    "name": "Antoine Dupont",
+    "nation": "France",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 59,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Archie Griffin",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Ben Earl",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Billy Pollard",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Billy Proctor",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Emilien Gailleton",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "George Martin",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Handre Pollard",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "James Lowe",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Matthis Lebel",
+    "nation": "France",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Michael Hooper",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 8,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "RG Snyman",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Sipili Falatea",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 94
+  },
+  {
+    "name": "Aaron Smith",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Alex Coles",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Corey Toole",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Deon Fourie",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Franco Molina",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "George Ford",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Henry Thomas",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Isaac Kailea",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 21,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Jean Kleyn",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Leicester Fainga'anuku",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Luke Reimer",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Tom Roebuck",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 93
+  },
+  {
+    "name": "Finlay Bealham",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Gabriel Hamer-Webb",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "George Furbank",
+    "nation": "England",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Grant Williams",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Huw Jones",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Jack Conan",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 80,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Jordan Uelese",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Manie Libbok",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Mirco Spagnolo",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Noah Nene",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Ollie Chessum",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Reda Wardi",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Ted Hill",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Tom Willis",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Tommaso Allan",
+    "nation": "Italy",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 92
+  },
+  {
+    "name": "Agustin Creevy",
+    "nation": "Argentina",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Alexandre Roumat",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Blair Murray",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Christ Tshiunza",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Cortez Ratima",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Elrigh Louw",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Lucio Sordoni",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Marcus Smith",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Nicolas Depoortere",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Ollie Sleightholme",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Rodrigo Bruni",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Sam Darry",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Theo Dan",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Tyrel Lomax",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 91
+  },
+  {
+    "name": "Bongi Mbonambi",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Frans Malherbe",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Harry Plummer",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Jack Nowell",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Jack Willis",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Jamie Dobie",
+    "nation": "Scotland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Kurt-Lee Arendse",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Noah Lolesio",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Ofa Tu'ungafasi",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Oscar Jegou",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Quinn Tupaea",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Ryan Baird",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Sekou Macalou",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 90
+  },
+  {
+    "name": "Aaron Wainwright",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Ben Spencer",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Boris Wenger",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 14,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Caleb Clarke",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Dalton Papali'i",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Dan Edwards",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Darcy Graham",
+    "nation": "Scotland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Garry Ringrose",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 68,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Jacopo Trulla",
+    "nation": "Italy",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Javan Sebastian",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Joe McCarthy",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 59,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Josh Canham",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 21,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Lucas Paulos",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Matt Faessler",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Rob Herring",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Tomos Williams",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 59,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Will Stuart",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 89
+  },
+  {
+    "name": "Angus Bell",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Ben Carter",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Ben Curry",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Cadan Murley",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Gareth Davies",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Gianmarco Lucchesi",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Jamie Osborne",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Peato Mauvaka",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Peter Lakai",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Sam Costelow",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Thomas Clarkson",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Wallace Sititi",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 88
+  },
+  {
+    "name": "Andrew Porter",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 77,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Caelan Doris",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Dorian Aldegheri",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 78,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Edoardo Iachizzi",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Gregor Brown",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Jack Boyle",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Joaquin Oviedo",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Kyle Preston",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Len Ikitau",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Max Llewellyn",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Ollie Hassell-Collins",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Reece Hodge",
+    "nation": "Australia",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 4,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Rhys Carre",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Ruben Love",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Tupou Vaa'i",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 87
+  },
+  {
+    "name": "Ben Muncaster",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Brodie McAlister",
+    "nation": "New Zealand",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "James Botham",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Josh Flook",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Kieran Hardy",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Marvin Orie",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Nicky Smith",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Ollie Lawrence",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Pete Samu",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Robert Baloucoune",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Sam Prendergast",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Sebastien Taofifenua",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Tom Lynagh",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 86
+  },
+  {
+    "name": "Angus Blyth",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Beauden Barrett",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Chris Harris",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Cobus Reinach",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Emoni Narawa",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Facundo Isa",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Hugo Keenan",
+    "nation": "Ireland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Jamie George",
+    "nation": "England",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Max Williamson",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Pablo Matera",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Patrick Tuipulotu",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Tom O'Toole",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 68,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Zander Fagerson",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 78,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 85
+  },
+  {
+    "name": "Andrew Conway",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 11,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Asenathi Ntlabakanye",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Ben Donaldson",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Fraser McReight",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Jack Crowley",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 75,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Joe Heyes",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 59,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Joe Roberts",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Julien Marchand",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 76,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Matias Alemanno",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Max Malins",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Maxime Lamothe",
+    "nation": "France",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Nick Timoney",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 80,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Rob Leota",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Stephen Varney",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Thomas Gallo",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 84
+  },
+  {
+    "name": "Aphelele Fassi",
+    "nation": "South Africa",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Bevan Rodd",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Callum Braley",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 4,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Cameron Woki",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Dewi Lake",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Ethan Hooker",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Fin Baxter",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Josh Hathaway",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Kieran Treadwell",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Paul Boudehent",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Paul Gabrillagues",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Pierre-Louis Barassi",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Santiago Carreras",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Wyn Jones",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 83
+  },
+  {
+    "name": "Alex Mann",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Danilo Fischetti",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Dylan Pietsch",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Fabien Brau-Boirie",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Harry Randall",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Jack Walker",
+    "nation": "England",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Josh Lord",
+    "nation": "New Zealand",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Keiron Assiratti",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Marco van Staden",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Owen Farrell",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Samu Kerevi",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 3,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Temo Matiu",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 82
+  },
+  {
+    "name": "Alex Mitchell",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Bradley Roberts",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Canan Moodie",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 59,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Duane Vermeulen",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Esteban Abadie",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Henry Slade",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 71,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Iain Henderson",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Joel Sclavi",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Kyle Rowe",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Pietro Ceccarelli",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Sam Simmonds",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Samipeni Finau",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Stafford McDowall",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 71,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Steven Kitshoff",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 81
+  },
+  {
+    "name": "Alessandro Izekor",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Anton Lienert-Brown",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Brandon Paenga-Amosa",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 30,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Duhan van der Merwe",
+    "nation": "Scotland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Juan Ignacio Brex",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 71,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Kwagga Smith",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Louis Lynagh",
+    "nation": "Italy",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Matthieu Jalibert",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Niccolo Cannone",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Noah Hotham",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Ross Byrne",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Taine Basham",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Tomas Francis",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Trevor Davison",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 80
+  },
+  {
+    "name": "Andrew Kellaway",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 30,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Ben White",
+    "nation": "Scotland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Du'Plessis Kirifi",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Edwill van der Merwe",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Gael Fickou",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Grant Gilchrist",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Ivan Nemer",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Joey Carbery",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Mack Hansen",
+    "nation": "Ireland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Marco Manfredi",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Nick Isiekwe",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Ross Vintcent",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Shannon Frizell",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 9,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Tom Robertson",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Will Hurd",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 79
+  },
+  {
+    "name": "Bastien Chalureau",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Ben Healy",
+    "nation": "Scotland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Courtney Lawes",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Edoardo Padovani",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Gareth Thomas",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "George Bower",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Guy Pepper",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Jimmy O'Brien",
+    "nation": "Ireland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Maxime Lucu",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Rhodri Williams",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Rory Darge",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Seb Atkinson",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Simone Gesi",
+    "nation": "Italy",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Tommaso Di Bartolomeo",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 78
+  },
+  {
+    "name": "Cian Prendergast",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Efrain Elias",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Hame Faiva",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 5,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Jack van Poortvliet",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Jeremy Loughman",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Jonny May",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 14,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Ollie Norris",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Rob Valetini",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Stuart McCloskey",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Tomas Albornoz",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 77
+  },
+  {
+    "name": "Andrea Zambonin",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Anthony Watson",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 14,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Charles Ollivon",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Cian Healy",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Francisco Coria Marchetti",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 3,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Gregory Alldritt",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 84,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Harry Byrne",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Julian Montoya",
+    "nation": "Argentina",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Justin Tipuric",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Leo Barre",
+    "nation": "France",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Matt Philip",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Morne van den Berg",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Pasilio Tosi",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Robbie Henshaw",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Tom Farrell",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 76
+  },
+  {
+    "name": "Elliot Millar Mills",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Freddie Thomas",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "George North",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Ignacio Mendy",
+    "nation": "Argentina",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Ioan Lloyd",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "James Slipper",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Jamison Gibson-Park",
+    "nation": "Ireland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 78,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Justo Piccardo",
+    "nation": "Argentina",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Ken Owens",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Max Jorgensen",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Olly Cracknell",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Seru Uru",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Will Rowlands",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 75
+  },
+  {
+    "name": "Dan Biggar",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Dave Porecki",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 18,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Fabian Holland",
+    "nation": "New Zealand",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Ignacio Calles",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Jac Morgan",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Jacob Stockdale",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Jake Gordon",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Jed Holloway",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Josh Bayliss",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Juan Cruz Mallia",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Langi Gleeson",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Louis Rees-Zammit",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Muhamed Hasa",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Sam Underhill",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Wilco Louw",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 74
+  },
+  {
+    "name": "Asafo Aumua",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "George Turner",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Guido Petti",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Jordan Larmour",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Lucio Cinti",
+    "nation": "Argentina",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Luke Jacobson",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Mickael Guillard",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Pone Fa'amausili",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 4,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Rory Sutherland",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Stuart Hogg",
+    "nation": "Scotland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Tate McDermott",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Tom Curry",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 73
+  },
+  {
+    "name": "Alessandro Fusco",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Callum Sheedy",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Chandler Cunningham-South",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Charlie Ewels",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Gerhard Steenekamp",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Hugo Auradou",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Jeremy Williams",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Joe Marchant",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Johnny McNicholl",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Joseph Dweba",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Luke Crosbie",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Makazole Mapimpi",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 45,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Mayco Vivas",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 21,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Rieko Ioane",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Tane Edmed",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 72
+  },
+  {
+    "name": "Adam Beard",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Anthony Jelonch",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 64,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Carter Gordon",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Dylan Cretin",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Ethan de Groot",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Filipo Daugunu",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Harry Wilson",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 85,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Jean-Baptiste Gros",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Joseph-Aukuso Suaalii",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Rodrigo Isgro",
+    "nation": "Argentina",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Scott Baldwin",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 10,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Scott Barrett",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Simon Benitez Cruz",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Tadhg Furlong",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 71
+  },
+  {
+    "name": "Cheslin Kolbe",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Elliot Millar-Mills",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 21,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Ethan Blackadder",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Ignacio Ruiz",
+    "nation": "Argentina",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Jaden Hendrikse",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Nepo Laulala",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Nick Tompkins",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Nicolas Sanchez",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 5,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Ollie Smith",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Rhys Davies",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Ruan Nortje",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Taulupe Faletau",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Tomas Lavanini",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 70
+  },
+  {
+    "name": "Andy Onyeama-Christie",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Bautista Delguy",
+    "nation": "Argentina",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "David Havili",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "David Ribbans",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Fletcher Newell",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Giosue Zilocchi",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "James O'Connor",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Martin Page-Relo",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Nick Frost",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Santiago Grondona",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Tommaso Menoncello",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Tommy Reffell",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 69
+  },
+  {
+    "name": "Alex Cuthbert",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Calvin Nash",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "D'Arcy Rae",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "David Sisi",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 18,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Geronimo Prisciantelli",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Jarrod Evans",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Josh Nasser",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Kemsley Mathias",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Lenni Nouchi",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Lood de Jager",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 6,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Lukhan Salakaia-Loto",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Mohamed Haouas",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Romain Taofifenua",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Santiago Chocobares",
+    "nation": "Argentina",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "TJ Perenara",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Tom Wright",
+    "nation": "Australia",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 68
+  },
+  {
+    "name": "Alessandro Garbisi",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Billy Vunipola",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Dave Kilcoyne",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Eduardo Bello",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Fraser Dingwall",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Giacomo Nicotera",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "James Hume",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Josh Adams",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Kalvin Gourgues",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Matt Fagerson",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 77,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Riccardo Favretto",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Teddy Williams",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 67
+  },
+  {
+    "name": "Ben-Jason Dixon",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Conor Murray",
+    "nation": "Ireland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Danny Care",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Darragh Murray",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Elliot Dee",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Ellis Mee",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Federico Mori",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Freddie Steward",
+    "nation": "England",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Gareth Anscombe",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 26,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Gus McCarthy",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Leon Brown",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 9,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Monty Ioane",
+    "nation": "Italy",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Oli Jager",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Peter O'Mahony",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Posolo Tuilagi",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Romain Ntamack",
+    "nation": "France",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 64,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Sam Skinner",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Uini Atonio",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 66
+  },
+  {
+    "name": "Blake Schoupp",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Craig Casey",
+    "nation": "Ireland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Eddie James",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Ethan Roots",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 52,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Filippo Alongi",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 8,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Georges-Henri Colombe",
+    "nation": "France",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Jack Carty",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Manuel Zuliani",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 57,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Marnus van der Merwe",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Mason Grady",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Salmaan Moerat",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Sione Tuipulotu",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 73,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 65
+  },
+  {
+    "name": "Alec Hepburn",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Alex Craig",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Corey Domachowski",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Dafydd Jenkins",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Gonzalo Garcia",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Hamish Stewart",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Jonny Gray",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Luca Bigi",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Manu Tuilagi",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Marco Zanon",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Mateo Carreras",
+    "nation": "Argentina",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Matt Gallagher",
+    "nation": "Italy",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Paolo Garbisi",
+    "nation": "Italy",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Will Skelton",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 58,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 64
+  },
+  {
+    "name": "Alun Wyn Jones",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Finlay Christie",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Freddy Douglas",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Gabin Villiere",
+    "nation": "France",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Jamie Ritchie",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Joe Marler",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 30,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Leigh Halfpenny",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 14,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Lewis Ludlam",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Luca Rizzoli",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Matias Moroni",
+    "nation": "Argentina",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Simon Berghan",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 63
+  },
+  {
+    "name": "Ali Price",
+    "nation": "Scotland",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 69,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Blair Kinghorn",
+    "nation": "Scotland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 81,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Dan Cole",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Dino Lamb",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 23,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Evan Lloyd",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 39,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Hunter Paisami",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Jack Dempsey",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Jesse Kriel",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Lorenzo Pani",
+    "nation": "Italy",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 30,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Mark Nawaqanitawase",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Marshall Sykes",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Paolo Odogwu",
+    "nation": "Italy",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Pedro Delgado",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Sam Whitelock",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Toa Halafihi",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Tom Jordan",
+    "nation": "Scotland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 78,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 62
+  },
+  {
+    "name": "Cameron Redpath",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Cameron Winnett",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Faf de Klerk",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 6,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Francois Cros",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Hamish Watson",
+    "nation": "Scotland",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Jan-Hendrik Wessels",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Jeronimo de la Fuente",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 47,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Jordan Petaia",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Kyle Sinckler",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Lukhanyo Am",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Owen Williams",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 23,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Rodrigue Neti",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 70,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Ross Moriarty",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 27,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 61
+  },
+  {
+    "name": "Ben Thomas",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Ben Youngs",
+    "nation": "England",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Ciaran Frawley",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Cyril Baille",
+    "nation": "France",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 64,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Damian de Allende",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 17,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Ewan Johnson",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Federico Zani",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 18,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Jasper Wiese",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 22,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Jonathan Danty",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 49,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Mackenzie Martin",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Owen Watkin",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Richie Gray",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Rio Dyer",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 55,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Trevor Nyakane",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 28,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Zane Nonggorr",
+    "nation": "Australia",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 60
+  },
+  {
+    "name": "Dillon Lewis",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Jamie Bhatti",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 63,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Liam Williams",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Lorenzo Cannone",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 62,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Marcos Kremer",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 54,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Nic White",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 35,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Rhys Patchell",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Ryan Elias",
+    "nation": "Wales",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Seb Davies",
+    "nation": "Wales",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 41,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Sebastian Negri",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 46,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Tom Rogers",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 44,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Yoram Moefana",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 50,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 59
+  },
+  {
+    "name": "Bundee Aki",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 48,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Cherif Traore",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 8,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Dave Cherry",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 37,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "David Odiase",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Demba Bamba",
+    "nation": "France",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Francisco Gomez Kodela",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "James Ryan",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 72,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Jonathan Davies",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 14,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Marco Fuser",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 4,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Maro Itoje",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 64,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Rhys Webb",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 9,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Simon Parker",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 42,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Suliasi Vunivalu",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 24,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Willie le Roux",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 26,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 58
+  },
+  {
+    "name": "Agustin Moyano",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Elliot Daly",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Ellis Genge",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 66,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Ethan Dumortier",
+    "nation": "France",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 36,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Franco Mostert",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Giovanni Pettinelli",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Harri O'Connor",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Harry Paterson",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Ox Nche",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 61,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Pedro Rubiolo",
+    "nation": "Argentina",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 29,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Pierre Bruno",
+    "nation": "Italy",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 15,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Simone Ferrari",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Stuart McInally",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 9,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Tom Hooper",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 56,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 57
+  },
+  {
+    "name": "Damian Willemse",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 60,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Gaetan Barlot",
+    "nation": "France",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 53,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Joe Hawkins",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 40,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Lautaro Bazan Velez",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 10,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Luca Morisi",
+    "nation": "Italy",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 34,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Marco Riccioni",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 51,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Marika Koroibete",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 7,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Michele Lamaro",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 65,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Nahuel Tetaz Chaparro",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 19,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Nicholas Champion de Crespigny",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Paul Willemse",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 10,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Richie Arnold",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 33,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Sam Cane",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Uilisi Halaholo",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 16,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 56
+  },
+  {
+    "name": "Braam Steyn",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 5,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Ellis Jenkins",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Federico Ruzza",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 67,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Gonzalo Bertranou",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 13,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Leonardo Marin",
+    "nation": "Italy",
+    "position": "Fly-half",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 43,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Ronan Kelleher",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 71,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Sam Johnson",
+    "nation": "Scotland",
+    "position": "Centre",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 12,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Santiago Cordero",
+    "nation": "Argentina",
+    "position": "Winger",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 20,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Tiziano Pasquali",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 38,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "WillGriff John",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 32,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  },
+  {
+    "name": "Willie Le Roux",
+    "nation": "South Africa",
+    "position": "Fullback",
+    "era_start": 2018,
+    "era_end": 2025,
+    "matches_played": 31,
+    "source_notes": "Player Impact Model reconciled SPM/RAPM rating, player_reconciled_rating.csv (own computed data)",
+    "rating": 55
+  }
+]

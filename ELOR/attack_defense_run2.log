@@ -1,0 +1,53 @@
+League-average score per team per match (baseline): 22.56
+Grid-searching K_att, K_def, home_adv (scored by cross-validated, look-ahead-free calibrated Brier score)...
+Chosen K_att=20, K_def=20, home_adv=30 (cross-validated calibrated Brier=0.1864)
+
+Running full attack/defense Elo update over the complete match history...
+
+Attack/Defense split model Brier score (full history, calibrated): 0.1822
+Existing single-Elo system Brier score:                        0.1901
+(Lower is better; both computed the same way -- in-sequence fit, not a held-out backtest.)
+
+Saved 1082 team attack/defense ratings -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\ELOR\data\output\attack_defense_ratings.csv
+
+Top 15 by Net rating:
+                 Team  Attack  Defense   Net
+         South Africa  1761.7   1801.3 563.0
+          New Zealand  1733.1   1727.2 460.3
+               France  1764.6   1691.1 455.7
+              England  1729.6   1702.0 431.6
+              Ireland  1711.6   1717.9 429.5
+             Scotland  1710.2   1712.7 422.9
+            Argentina  1743.5   1665.5 409.0
+            Australia  1689.2   1669.6 358.8
+British & Irish Lions  1629.3   1715.0 344.3
+                 Fiji  1654.8   1649.1 303.9
+    Junior All Blacks  1639.9   1663.7 303.6
+                Italy  1613.3   1671.3 284.6
+     Maori All Blacks  1631.1   1642.9 274.0
+                Wales  1631.6   1640.8 272.4
+                Japan  1643.2   1626.4 269.6
+
+Attack-heavy, defense-weak:
+        Team  Attack  Defense   Net
+South Africa  1761.7   1801.3 563.0
+ New Zealand  1733.1   1727.2 460.3
+      France  1764.6   1691.1 455.7
+     England  1729.6   1702.0 431.6
+     Ireland  1711.6   1717.9 429.5
+    Scotland  1710.2   1712.7 422.9
+   Argentina  1743.5   1665.5 409.0
+   Australia  1689.2   1669.6 358.8
+
+Defense-heavy, attack-weak:
+      Team  Attack  Defense    Net
+   Estonia  1128.0   1236.4 -635.6
+    Kosovo  1265.5   1334.3 -400.2
+   Ecuador  1302.8   1339.5 -357.7
+    Brunei  1310.0   1356.2 -333.8
+   Armenia  1202.9   1471.5 -325.6
+  Pakistan  1257.6   1417.0 -325.4
+Azerbaijan  1267.0   1409.0 -324.0
+  Slovakia  1325.4   1360.1 -314.5
+
+Model meta: {'K_att': 20, 'K_def': 20, 'home_advantage_points': 30, 'baseline_score': np.float64(22.56), 'calibration_coef': 0.009839115495926233, 'calibration_intercept': 0.3355770793688105, 'cv_brier': np.float64(0.1864), 'full_history_brier': 0.1822}

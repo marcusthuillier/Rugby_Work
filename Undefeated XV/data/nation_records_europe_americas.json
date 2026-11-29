@@ -1,0 +1,15 @@
+{
+  "source": "Wikipedia national rugby union team infoboxes, e.g. https://en.wikipedia.org/wiki/Romania_national_rugby_union_team",
+  "note": "Zimbabwe and Ivory Coast have no Wikipedia-tracked individual records (limited international activity) - genuinely absent, not a research gap. Portugal has a real two-way tie for most caps (Goncalo Uva / Vasco Uva, 101 each).",
+  "records": {
+    "Romania": {"most_capped": [["Florin Vlaicu", 129]], "top_tries": [["Catalin Fercu", 33]], "top_points": [["Florin Vlaicu", 1030]]},
+    "Russia": {"most_capped": [["Yuri Kushnarev", 120]], "top_tries": [["Vasily Artemyev", 29]], "top_points": [["Yuri Kushnarev", 797]]},
+    "USA": {"most_capped": [["Todd Clever", 76]], "top_tries": [["Vaea Anitoni", 26]], "top_points": [["Mike Hercus", 465]]},
+    "Uruguay": {"most_capped": [["Diego Magno", 107]], "top_tries": [["Diego Ormaechea", 33]], "top_points": [["Felipe Berchesi", 381]]},
+    "Spain": {"most_capped": [["Francisco Puertas", 93]], "top_tries": [["Cesar Sempere", 31]], "top_points": [["Esteban Roque", 285]]},
+    "Portugal": {"most_capped": [["Goncalo Uva", 101], ["Vasco Uva", 101]], "top_tries": [["Rodrigo Marta", 25]], "top_points": [["Goncalo Malheiro", 279]]},
+    "Chile": {"most_capped": [["Jose Larenas", 50]], "top_tries": [["Jose Larenas", 11]], "top_points": [["Santiago Videla", 278]]},
+    "Zimbabwe": {"most_capped": [], "top_tries": [], "top_points": []},
+    "Ivory Coast": {"most_capped": [], "top_tries": [], "top_points": []}
+  }
+}

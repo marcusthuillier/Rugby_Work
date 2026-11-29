@@ -1,0 +1,5178 @@
+[
+  {
+    "name": "Luca Bigi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Oliviero Fabiani",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Leonardo Ghiraldini",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 104
+  },
+  {
+    "name": "Simone Ferrari",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Danilo Fischetti",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Andrea Lovotti",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Tiziano Pasquali",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Nicola Quaglio",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Marco Riccioni",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Federico Zani",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Giosuè Zilocchi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Dean Budd",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Federico Ruzza",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Dave Sisi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Alessandro Zanni",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 115
+  },
+  {
+    "name": "Maxime Mbanda",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Sebastian Negri",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Sergio Parisse",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 140
+  },
+  {
+    "name": "Jake Polledri",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Braam Steyn",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Callum Braley",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Guglielmo Palazzani",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Tito Tebaldi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Tommaso Allan",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 51
+  },
+  {
+    "name": "Carlo Canna",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Tommaso Benvenuti",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Michele Campagnaro",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Luca Morisi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Mattia Bellini",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Giulio Bisegni",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Matteo Minozzi",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jayden Hayward",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Edoardo Padovani",
+    "nation": "Italy",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Obert Nortjé",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Louis van der Westhuizen",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Torsten van Jaarsveld",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Aranos Coetzee",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "AJ de Klerk",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "André Rademeyer",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Des Sethie",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Nelius Theron",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Johan Retief",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Tjiuee Uanivi",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "PJ van Lill",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Adriaan Booysen",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Wian Conradie",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Thomasau Forbes",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Prince ǃGaoseb",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Max Katjijeko",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Rohan Kitshoff",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Janco Venter",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Eugene Jantjies",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Damian Stevens",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "TC Kisting",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Cliven Loubser",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Darryl de la Harpe",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Johan Deysel",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Justin Newman",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Janry du Toit",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "JC Greyling",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Lesley Klim",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "PJ Walters",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Chad Plato",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Johann Tromp",
+    "nation": "Namibia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Dane Coles",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 64
+  },
+  {
+    "name": "Liam Coltman",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Codie Taylor",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Nepo Laulala",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Joe Moody",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Atu Moli",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Angus Ta'avao",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ofa Tu'ungafasi",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Scott Barrett",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Brodie Retallick",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Patrick Tuipulotu",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Sam Whitelock",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 112
+  },
+  {
+    "name": "Sam Cane",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Shannon Frizell",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Luke Jacobson",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Kieran Read",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 122
+  },
+  {
+    "name": "Ardie Savea",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Matt Todd",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "TJ Perenara",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Aaron Smith",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 87
+  },
+  {
+    "name": "Brad Weber",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Beauden Barrett",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 78
+  },
+  {
+    "name": "Richie Mo'unga",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Ryan Crotty",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Jack Goodhue",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Anton Lienert-Brown",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Sonny Bill Williams",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "George Bridge",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Rieko Ioane",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Sevu Reece",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Jordie Barrett",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Ben Smith",
+    "nation": "New Zealand",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 80
+  },
+  {
+    "name": "Schalk Brits",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Malcolm Marx",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Bongi Mbonambi",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Thomas du Toit",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Steven Kitshoff",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Vincent Koch",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Frans Malherbe",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Tendai Mtawarira",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 111
+  },
+  {
+    "name": "Trevor Nyakane",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Lood de Jager",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Eben Etzebeth",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 79
+  },
+  {
+    "name": "Franco Mostert",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "RG Snyman",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Pieter-Steph du Toit",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Siya Kolisi",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Francois Louw",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 69
+  },
+  {
+    "name": "Kwagga Smith",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Duane Vermeulen",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Faf de Klerk",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Herschel Jantjies",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Cobus Reinach",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Elton Jantjies",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Handré Pollard",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Damian Willemse",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Lukhanyo Am",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Damian de Allende",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Jesse Kriel",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "François Steyn",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 61
+  },
+  {
+    "name": "Cheslin Kolbe",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Makazole Mapimpi",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "S'busiso Nkosi",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Warrick Gelant",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Willie le Roux",
+    "nation": "South Africa",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 56
+  },
+  {
+    "name": "Agustín Creevy",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 85
+  },
+  {
+    "name": "Julián Montoya",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Santiago Socino",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Nahuel Tetaz Chaparro",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Juan Figallo",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Santiago Medrano",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Enrique Pieretto",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Mayco Vivas",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Matías Alemanno",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Tomás Lavanini",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Guido Petti",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Rodrigo Bruni",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Marcos Kremer",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Juan Manuel Leguizamón",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 86
+  },
+  {
+    "name": "Tomás Lezana",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Pablo Matera",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Javier Ortega Desio",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Gonzalo Bertranou",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Tomás Cubelli",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 72
+  },
+  {
+    "name": "Felipe Ezcurra",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Nicolás Sánchez",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Benjamín Urdapilleta",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Santiago Carreras",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Jerónimo de la Fuente",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Juan Cruz Mallia",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Lucas Mensa",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Matías Moroni",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Matías Orlando",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Emiliano Boffelli",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Bautista Delguy",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Ramiro Moyano",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Joaquín Tuculet",
+    "nation": "Argentina",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Luke Cowan-Dickie",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Jamie George",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Jack Singleton",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Dan Cole",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 89
+  },
+  {
+    "name": "Ellis Genge",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Joe Marler",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Kyle Sinckler",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Mako Vunipola",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Maro Itoje",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "George Kruis",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Joe Launchbury",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 61
+  },
+  {
+    "name": "Courtney Lawes",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Tom Curry",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Lewis Ludlam",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Sam Underhill",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Mark Wilson",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Billy Vunipola",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Willi Heinz",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Ben Spencer",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Ben Youngs",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 89
+  },
+  {
+    "name": "Owen Farrell",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 73
+  },
+  {
+    "name": "George Ford",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Piers Francis",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Jonathan Joseph",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Henry Slade",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Manu Tuilagi",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Joe Cokanasiga",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Jonny May",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Ruaridh McConnochie",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Jack Nowell",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Anthony Watson",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Elliot Daly",
+    "nation": "England",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Camille Chat",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Guilhem Guirado",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Peato Mauvaka",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Christopher Tolofua",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Cyril Baille",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Demba Bamba",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Cedate Gomes Sa",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Jefferson Poirot",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Emerick Setiano",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Rabah Slimani",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Paul Gabrillagues",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Sébastien Vahaamahina",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Gregory Alldritt",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Yacouba Camara",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Arthur Iturria",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Wenceslas Lauret",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Bernard Le Roux",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Charles Ollivon",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Louis Picamoles",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 79
+  },
+  {
+    "name": "Antoine Dupont",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Maxime Machenaud",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Baptiste Serin",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Camille Lopez",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Romain Ntamack",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Pierre-Louis Barassi",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Gaël Fickou",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Wesley Fofana",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Virimi Vakatawa",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Sofiane Guitoune",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Yoann Huget",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Damian Penaud",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Alivereti Raka",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Vincent Rattez",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Maxime Médard",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Thomas Ramos",
+    "nation": "France",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Siua Maile",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Paul Ngauamo",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Sosefo Sakalia",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Maʻafu Fia",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Vunipola Fifita",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Siegfried Fisi'ihoi",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Siua Halanukonuka",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Latu Talakai",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Ben Tameifuna",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Leva Fifita",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Sam Lousi",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Steve Mafi",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Daniel Faleafa",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Sione Kalamafoni",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Zane Kapeli",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Fotu Lokotui",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Nasi Manu",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Maama Vaipulu",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Samisoni Fisilau",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Half-back",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Leon Fukofuka",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Half-back",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Sonatane Takulua",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Half-back",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "James Faiva",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "First five-eighth",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Latiume Fosita",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "First five-eighth",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Kurt Morath",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "First five-eighth",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Mali Hingano",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Siale Piutau",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Nafi Tuitavake",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Viliami Lolohea",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Fetuli Paea",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Atieli Pakalani",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Cooper Vuna",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "David Halaifonua",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Telusa Veainu",
+    "nation": "Tonga",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Dylan Fawsitt",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "James Hilterbrand",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Joe Taufete'e",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "David Ainuʻu",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Eric Fry",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Olive Kilifi",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Titi Lamositele",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Paul Mullen",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Chance Wenglewski",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Nate Brakeley",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Nick Civetta",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Ben Landry",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Greg Peterson",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Malon Al-Jiboori",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Flanker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Hanco Germishuys",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Flanker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Tony Lamborn",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Flanker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Ben Pinkelman",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Flanker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "John Quill",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Flanker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Cam Dolan",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Number 8",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Nate Augspurger",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Shaun Davies",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Ruben de Haas",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "AJ MacGinty",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Will Magie",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Bryce Campbell",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Paul Lasike",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Thretton Palamo",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Marcel Brache",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Martin Iosefo",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Mike Te'o",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Blaine Scully",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Will Hooley",
+    "nation": "United States",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Folau Fainga'a",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Tolu Latu",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Jordan Uelese",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Allan Alaalatoa",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Sekope Kepu",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 106
+  },
+  {
+    "name": "Scott Sio",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "James Slipper",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 91
+  },
+  {
+    "name": "Taniela Tupou",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Rory Arnold",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Adam Coleman",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Izack Rodda",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Rob Simmons",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 98
+  },
+  {
+    "name": "Jack Dempsey",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Michael Hooper",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 95
+  },
+  {
+    "name": "Isi Naisarani",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "David Pocock",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 78
+  },
+  {
+    "name": "Lukhan Salakaia-Loto",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Will Genia",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 105
+  },
+  {
+    "name": "Nic White",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Bernard Foley",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Christian Lealiifano",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Samu Kerevi",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Tevita Kuridrani",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 60
+  },
+  {
+    "name": "James O'Connor",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Matt To'omua",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Adam Ashley-Cooper",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 119
+  },
+  {
+    "name": "Reece Hodge",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Marika Koroibete",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Jordan Petaia",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Kurtley Beale",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 87
+  },
+  {
+    "name": "Dane Haylett-Petty",
+    "nation": "Australia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Mesu Dolokoto",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Sam Matavesi",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ratu Veremalua Vugakoto",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Lee Roy Atalifo",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Campese Ma'afu",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Eroni Mawi",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Peni Ravai",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Manasa Saulo",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Kalivati Tawake",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Tevita Cavubati",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Leone Nakarawa",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Api Ratuniyarawa",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Tevita Ratuva",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Semi Kunatani",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Viliame Mata",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Mosese Voka",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Dominiko Waqaniburotu",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Peceli Yato",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Frank Lomani",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Nikola Matawalu",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Henry Seniloli",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Alivereti Veitokani",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ben Volavola",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Levani Botia",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Josh Matavesi",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Semi Radradra",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Jale Vatubua",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Vereniki Goneva",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Filipo Nakosi",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Waisea Nayacalevu",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Josua Tuisova",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Kini Murimurivalu",
+    "nation": "Fiji",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Jaba Bregvadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Vano Karkadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Shalva Mamukashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 68
+  },
+  {
+    "name": "Levan Chilachava",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Beka Gigashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Guram Gogichashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Giorgi Melikidze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Mikheil Nariashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 56
+  },
+  {
+    "name": "Konstantin Mikautadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Giorgi Nemsadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 92
+  },
+  {
+    "name": "Shalva Sutiashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Otar Giorgadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Beka Gorgadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Mamuka Gorgodze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 71
+  },
+  {
+    "name": "Lasha Lomidze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "Beka Saghinadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Giorgi Tkhilaishvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Gela Aprasidze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Giorgi Begadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 65
+  },
+  {
+    "name": "Vasil Lobzhanidze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Tedo Abzhandadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Lasha Khmaladze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Lasha Malaghuradze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 92
+  },
+  {
+    "name": "Davit Kacharava",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 116
+  },
+  {
+    "name": "Giorgi Kveseladze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Tamaz Mchedlidze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Merab Sharikadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Zurab Dzneladze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Mirian Modebadze",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Alexander Todua",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 79
+  },
+  {
+    "name": "Soso Matiashvili",
+    "nation": "Georgia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Facundo Gattas",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Germán Kessler",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Guillermo Pujadas",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Diego Arbelo",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Juan Echeverría",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 51
+  },
+  {
+    "name": "Joaquín Jaunsolo",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Juan Rombys",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Mateo Sanguinetti",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Ignacio Dotti",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "Manuel Leindekar",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Diego Magno",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 90
+  },
+  {
+    "name": "Manuel Diana",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Santiago Civetta",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Franco Lamanna",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Manuel Ardao",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Juan Manuel Gaminara",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Alejandro Nieto",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 69
+  },
+  {
+    "name": "Juan Diego Ormaechea",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Santiago Arata",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Tomás Inciarte",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Agustín Ormaechea",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Felipe Berchesi",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Juan Manuel Cat",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Agustín Della Corte",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Nicolás Freitas",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Andrés Vilaseca",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Federico Favaro",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Leandro Leivas",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 74
+  },
+  {
+    "name": "Rodrigo Silva",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Felipe Echeverry",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Gastón Mieres",
+    "nation": "Uruguay",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Elliot Dee",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Ryan Elias",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ken Owens",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Rhys Carré",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Tomas Francis",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Wyn Jones",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Dillon Lewis",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Nicky Smith",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Jake Ball",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Adam Beard",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Bradley Davies",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 64
+  },
+  {
+    "name": "Cory Hill",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Alun Wyn Jones",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 128
+  },
+  {
+    "name": "James Davies",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Ross Moriarty",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Josh Navidi",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Aaron Shingler",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Justin Tipuric",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 66
+  },
+  {
+    "name": "Aaron Wainwright",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Aled Davies",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Gareth Davies",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Tomos Williams",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Dan Biggar",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 73
+  },
+  {
+    "name": "Rhys Patchell",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jonathan Davies",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 76
+  },
+  {
+    "name": "Hadleigh Parkes",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Owen Watkin",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Josh Adams",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Hallam Amos",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Owen Lane",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "George North",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 86
+  },
+  {
+    "name": "Leigh Halfpenny",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 82
+  },
+  {
+    "name": "Liam Williams",
+    "nation": "Wales",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 58
+  },
+  {
+    "name": "Rory Best",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 120
+  },
+  {
+    "name": "Seán Cronin",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Niall Scannell",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Rob Herring",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Tadhg Furlong",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Cian Healy",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 91
+  },
+  {
+    "name": "Dave Kilcoyne",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Andrew Porter",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "John Ryan",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Tadhg Beirne",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Iain Henderson",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Jean Kleyn",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "James Ryan",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Jack Conan",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Jordi Murphy",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Peter O'Mahony",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Rhys Ruddock",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "CJ Stander",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Josh van der Flier",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Luke McGrath",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Conor Murray",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Joey Carbery",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Jack Carty",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Johnny Sexton",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 84
+  },
+  {
+    "name": "Bundee Aki",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Chris Farrell",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Robbie Henshaw",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Garry Ringrose",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Andrew Conway",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Keith Earls",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 78
+  },
+  {
+    "name": "Jacob Stockdale",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Rob Kearney",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 92
+  },
+  {
+    "name": "Jordan Larmour",
+    "nation": "Ireland",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Shota Horie",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 61
+  },
+  {
+    "name": "Takuya Kitade",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Atsushi Sakate",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Asaeli Ai Valu",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Keita Inagaki",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Koo Ji-won",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Yusuke Kizu",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Isileli Nakajima",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Uwe Helu",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "James Moore",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Luke Thompson",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Wimpie van der Walt",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Kazuki Himeno",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Michael Leitch",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Lappies Labuschagné",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Amanaki Mafi",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Yoshitaka Tokunaga",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Hendrik Tui",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Yutaka Nagare",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Kaito Shigeno",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Fumiaki Tanaka",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Rikiya Matsuda",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Yu Tamura",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Timothy Lafaele",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Ryoto Nakamura",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Will Tupou",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Kenki Fukuoka",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Lomano Lemeki",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Ataata Moeakiola",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Kotaro Matsushima",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Ryohei Yamanaka",
+    "nation": "Japan",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Sergey Chernyshev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Evgeny Matveev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 58
+  },
+  {
+    "name": "Stanislav Sel'skiy",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Azamat Bitiev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Kirill Gotovtsev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Valery Morozov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Vladimir Podrezov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Andrey Polivalov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Evgeny Elgin",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Bogdan Fedotko",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Andrey Garbuzov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 94
+  },
+  {
+    "name": "Andrei Ostrikov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Tagir Gadzhiev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Victor Gresev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 98
+  },
+  {
+    "name": "Roman Khodin",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Anton Sychev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Nikita Vavilin",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Vitaly Zhivatov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Vasily Dorofeev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Dmitry Perov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Ramil Gaisin",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Yuri Kushnarev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 109
+  },
+  {
+    "name": "Sergey Yanyushkin",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Igor Galinovskiy",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Dmitry Gerasimov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 64
+  },
+  {
+    "name": "Kirill Golosnitsky",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Vladimir Ostroushko",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "German Davydov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Denis Simplikevich",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Vladislav Sozonov",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Vasily Artemyev",
+    "nation": "Russia",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 86
+  },
+  {
+    "name": "Seilala Lam",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Motu Matu'u",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Ray Niuia",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Michael Alaalatoa",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Paul Alo-Emile",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "James Lay",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Jordan Lay",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Logovi'i Mulipola",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Kane Le'aupepe",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Filo Paulo",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Senio Toleafoa",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Josh Tyrell",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Afa Amosa",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Piula Faʻasalele",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "TJ Ioane",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Jack Lam",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Alamanda Motuga",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Chris Vui",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Loose forward",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Pele Cowley",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Scott Malolua",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Melani Matavao",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Dwayne Polataivao",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "AJ Alatimu",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tusi Pisi",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "UJ Seuteni",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Kieron Fonotia",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Rey Lee-Lo",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Henry Taefu",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Ed Fidow",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Alapati Leiua",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Belgium Tuatagaloa",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Tim Nanai-Williams",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Ahsee Tuala",
+    "nation": "Samoa",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Fraser Brown",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Stuart McInally",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "George Turner",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Simon Berghan",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Allan Dell",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Zander Fagerson",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "WP Nel",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Gordon Reid",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Scott Cummings",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Grant Gilchrist",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Jonny Gray",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Ben Toolis",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "John Barclay",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 74
+  },
+  {
+    "name": "Magnus Bradbury",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Jamie Ritchie",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Blade Thomson",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Hamish Watson",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Ryan Wilson",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "George Horne",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Greig Laidlaw",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 73
+  },
+  {
+    "name": "Ali Price",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Henry Pyrgos",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Adam Hastings",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Finn Russell",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "Chris Harris",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Peter Horne",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Sam Johnson",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Duncan Taylor",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Darcy Graham",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Sean Maitland",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Tommy Seymour",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Stuart Hogg",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 69
+  },
+  {
+    "name": "Blair Kinghorn",
+    "nation": "Scotland",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Eric Howard",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Benoît Piffero",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Andrew Quattrin",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Hooker",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Hubert Buydens",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Jake Ilnicki",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Cole Keith",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Djustice Sears-Duru",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Matt Tierney",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Prop",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Conor Keys",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Josh Larsen",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Evan Olmstead",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Mike Sheppard",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Lock",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Tyler Ardron",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Kyle Baillie",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Justin Blanchet",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Luke Campbell",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Matt Heaton",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Lucas Rumball",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Back row",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Phil Mack",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Jamie Mackenzie",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Gordon McRorie",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Scrum-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Shane O'Leary",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Pat Parfrey",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Fly-half",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Nick Blevins",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Giuseppe du Toit",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Ciaran Hearn",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Ben LeSage",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Conor Trainor",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Centre",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Jeff Hassler",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Kainoa Lloyd",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Taylor Paris",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "D. T. H. van der Merwe",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Wing",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 58
+  },
+  {
+    "name": "Andrew Coe",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Peter Nelson",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Theo Sauder",
+    "nation": "Canada",
+    "year": 2019,
+    "position_raw": "Fullback",
+    "source_notes": "2019 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  }
+]

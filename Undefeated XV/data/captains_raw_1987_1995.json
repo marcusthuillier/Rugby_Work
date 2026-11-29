@@ -1,0 +1,30 @@
+{
+  "source": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/1991_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/1995_Rugby_World_Cup_squads",
+  "note": "Romania 1995 (Tiberiu Brinza) and Ivory Coast 1995 (Athanase Dali) captained most but possibly not all pool matches per source notes; all other entries single consistently-cited captain.",
+  "captains": {
+    "1987": {
+      "Argentina": "Hugo Porta", "Australia": "Andrew Slack", "Canada": "Hans de Goede",
+      "England": "Mike Harrison", "Fiji": "Koli Rakoroi", "France": "Daniel Dubroca",
+      "Ireland": "Donal Lenihan", "Italy": "Marzio Innocenti", "Japan": "Toshiyuki Hayashi",
+      "New Zealand": "David Kirk", "Romania": "Mircea Paraschiv", "Scotland": "Colin Deans",
+      "Tonga": "Fakahau Valu", "United States": "Ed Burlingham", "Wales": "Richard Moriarty",
+      "Zimbabwe": "Malcolm Jellicoe"
+    },
+    "1991": {
+      "Argentina": "Pablo Garreton", "Australia": "Nick Farr-Jones", "Canada": "Mark Wyatt",
+      "England": "Will Carling", "Fiji": "Mosese Taga", "France": "Serge Blanco",
+      "Ireland": "Phillip Matthews", "Italy": "Gianni Zanon", "Japan": "Seiji Hirao",
+      "New Zealand": "Gary Whetton", "Romania": "Haralambie Dumitras", "Scotland": "David Sole",
+      "United States": "Kevin Swords", "Wales": "Ieuan Evans", "Western Samoa": "Peter Fatialofa",
+      "Zimbabwe": "Brian Currin"
+    },
+    "1995": {
+      "Argentina": "Sebastian Salvat", "Australia": "Michael Lynagh", "Canada": "Gareth Rees",
+      "England": "Will Carling", "France": "Philippe Saint-Andre", "Ireland": "Terry Kingston",
+      "Italy": "Massimo Cuttitta", "Ivory Coast": "Athanase Dali", "Japan": "Masahiro Kunda",
+      "New Zealand": "Sean Fitzpatrick", "Romania": "Tiberiu Brinza", "Scotland": "Gavin Hastings",
+      "South Africa": "Francois Pienaar", "Tonga": "Mana Otai", "Wales": "Mike Hall",
+      "Western Samoa": "Peter Fatialofa"
+    }
+  }
+}

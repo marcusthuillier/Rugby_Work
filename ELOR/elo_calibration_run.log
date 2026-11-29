@@ -1,0 +1,75 @@
+Grid-searching K and home_advantage against the EXISTING EloRating() formula (functions.py, unmodified) over 25612 matches...
+  K= 10 home_adv=  0  Brier=0.2021
+  K= 10 home_adv= 25  Brier=0.1954
+  K= 10 home_adv= 50  Brier=0.1905
+  K= 10 home_adv= 75  Brier=0.1875
+  K= 10 home_adv=100  Brier=0.1863
+  K= 10 home_adv=125  Brier=0.1866
+  K= 10 home_adv=150  Brier=0.1885
+  K= 20 home_adv=  0  Brier=0.2014
+  K= 20 home_adv= 25  Brier=0.1946
+  K= 20 home_adv= 50  Brier=0.1896
+  K= 20 home_adv= 75  Brier=0.1862
+  K= 20 home_adv=100  Brier=0.1844
+  K= 20 home_adv=125  Brier=0.1842
+  K= 20 home_adv=150  Brier=0.1853
+  K= 30 home_adv=  0  Brier=0.2033
+  K= 30 home_adv= 25  Brier=0.1964
+  K= 30 home_adv= 50  Brier=0.1912
+  K= 30 home_adv= 75  Brier=0.1875
+  K= 30 home_adv=100  Brier=0.1854
+  K= 30 home_adv=125  Brier=0.1848
+  K= 30 home_adv=150  Brier=0.1854
+  K= 40 home_adv=  0  Brier=0.2062
+  K= 40 home_adv= 25  Brier=0.1993
+  K= 40 home_adv= 50  Brier=0.1940
+  K= 40 home_adv= 75  Brier=0.1901  <-- CURRENT DEFAULT
+  K= 40 home_adv=100  Brier=0.1877
+  K= 40 home_adv=125  Brier=0.1866
+  K= 40 home_adv=150  Brier=0.1869
+  K= 50 home_adv=  0  Brier=0.2097
+  K= 50 home_adv= 25  Brier=0.2028
+  K= 50 home_adv= 50  Brier=0.1974
+  K= 50 home_adv= 75  Brier=0.1933
+  K= 50 home_adv=100  Brier=0.1906
+  K= 50 home_adv=125  Brier=0.1892
+  K= 50 home_adv=150  Brier=0.1891
+  K= 60 home_adv=  0  Brier=0.2135
+  K= 60 home_adv= 25  Brier=0.2067
+  K= 60 home_adv= 50  Brier=0.2012
+  K= 60 home_adv= 75  Brier=0.1969
+  K= 60 home_adv=100  Brier=0.1940
+  K= 60 home_adv=125  Brier=0.1923
+  K= 60 home_adv=150  Brier=0.1918
+  K= 80 home_adv=  0  Brier=0.2218
+  K= 80 home_adv= 25  Brier=0.2151
+  K= 80 home_adv= 50  Brier=0.2095
+  K= 80 home_adv= 75  Brier=0.2049
+  K= 80 home_adv=100  Brier=0.2016
+  K= 80 home_adv=125  Brier=0.1993
+  K= 80 home_adv=150  Brier=0.1982
+  K=100 home_adv=  0  Brier=0.2303
+  K=100 home_adv= 25  Brier=0.2239
+  K=100 home_adv= 50  Brier=0.2183
+  K=100 home_adv= 75  Brier=0.2136
+  K=100 home_adv=100  Brier=0.2099
+  K=100 home_adv=125  Brier=0.2072
+  K=100 home_adv=150  Brier=0.2055
+
+Current default (K=40, home_adv=75): Brier = 0.1901
+Best found      (K=20, home_adv=125): Brier = 0.1842
+Improvement available: 0.0059 Brier points (genuinely better)
+
+Top 10 configurations:
+  K= 20 home_adv=125  Brier=0.1842
+  K= 20 home_adv=100  Brier=0.1844
+  K= 30 home_adv=125  Brier=0.1848
+  K= 20 home_adv=150  Brier=0.1853
+  K= 30 home_adv=150  Brier=0.1854
+  K= 30 home_adv=100  Brier=0.1854
+  K= 20 home_adv= 75  Brier=0.1862
+  K= 10 home_adv=100  Brier=0.1863
+  K= 40 home_adv=125  Brier=0.1866
+  K= 10 home_adv=125  Brier=0.1866
+
+Saved -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\ELOR\data\output\elo_calibration_check.json

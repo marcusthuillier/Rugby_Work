@@ -1,0 +1,108 @@
+Existing fixtures.csv: 25612 matches (up to 2026)
+Fetching new matches: 2026-07-05 to 2026-07-18
+
+
+No new matches found. fixtures.csv is already up to date.
+[NbConvertApp] Converting notebook main.ipynb to notebook
+C:\Users\mthui\anaconda3\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[NbConvertApp] Writing 33645 bytes to main.ipynb
+Saved 51,224 rows to data\output\elo_history.csv
+Teams covered: 1082
+Date range: 1893-01-07 to 2026-07-04
+Wrote last_updated.txt: 2026-07-04
+Saved era rankings to data\output\era_rankings.csv
+
+Pre-WW1:
+   1. New Zealand                         1907
+   2. South Africa                        1825
+   3. British & Irish Lions               1746
+   4. Wales                               1613
+   5. British XV                          1542
+   6. Scotland                            1536
+   7. Western Province Town               1534
+   8. Transvaal                           1530
+   9. Cardiff                             1530
+  10. Western Province Country            1523
+
+Interwar:
+   1. South Africa                        2017
+   2. New Zealand                         1953
+   3. British & Irish Lions               1759
+   4. England                             1663
+   5. Australia                           1640
+   6. Transvaal                           1629
+   7. New Zealand Maori                   1586
+   8. Western Province                    1583
+   9. Fiji                                1574
+  10. Junior Springboks                   1563
+
+Post-WW2:
+   1. New Zealand                         2136
+   2. South Africa                        2103
+   3. British & Irish Lions               2040
+   4. France                              1841
+   5. Romania                             1813
+   6. Wales                               1811
+   7. Australia                           1802
+   8. New Zealand Maori                   1783
+   9. England                             1758
+  10. Argentina                           1710
+
+Professional:
+   1. New Zealand                         2301
+   2. Australia                           2134
+   3. South Africa                        2115
+   4. British & Irish Lions               2094
+   5. England                             2033
+   6. France                              2027
+   7. New Zealand Maori                   1888
+   8. Scotland                            1879
+   9. Wales                               1818
+  10. Argentina                           1806
+
+Modern:
+   1. New Zealand                         2494
+   2. South Africa                        2262
+   3. British & Irish Lions               2191
+   4. Australia                           2186
+   5. Ireland                             2167
+   6. England                             2154
+   7. France                              2121
+   8. New Zealand Maori                   2033
+   9. Wales                               2008
+  10. Argentina                           1961
+Saved 50 upsets to data\output\upsets.csv
+      Date            Home_Team             Away_Team  Home_Score  Away_Score                Winner  Winner_Prob  Upset_Score
+ 5/30/2004              England            Barbarians          12          32            Barbarians        0.009        0.491
+ 4/18/1992          New Zealand              World XV          14          28              World XV        0.010        0.490
+11/14/2020          New Zealand             Argentina          15          25             Argentina        0.013        0.487
+10/17/1990 Provence-Cote d'Azur           New Zealand          19          15  Provence-Cote d'Azur        0.015        0.485
+  3/2/2019               Chiefs             Sunwolves          15          30             Sunwolves        0.017        0.483
+ 4/14/2018             Leinster              Benetton          15          17              Benetton        0.018        0.482
+ 5/17/1986         South Africa New Zealand Cavaliers          18          19 New Zealand Cavaliers        0.019        0.481
+  3/2/2024            Crusaders              Waratahs          24          37              Waratahs        0.019        0.481
+ 2/15/2015             Leinster               Dragons          14          16               Dragons        0.020        0.480
+ 9/22/2019                Kings              Glasgow           38          28                 Kings        0.020        0.480
+
+============================================================
+Running fetch_results.py...
+============================================================
+
+============================================================
+Running main.ipynb (in place)...
+============================================================
+
+============================================================
+Running elo_over_time.py...
+============================================================
+
+============================================================
+Running era_comparison.py...
+============================================================
+
+============================================================
+Running upsets.py...
+============================================================
+
+Done. All ELO data and dashboard inputs are up to date.

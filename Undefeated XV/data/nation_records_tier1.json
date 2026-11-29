@@ -1,0 +1,14 @@
+{
+  "source": "Wikipedia national rugby union team infoboxes (Records section), e.g. https://en.wikipedia.org/wiki/Scotland_national_rugby_union_team",
+  "note": "Added after the original per-nation-records research arbitrarily excluded these 8 nations as 'already well covered by global lists' - true for NZ/SA/England/France but not for Scotland, Wales, Ireland, Australia, which don't have the same density of RWC wins/POTY/HOF. Minor unverified uncertainty: Alun Wyn Jones caps reported as 158 by the national-team infobox, though one source snippet mentioned 171 - used the directly-verified infobox figure.",
+  "records": {
+    "New Zealand": {"most_capped": [["Sam Whitelock", 153]], "top_tries": [["Will Jordan", 51]], "top_points": [["Dan Carter", 1598]]},
+    "South Africa": {"most_capped": [["Eben Etzebeth", 141]], "top_tries": [["Bryan Habana", 67]], "top_points": [["Percy Montgomery", 893]]},
+    "England": {"most_capped": [["Ben Youngs", 127]], "top_tries": [["Rory Underwood", 49]], "top_points": [["Owen Farrell", 1237]]},
+    "France": {"most_capped": [["Fabien Pelous", 118]], "top_tries": [["Damian Penaud", 40]], "top_points": [["Thomas Ramos", 563]]},
+    "Ireland": {"most_capped": [["Cian Healy", 137]], "top_tries": [["Brian O'Driscoll", 46]], "top_points": [["Johnny Sexton", 1108]]},
+    "Scotland": {"most_capped": [["Ross Ford", 110]], "top_tries": [["Darcy Graham", 38]], "top_points": [["Chris Paterson", 809]]},
+    "Wales": {"most_capped": [["Alun Wyn Jones", 158]], "top_tries": [["Shane Williams", 58]], "top_points": [["Neil Jenkins", 1049]]},
+    "Australia": {"most_capped": [["James Slipper", 154]], "top_tries": [["David Campese", 64]], "top_points": [["Michael Lynagh", 911]]}
+  }
+}

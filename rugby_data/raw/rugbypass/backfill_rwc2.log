@@ -1,0 +1,6 @@
+[rugby_world_cup] 17 total discovered matches; 14 usable (short id)
+[rugby_world_cup] 13 already fetched (rows on disk), 0 logged zero-stat, 1 previously errored (will retry) -- 1 left to attempt this run
+[rugby_world_cup] [1/1] new-zealand-vs-south-africa g=102348 (2023-10-28) ...
+  253 (player, stat) rows
+
+[rugby_world_cup] Done this run. 1 matches attempted. Total matches accounted for: 14/14. Total stat rows on disk: 3754. Zero-stat: 0. Outstanding errors: 0.

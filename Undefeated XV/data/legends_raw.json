@@ -1,0 +1,3008 @@
+[
+  {
+    "name": "Os du Randt",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 1994,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2009
+      }
+    ],
+    "caps": 80,
+    "source_notes": "World Rugby Hall of Fame official list; RWC 1995 & 2007 winning squads; caps per Wikipedia/World Rugby stats."
+  },
+  {
+    "name": "Jason Leonard",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 1990,
+    "era_end": 2004,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 114,
+    "source_notes": "World Rugby Hall of Fame official list; 2003 RWC winning squad; caps per Wikipedia (most-capped England prop of his era)."
+  },
+  {
+    "name": "Fran Cotton",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 1971,
+    "era_end": 1981,
+    "achievements": [],
+    "caps": 31,
+    "source_notes": "Included for 1970s prop/era balance; British & Irish Lions 1974 & 1977 tourist, no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Graham Price",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 1975,
+    "era_end": 1983,
+    "achievements": [],
+    "caps": 41,
+    "source_notes": "Included for 1970s Wales prop/era balance (part of famous Pontypool front row); no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Gethin Jenkins",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2002,
+    "era_end": 2016,
+    "achievements": [],
+    "caps": 129,
+    "source_notes": "Most-capped prop in rugby history at retirement; no individual World Rugby award on record. Caps per Wikipedia/World Rugby stats."
+  },
+  {
+    "name": "Carl Hayman",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2001,
+    "era_end": 2007,
+    "achievements": [],
+    "caps": 45,
+    "source_notes": "Widely regarded among the best tightheads of his generation; no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Phil Vickery",
+    "nation": "England",
+    "position": "Prop",
+    "era_start": 1998,
+    "era_end": 2009,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      }
+    ],
+    "caps": 73,
+    "source_notes": "2003 RWC winning squad; caps per Wikipedia."
+  },
+  {
+    "name": "Tony Woodcock",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2015
+      }
+    ],
+    "caps": 118,
+    "source_notes": "2011 & 2015 RWC winning squads (per Wikipedia squad lists); caps per Wikipedia."
+  },
+  {
+    "name": "Balie Swart",
+    "nation": "South Africa",
+    "position": "Prop",
+    "era_start": 1993,
+    "era_end": 1996,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      }
+    ],
+    "caps": 23,
+    "source_notes": "1995 RWC winning squad per Wikipedia squad list."
+  },
+  {
+    "name": "Rodrigo Roncero",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 1998,
+    "era_end": 2012,
+    "achievements": [],
+    "caps": 55,
+    "source_notes": "Key scrummager of Argentina's 2007 RWC third-place squad; no individual World Rugby award on record. Wikipedia infobox verified."
+  },
+  {
+    "name": "Adam Jones",
+    "nation": "Wales",
+    "position": "Prop",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [],
+    "caps": 95,
+    "source_notes": "Regarded as one of the best scrummaging tightheads of his era; multiple Lions tours; no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Richard Loe",
+    "nation": "New Zealand",
+    "position": "Prop",
+    "era_start": 1986,
+    "era_end": 1995,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      }
+    ],
+    "caps": 49,
+    "source_notes": "1987 RWC winning squad; caps per Wikipedia."
+  },
+  {
+    "name": "Peter Fatialofa",
+    "nation": "Samoa",
+    "position": "Prop",
+    "era_start": 1988,
+    "era_end": 1996,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2019
+      }
+    ],
+    "caps": 34,
+    "source_notes": "World Rugby Hall of Fame official list; captained Samoa's famous 1991 RWC quarter-final run. Wikipedia infobox verified."
+  },
+  {
+    "name": "Keith Wood",
+    "nation": "Ireland",
+    "position": "Hooker",
+    "era_start": 1994,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2001
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 58,
+    "source_notes": "World Rugby Player of the Year official winners list; World Rugby Hall of Fame official list; caps per Wikipedia."
+  },
+  {
+    "name": "Sean Fitzpatrick",
+    "nation": "New Zealand",
+    "position": "Hooker",
+    "era_start": 1986,
+    "era_end": 1997,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 92,
+    "source_notes": "World Rugby Hall of Fame official list; 1987 RWC winning squad; caps per Wikipedia."
+  },
+  {
+    "name": "John Smit",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 2000,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 111,
+    "source_notes": "World Rugby Hall of Fame official list; captained 2007 RWC winning squad; caps per Wikipedia."
+  },
+  {
+    "name": "Phil Kearns",
+    "nation": "Australia",
+    "position": "Hooker",
+    "era_start": 1989,
+    "era_end": 1999,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1999
+      }
+    ],
+    "caps": 67,
+    "source_notes": "1991 & 1999 RWC winning squads; caps per Wikipedia."
+  },
+  {
+    "name": "Raphael Ibanez",
+    "nation": "France",
+    "position": "Hooker",
+    "era_start": 1996,
+    "era_end": 2007,
+    "achievements": [],
+    "caps": 98,
+    "source_notes": "Long-time France captain and most-capped French hooker at retirement; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Brian Moore",
+    "nation": "England",
+    "position": "Hooker",
+    "era_start": 1987,
+    "era_end": 1995,
+    "achievements": [],
+    "caps": 64,
+    "source_notes": "Included for 1980s-90s England hooker depth; multiple Grand Slams; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Colin Deans",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 1978,
+    "era_end": 1987,
+    "achievements": [],
+    "caps": 52,
+    "source_notes": "Included for 1970s-80s Scotland hooker depth, then Scotland's most-capped forward; no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Peter Wheeler",
+    "nation": "England",
+    "position": "Hooker",
+    "era_start": 1975,
+    "era_end": 1984,
+    "achievements": [],
+    "caps": 41,
+    "source_notes": "Included for 1970s-80s England hooker/era balance; multiple Lions tours; no formal World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Naka Drotske",
+    "nation": "South Africa",
+    "position": "Hooker",
+    "era_start": 1996,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      }
+    ],
+    "caps": 42,
+    "source_notes": "Listed in South Africa's 1995 RWC winning squad per Wikipedia squad list; caps per Wikipedia."
+  },
+  {
+    "name": "Colin Meads",
+    "nation": "New Zealand",
+    "position": "Lock",
+    "era_start": 1957,
+    "era_end": 1971,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 55,
+    "source_notes": "World Rugby Hall of Fame official list; widely regarded as New Zealand's greatest ever forward. Caps per Wikipedia."
+  },
+  {
+    "name": "Willie John McBride",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 1962,
+    "era_end": 1975,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2009
+      }
+    ],
+    "caps": 63,
+    "source_notes": "World Rugby Hall of Fame official list; legendary 1974 unbeaten Lions captain. Caps per Wikipedia."
+  },
+  {
+    "name": "Frik du Preez",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 1960,
+    "era_end": 1971,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2009
+      }
+    ],
+    "caps": 38,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Victor Matfield",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2001,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      }
+    ],
+    "caps": 127,
+    "source_notes": "2007 RWC winning squad; widely regarded greatest lineout lock of his era; caps per Wikipedia."
+  },
+  {
+    "name": "Bakkies Botha",
+    "nation": "South Africa",
+    "position": "Lock",
+    "era_start": 2002,
+    "era_end": 2014,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      }
+    ],
+    "caps": 118,
+    "source_notes": "2007 RWC winning squad per Wikipedia; caps per Wikipedia."
+  },
+  {
+    "name": "John Eales",
+    "nation": "Australia",
+    "position": "Lock",
+    "era_start": 1991,
+    "era_end": 2001,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1999
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2007
+      }
+    ],
+    "caps": 86,
+    "source_notes": "World Rugby Hall of Fame official list; captained the 1999 RWC winning squad and was in 1991 winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Martin Johnson",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 1993,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      }
+    ],
+    "caps": 84,
+    "source_notes": "Captained England's 2003 RWC winning squad; also captained victorious 1997 & 2001 Lions/near tours. Caps per Wikipedia."
+  },
+  {
+    "name": "Fabien Pelous",
+    "nation": "France",
+    "position": "Lock",
+    "era_start": 1995,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2017
+      }
+    ],
+    "caps": 118,
+    "source_notes": "World Rugby Hall of Fame official list; most-capped French forward of his era. Caps per Wikipedia."
+  },
+  {
+    "name": "Paul O'Connell",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [],
+    "caps": 108,
+    "source_notes": "Long-time Ireland and Lions captain, widely regarded among era's best locks; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Bill Beaumont",
+    "nation": "England",
+    "position": "Lock",
+    "era_start": 1975,
+    "era_end": 1982,
+    "achievements": [],
+    "caps": 34,
+    "source_notes": "Captained England's 1980 Grand Slam and 1980 Lions tour; no formal World Rugby award on record (later became World Rugby chairman post-playing). Caps per Wikipedia."
+  },
+  {
+    "name": "Ian Jones",
+    "nation": "New Zealand",
+    "position": "Lock",
+    "era_start": 1990,
+    "era_end": 1999,
+    "achievements": [],
+    "caps": 79,
+    "source_notes": "Included for 1990s All Blacks lock depth ('the Kamo Kid'); no individual World Rugby award on record. Caps per Wikipedia, not independently re-fetched this pass."
+  },
+  {
+    "name": "Michael Jones",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 1987,
+    "era_end": 1998,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 55,
+    "source_notes": "World Rugby Hall of Fame official list; 1987 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Richie McCaw",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 2001,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2006
+      },
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2009
+      },
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2010
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2015
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2019
+      }
+    ],
+    "caps": 148,
+    "source_notes": "World Rugby Player of the Year official winners list (3x); World Rugby Hall of Fame official list; captained both 2011 & 2015 RWC winning squads. Caps per Wikipedia."
+  },
+  {
+    "name": "Jean-Pierre Rives",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 1975,
+    "era_end": 1984,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 59,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Fergus Slattery",
+    "nation": "Ireland",
+    "position": "Back row",
+    "era_start": 1970,
+    "era_end": 1984,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 61,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Mervyn Davies",
+    "nation": "Wales",
+    "position": "Back row",
+    "era_start": 1969,
+    "era_end": 1976,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 38,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Ian Kirkpatrick",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 1967,
+    "era_end": 1977,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 39,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Graham Mourie",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 1976,
+    "era_end": 1982,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 21,
+    "source_notes": "World Rugby Hall of Fame official list; famed All Blacks captain. Caps per Wikipedia."
+  },
+  {
+    "name": "Zinzan Brooke",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 1987,
+    "era_end": 1997,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      }
+    ],
+    "caps": 58,
+    "source_notes": "1987 RWC winning squad; scored a then-world-record 17 test tries for a forward. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Lawrence Dallaglio",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 1995,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2016
+      }
+    ],
+    "caps": 85,
+    "source_notes": "World Rugby Hall of Fame official list; 2003 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Richard Hill",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 1997,
+    "era_end": 2004,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2025
+      }
+    ],
+    "caps": 71,
+    "source_notes": "World Rugby Hall of Fame official list; 2003 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Neil Back",
+    "nation": "England",
+    "position": "Back row",
+    "era_start": 1994,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      }
+    ],
+    "caps": 66,
+    "source_notes": "2003 RWC winning squad; caps per Wikipedia."
+  },
+  {
+    "name": "Josh Kronfeld",
+    "nation": "New Zealand",
+    "position": "Back row",
+    "era_start": 1995,
+    "era_end": 2000,
+    "achievements": [],
+    "caps": 54,
+    "source_notes": "Dominant openside flanker of the mid-late 1990s; no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Schalk Burger",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2004
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      }
+    ],
+    "caps": 86,
+    "source_notes": "World Rugby Player of the Year official winners list; 2007 RWC winning squad. Career confirmed via Wikipedia to have ended in 2015 (bronze final), before the 2018+ cutoff."
+  },
+  {
+    "name": "Thierry Dusautoir",
+    "nation": "France",
+    "position": "Back row",
+    "era_start": 2006,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2011
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2023
+      }
+    ],
+    "caps": 80,
+    "source_notes": "World Rugby Player of the Year official winners list; World Rugby Hall of Fame official list. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "George Smith",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 2000,
+    "era_end": 2013,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2023
+      }
+    ],
+    "caps": 111,
+    "source_notes": "World Rugby Hall of Fame official list. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Gary Teichmann",
+    "nation": "South Africa",
+    "position": "Back row",
+    "era_start": 1995,
+    "era_end": 1999,
+    "achievements": [],
+    "caps": 42,
+    "source_notes": "Springbok captain 1996-99, one of the era's most respected No.8s; no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Mamuka Gorgodze",
+    "nation": "Georgia",
+    "position": "Back row",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [],
+    "caps": 75,
+    "source_notes": "Georgia's talismanic loose forward/lock across four World Cups; no individual World Rugby award on record. Wikipedia infobox verified this session; era_end set to first (2017) retirement, before his brief 2019 comeback."
+  },
+  {
+    "name": "Viliami Ofahengaue",
+    "nation": "Australia",
+    "position": "Back row",
+    "era_start": 1990,
+    "era_end": 1998,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      }
+    ],
+    "caps": 41,
+    "source_notes": "1991 RWC winning squad; Tongan-born Wallaby loose forward. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Diego Ormaechea",
+    "nation": "Uruguay",
+    "position": "Back row",
+    "era_start": 1979,
+    "era_end": 1999,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2019
+      }
+    ],
+    "caps": 43,
+    "source_notes": "World Rugby Hall of Fame official list; captained Uruguay at the 1999 RWC aged 40. Caps per Wikipedia."
+  },
+  {
+    "name": "Sinali Latu",
+    "nation": "Japan",
+    "position": "Back row",
+    "era_start": 1987,
+    "era_end": 1995,
+    "achievements": [],
+    "caps": 32,
+    "source_notes": "Tongan-born No.8, played three Rugby World Cups for Japan (1987, 1991, 1995); also 2 caps for Tonga in 1984. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Gareth Edwards",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 1967,
+    "era_end": 1978,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2007
+      }
+    ],
+    "caps": 53,
+    "source_notes": "World Rugby Hall of Fame official list; widely rated the greatest scrum-half in history. Caps per Wikipedia."
+  },
+  {
+    "name": "Agustin Pichot",
+    "nation": "Argentina",
+    "position": "Scrum-half",
+    "era_start": 1995,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 71,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Joost van der Westhuizen",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 1993,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 89,
+    "source_notes": "World Rugby Hall of Fame official list; 1995 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Fabien Galthie",
+    "nation": "France",
+    "position": "Scrum-half",
+    "era_start": 1991,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2002
+      }
+    ],
+    "caps": 64,
+    "source_notes": "World Rugby Player of the Year official winners list. Caps per Wikipedia."
+  },
+  {
+    "name": "George Gregan",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 1994,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1999
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2013
+      }
+    ],
+    "caps": 139,
+    "source_notes": "World Rugby Hall of Fame official list; 1999 RWC winning squad; most-capped scrum-half in history at retirement. Caps per Wikipedia."
+  },
+  {
+    "name": "Justin Marshall",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 1995,
+    "era_end": 2005,
+    "achievements": [],
+    "caps": 81,
+    "source_notes": "One of the most dominant scrum-halves of the professional era's first decade; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Nick Farr-Jones",
+    "nation": "Australia",
+    "position": "Scrum-half",
+    "era_start": 1984,
+    "era_end": 1993,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      }
+    ],
+    "caps": 63,
+    "source_notes": "Captained 1991 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Sid Going",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 1967,
+    "era_end": 1977,
+    "achievements": [],
+    "caps": 29,
+    "source_notes": "Rated New Zealand's greatest running halfback of his generation; no individual World Rugby award on record (predates World Rugby POTY/HOF era). Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Robert Jones",
+    "nation": "Wales",
+    "position": "Scrum-half",
+    "era_start": 1986,
+    "era_end": 1995,
+    "achievements": [],
+    "caps": 54,
+    "source_notes": "Held Wales scrum-half caps record for years; three Lions tours; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Fourie du Preez",
+    "nation": "South Africa",
+    "position": "Scrum-half",
+    "era_start": 2004,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      }
+    ],
+    "caps": 76,
+    "source_notes": "2007 RWC winning squad; widely regarded the best scrum-half of his era. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "David Kirk",
+    "nation": "New Zealand",
+    "position": "Scrum-half",
+    "era_start": 1983,
+    "era_end": 1987,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      }
+    ],
+    "caps": 17,
+    "source_notes": "Captained the 1987 inaugural RWC winning squad. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Jonny Wilkinson",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 1998,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2003
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 91,
+    "source_notes": "World Rugby Player of the Year official winners list; World Rugby Hall of Fame official list; kicked the winning drop goal in the 2003 RWC final. Caps per Wikipedia."
+  },
+  {
+    "name": "Dan Carter",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2005
+      },
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2012
+      },
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2015
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2015
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2023
+      }
+    ],
+    "caps": 112,
+    "source_notes": "World Rugby Player of the Year official winners list (3x); World Rugby Hall of Fame official list; both 2011 & 2015 RWC winning squads. Caps per Wikipedia."
+  },
+  {
+    "name": "Barry John",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 1966,
+    "era_end": 1972,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 25,
+    "source_notes": "World Rugby Hall of Fame official list; nicknamed 'The King'. Caps per Wikipedia."
+  },
+  {
+    "name": "Phil Bennett",
+    "nation": "Wales",
+    "position": "Fly-half",
+    "era_start": 1969,
+    "era_end": 1978,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 29,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Hugo Porta",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 1971,
+    "era_end": 1990,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2008
+      }
+    ],
+    "caps": 58,
+    "source_notes": "World Rugby Hall of Fame official list; regarded as Argentina's greatest ever player. Caps per Wikipedia (Argentina cap counts from this era vary by source)."
+  },
+  {
+    "name": "Naas Botha",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 1980,
+    "era_end": 1992,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 28,
+    "source_notes": "World Rugby Hall of Fame official list; caps limited by South Africa's sporting isolation during apartheid era. Caps per Wikipedia."
+  },
+  {
+    "name": "Michael Lynagh",
+    "nation": "Australia",
+    "position": "Fly-half",
+    "era_start": 1984,
+    "era_end": 1995,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 72,
+    "source_notes": "World Rugby Hall of Fame official list; 1991 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Grant Fox",
+    "nation": "New Zealand",
+    "position": "Fly-half",
+    "era_start": 1985,
+    "era_end": 1993,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 46,
+    "source_notes": "World Rugby Hall of Fame official list; 1987 RWC winning squad, top points scorer of that tournament. Caps per Wikipedia."
+  },
+  {
+    "name": "Joel Stransky",
+    "nation": "South Africa",
+    "position": "Fly-half",
+    "era_start": 1993,
+    "era_end": 1996,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      }
+    ],
+    "caps": 22,
+    "source_notes": "Kicked the winning drop goal in the 1995 RWC final. Caps per Wikipedia."
+  },
+  {
+    "name": "Rob Andrew",
+    "nation": "England",
+    "position": "Fly-half",
+    "era_start": 1985,
+    "era_end": 1997,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2017
+      }
+    ],
+    "caps": 71,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Juan Martin Hernandez",
+    "nation": "Argentina",
+    "position": "Fly-half",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2023
+      }
+    ],
+    "caps": 65,
+    "source_notes": "World Rugby Hall of Fame official list ('El Mago'); versatile fly-half/fullback, key to Argentina's 2007 RWC third place. Caps approx per Wikipedia."
+  },
+  {
+    "name": "Diego Dominguez",
+    "nation": "Italy",
+    "position": "Fly-half",
+    "era_start": 1989,
+    "era_end": 2003,
+    "achievements": [],
+    "caps": 76,
+    "source_notes": "Italy's all-time leading points scorer; no individual World Rugby award on record. Caps per Wikipedia (also played 4 early caps for Argentina before switching to Italy)."
+  },
+  {
+    "name": "Ronan O'Gara",
+    "nation": "Ireland",
+    "position": "Fly-half",
+    "era_start": 2000,
+    "era_end": 2013,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2018
+      }
+    ],
+    "caps": 128,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Waisale Serevi",
+    "nation": "Fiji",
+    "position": "Fly-half",
+    "era_start": 1989,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2013
+      }
+    ],
+    "caps": 39,
+    "source_notes": "World Rugby Hall of Fame official list; primarily a sevens legend (2x Rugby World Cup Sevens winner) who also played XVs fly-half/scrum-half for Fiji. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Elisi Vunipola",
+    "nation": "Tonga",
+    "position": "Fly-half",
+    "era_start": 1990,
+    "era_end": 2005,
+    "achievements": [],
+    "caps": 41,
+    "source_notes": "Long-serving Tonga fly-half across multiple World Cups; no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Philippe Sella",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 1982,
+    "era_end": 1995,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2008
+      }
+    ],
+    "caps": 111,
+    "source_notes": "World Rugby Hall of Fame official list; first player to reach 100 test caps. Caps per Wikipedia."
+  },
+  {
+    "name": "Mike Gibson",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 1964,
+    "era_end": 1979,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 69,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Jo Maso",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 1966,
+    "era_end": 1973,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 25,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Andre Boniface",
+    "nation": "France",
+    "position": "Centre",
+    "era_start": 1954,
+    "era_end": 1966,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 48,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Danie Gerber",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 1980,
+    "era_end": 1992,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 24,
+    "source_notes": "World Rugby Hall of Fame official list; caps limited by South Africa's sporting isolation during apartheid era. Caps per Wikipedia."
+  },
+  {
+    "name": "Tim Horan",
+    "nation": "Australia",
+    "position": "Centre",
+    "era_start": 1989,
+    "era_end": 2000,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1999
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 80,
+    "source_notes": "World Rugby Hall of Fame official list; 1991 & 1999 RWC winning squads. Caps per Wikipedia."
+  },
+  {
+    "name": "Jeremy Guscott",
+    "nation": "England",
+    "position": "Centre",
+    "era_start": 1989,
+    "era_end": 1999,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2016
+      }
+    ],
+    "caps": 65,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Brian O'Driscoll",
+    "nation": "Ireland",
+    "position": "Centre",
+    "era_start": 1999,
+    "era_end": 2014,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2016
+      }
+    ],
+    "caps": 133,
+    "source_notes": "World Rugby Hall of Fame official list; most-capped Ireland player and record Six Nations try-scorer at retirement. Caps per Wikipedia."
+  },
+  {
+    "name": "Frank Bunce",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 1992,
+    "era_end": 1997,
+    "achievements": [],
+    "caps": 55,
+    "source_notes": "Dominant All Blacks centre of the mid-90s (also 4 earlier caps for Western Samoa in 1991); no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Jean de Villiers",
+    "nation": "South Africa",
+    "position": "Centre",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [],
+    "caps": 109,
+    "source_notes": "Long-time Springbok captain and centre; no individual World Rugby award on record. Caps per Wikipedia."
+  },
+  {
+    "name": "Ma'a Nonu",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2003,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2015
+      }
+    ],
+    "caps": 103,
+    "source_notes": "2011 & 2015 RWC winning squads. Caps per Wikipedia (test career to 2015, before a later brief return)."
+  },
+  {
+    "name": "Conrad Smith",
+    "nation": "New Zealand",
+    "position": "Centre",
+    "era_start": 2004,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2015
+      }
+    ],
+    "caps": 94,
+    "source_notes": "2011 & 2015 RWC winning squads. Caps per Wikipedia."
+  },
+  {
+    "name": "Scott Gibbs",
+    "nation": "Wales",
+    "position": "Centre",
+    "era_start": 1991,
+    "era_end": 2001,
+    "achievements": [],
+    "caps": 53,
+    "source_notes": "Lions 1997 Player of the Series; no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Felipe Contepomi",
+    "nation": "Argentina",
+    "position": "Centre",
+    "era_start": 1998,
+    "era_end": 2013,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2017
+      }
+    ],
+    "caps": 87,
+    "source_notes": "World Rugby Hall of Fame official list; Argentina's all-time leading test point scorer. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Jonah Lomu",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 1994,
+    "era_end": 2002,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 63,
+    "source_notes": "World Rugby Hall of Fame official list; two-time RWC final top try-scorer (1995, 1999). Caps per Wikipedia."
+  },
+  {
+    "name": "David Campese",
+    "nation": "Australia",
+    "position": "Winger",
+    "era_start": 1982,
+    "era_end": 1996,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1991
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2013
+      }
+    ],
+    "caps": 101,
+    "source_notes": "World Rugby Hall of Fame official list; 1991 RWC winning squad, Player of the Tournament. Caps per Wikipedia."
+  },
+  {
+    "name": "Brian Lima",
+    "nation": "Samoa",
+    "position": "Winger",
+    "era_start": 1991,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 65,
+    "source_notes": "World Rugby Hall of Fame official list; played in five Rugby World Cups for Samoa. Caps per Wikipedia."
+  },
+  {
+    "name": "Bryan Williams",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 1970,
+    "era_end": 1978,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2018
+      }
+    ],
+    "caps": 38,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "John Kirwan",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 1984,
+    "era_end": 1994,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1987
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 63,
+    "source_notes": "World Rugby Hall of Fame official list; 1987 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Ieuan Evans",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 1987,
+    "era_end": 1998,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 72,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Gerald Davies",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 1966,
+    "era_end": 1978,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 46,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Shane Williams",
+    "nation": "Wales",
+    "position": "Winger",
+    "era_start": 2000,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2008
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2016
+      }
+    ],
+    "caps": 87,
+    "source_notes": "World Rugby Player of the Year official winners list; World Rugby Hall of Fame official list; Wales's all-time leading try-scorer. Caps per Wikipedia."
+  },
+  {
+    "name": "Daisuke Ohata",
+    "nation": "Japan",
+    "position": "Winger",
+    "era_start": 1996,
+    "era_end": 2006,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2016
+      }
+    ],
+    "caps": 58,
+    "source_notes": "World Rugby Hall of Fame official list; held the world record for test tries (69). Caps per Wikipedia."
+  },
+  {
+    "name": "Chester Williams",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 1993,
+    "era_end": 2000,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      }
+    ],
+    "caps": 27,
+    "source_notes": "1995 RWC winning squad, top try-scorer of that tournament. Caps per Wikipedia."
+  },
+  {
+    "name": "Bryan Habana",
+    "nation": "South Africa",
+    "position": "Winger",
+    "era_start": 2004,
+    "era_end": 2016,
+    "achievements": [
+      {
+        "award": "World Rugby Player of the Year",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2023
+      }
+    ],
+    "caps": 124,
+    "source_notes": "World Rugby Player of the Year official winners list; World Rugby Hall of Fame official list; 2007 RWC winning squad, joint top try-scorer of that tournament. Caps per Wikipedia."
+  },
+  {
+    "name": "Rory Underwood",
+    "nation": "England",
+    "position": "Winger",
+    "era_start": 1984,
+    "era_end": 1996,
+    "achievements": [],
+    "caps": 85,
+    "source_notes": "England's all-time leading try-scorer (49) at retirement; no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Va'aiga Tuigamala",
+    "nation": "New Zealand",
+    "position": "Winger",
+    "era_start": 1989,
+    "era_end": 1993,
+    "achievements": [],
+    "caps": 19,
+    "source_notes": "Powerful All Blacks wing/centre before switching codes and later playing for Samoa (1996-2001, 23 further caps); no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Rupeni Caucaunibuca",
+    "nation": "Fiji",
+    "position": "Winger",
+    "era_start": 2003,
+    "era_end": 2010,
+    "achievements": [],
+    "caps": 8,
+    "source_notes": "Iconic explosive winger of the 2003 RWC despite a very short test career (discipline/availability issues limited caps); no individual World Rugby award on record. Wikipedia infobox verified this session; included for Fiji representation, caps are genuinely low."
+  },
+  {
+    "name": "Serge Blanco",
+    "nation": "France",
+    "position": "Fullback",
+    "era_start": 1980,
+    "era_end": 1991,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2011
+      }
+    ],
+    "caps": 93,
+    "source_notes": "World Rugby Hall of Fame official list; France's most-capped player at retirement. Caps per Wikipedia."
+  },
+  {
+    "name": "J.P.R. Williams",
+    "nation": "Wales",
+    "position": "Fullback",
+    "era_start": 1969,
+    "era_end": 1981,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2014
+      }
+    ],
+    "caps": 55,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Andy Irvine",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 1972,
+    "era_end": 1982,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 51,
+    "source_notes": "World Rugby Hall of Fame official list. Caps per Wikipedia."
+  },
+  {
+    "name": "Tom Kiernan",
+    "nation": "Ireland",
+    "position": "Fullback",
+    "era_start": 1960,
+    "era_end": 1973,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2015
+      }
+    ],
+    "caps": 54,
+    "source_notes": "World Rugby Hall of Fame official list; captained 1968 Lions. Caps per Wikipedia."
+  },
+  {
+    "name": "Gavin Hastings",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 1986,
+    "era_end": 1995,
+    "achievements": [
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2013
+      }
+    ],
+    "caps": 61,
+    "source_notes": "World Rugby Hall of Fame official list; Scotland's all-time leading points scorer at retirement. Caps per Wikipedia."
+  },
+  {
+    "name": "Christian Cullen",
+    "nation": "New Zealand",
+    "position": "Fullback",
+    "era_start": 1996,
+    "era_end": 2003,
+    "achievements": [],
+    "caps": 60,
+    "source_notes": "One of the most prolific try-scoring fullbacks in history (46 test tries); no individual World Rugby award on record. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Percy Montgomery",
+    "nation": "South Africa",
+    "position": "Fullback",
+    "era_start": 1997,
+    "era_end": 2008,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2007
+      }
+    ],
+    "caps": 102,
+    "source_notes": "2007 RWC winning squad; held South African records for caps and points at retirement. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Andre Joubert",
+    "nation": "South Africa",
+    "position": "Fullback",
+    "era_start": 1989,
+    "era_end": 1997,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1995
+      }
+    ],
+    "caps": 34,
+    "source_notes": "1995 RWC winning squad, nicknamed 'the Rolls-Royce of fullbacks'. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Matthew Burke",
+    "nation": "Australia",
+    "position": "Fullback",
+    "era_start": 1993,
+    "era_end": 2004,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 1999
+      },
+      {
+        "award": "World Rugby Hall of Fame inductee",
+        "year": 2025
+      }
+    ],
+    "caps": 81,
+    "source_notes": "World Rugby Hall of Fame official list; 1999 RWC winning squad. Caps per Wikipedia."
+  },
+  {
+    "name": "Mils Muliaina",
+    "nation": "New Zealand",
+    "position": "Fullback",
+    "era_start": 2003,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup winner",
+        "year": 2011
+      }
+    ],
+    "caps": 100,
+    "source_notes": "2011 RWC winning squad; second All Black to reach 100 caps. Wikipedia infobox verified this session."
+  },
+  {
+    "name": "Akvsenti Giorgadze",
+    "nation": "Georgia",
+    "position": "Hooker",
+    "era_start": 1999,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 62,
+    "source_notes": "2003/2007/2011 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (62 at 2011 tournament)."
+  },
+  {
+    "name": "Goderdzi Shvelidze",
+    "nation": "Georgia",
+    "position": "Prop",
+    "era_start": 2000,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 61,
+    "source_notes": "2003/2007/2011 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (61 at 2011 tournament)."
+  },
+  {
+    "name": "Davit Zirakashvili",
+    "nation": "Georgia",
+    "position": "Prop",
+    "era_start": 2005,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 50,
+    "source_notes": "2007/2011/2015 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (50 at 2015 tournament)."
+  },
+  {
+    "name": "Ilia Zedginidze",
+    "nation": "Georgia",
+    "position": "Lock",
+    "era_start": 2002,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 63,
+    "source_notes": "2003/2007/2011 Rugby World Cup Georgia squads, Wikipedia (captained the 2007 squad); caps per Wikipedia squad list table (63 at 2011 tournament). Listed at No.8 in 2003 squad table, lock in 2007/2011."
+  },
+  {
+    "name": "Levan Datunashvili",
+    "nation": "Georgia",
+    "position": "Lock",
+    "era_start": 2004,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 71,
+    "source_notes": "2007/2011/2015 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (71 at 2015 tournament)."
+  },
+  {
+    "name": "Giorgi Chkhaidze",
+    "nation": "Georgia",
+    "position": "Lock",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 85,
+    "source_notes": "2003/2007/2011/2015 Rugby World Cup Georgia squads, Wikipedia (four World Cups). Listed at No.8 (2003) and flanker (2007, 2011) before settling at lock (2015, 85 caps); caps per Wikipedia squad list table."
+  },
+  {
+    "name": "Davit Kubriashvili",
+    "nation": "Georgia",
+    "position": "Prop",
+    "era_start": 2009,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 40,
+    "source_notes": "2011/2015 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (40 at 2015 tournament)."
+  },
+  {
+    "name": "Jaba Bregvadze",
+    "nation": "Georgia",
+    "position": "Hooker",
+    "era_start": 2009,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 29,
+    "source_notes": "2011/2015 Rugby World Cup Georgia squads, Wikipedia; caps per Wikipedia squad list table (29 at 2015 tournament)."
+  },
+  {
+    "name": "Aleki Lutui",
+    "nation": "Tonga",
+    "position": "Hooker",
+    "era_start": 2004,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 36,
+    "source_notes": "2007/2011/2015 Rugby World Cup Tonga squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (36 at 2015 tournament)."
+  },
+  {
+    "name": "Kisi Pulu",
+    "nation": "Tonga",
+    "position": "Prop",
+    "era_start": 2002,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 23,
+    "source_notes": "2003/2007/2011 Rugby World Cup Tonga squads, Wikipedia; caps per Wikipedia squad list table (23 at 2011 tournament)."
+  },
+  {
+    "name": "Soane Tonga'uiha",
+    "nation": "Tonga",
+    "position": "Prop",
+    "era_start": 2007,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 15,
+    "source_notes": "2007/2015 Rugby World Cup Tonga squads, Wikipedia; caps per Wikipedia squad list table (15 at 2015 tournament); long-time Northampton Saints prop."
+  },
+  {
+    "name": "Inoke Afeaki",
+    "nation": "Tonga",
+    "position": "Lock",
+    "era_start": 2001,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 20,
+    "source_notes": "2003/2007 Rugby World Cup Tonga squads, Wikipedia (captained the 2003 squad); caps per Wikipedia squad list table (20 at 2007 tournament); also a longtime Hurricanes Super Rugby captain."
+  },
+  {
+    "name": "Benhur Kivalu",
+    "nation": "Tonga",
+    "position": "Lock",
+    "era_start": 1999,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 30,
+    "source_notes": "2003 Rugby World Cup Tonga squad, Wikipedia; caps per Wikipedia squad list table (30 caps by 2003, indicating a substantial prior career)."
+  },
+  {
+    "name": "Viliami Vaki",
+    "nation": "Tonga",
+    "position": "Back row",
+    "era_start": 2001,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 25,
+    "source_notes": "2003/2007 Rugby World Cup Tonga squads, Wikipedia; caps per Wikipedia squad list table (25 at 2007 tournament). Listed as lock in 2003, flanker in 2007."
+  },
+  {
+    "name": "Vunga Lilo",
+    "nation": "Tonga",
+    "position": "Fullback",
+    "era_start": 2006,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 38,
+    "source_notes": "2007/2011/2015 Rugby World Cup Tonga squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (38 at 2015 tournament)."
+  },
+  {
+    "name": "Nili Latu",
+    "nation": "Tonga",
+    "position": "Back row",
+    "era_start": 2005,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 40,
+    "source_notes": "2007/2015 Rugby World Cup Tonga squads, Wikipedia (captained the 2007 squad); caps per Wikipedia squad list table (40 at 2015 tournament)."
+  },
+  {
+    "name": "Sunia Koto",
+    "nation": "Fiji",
+    "position": "Hooker",
+    "era_start": 2005,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 43,
+    "source_notes": "2007/2011/2015 Rugby World Cup Fiji squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (43 at 2015 tournament)."
+  },
+  {
+    "name": "Joeli Veitayaki",
+    "nation": "Fiji",
+    "position": "Prop",
+    "era_start": 1997,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 45,
+    "source_notes": "2003 Rugby World Cup Fiji squad, Wikipedia; caps per Wikipedia squad list table (45 caps by 2003, indicating a long prior career)."
+  },
+  {
+    "name": "Campese Ma'afu",
+    "nation": "Fiji",
+    "position": "Prop",
+    "era_start": 2009,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 35,
+    "source_notes": "2011/2015 Rugby World Cup Fiji squads, Wikipedia; caps per Wikipedia squad list table (35 at 2015 tournament)."
+  },
+  {
+    "name": "Ifereimi Rawaqa",
+    "nation": "Fiji",
+    "position": "Lock",
+    "era_start": 2002,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 34,
+    "source_notes": "2003/2007 Rugby World Cup Fiji squads, Wikipedia; caps per Wikipedia squad list table (34 at 2007 tournament)."
+  },
+  {
+    "name": "Leone Nakarawa",
+    "nation": "Fiji",
+    "position": "Lock",
+    "era_start": 2010,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 31,
+    "source_notes": "2011/2015 Rugby World Cup Fiji squads, Wikipedia; caps per Wikipedia squad list table (31 at 2015 tournament)."
+  },
+  {
+    "name": "Wame Lewaravu",
+    "nation": "Fiji",
+    "position": "Lock",
+    "era_start": 2007,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 13,
+    "source_notes": "2007/2011 Rugby World Cup Fiji squads, Wikipedia; caps per Wikipedia squad list table (13 at 2011 tournament)."
+  },
+  {
+    "name": "Akapusi Qera",
+    "nation": "Fiji",
+    "position": "Back row",
+    "era_start": 2005,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 47,
+    "source_notes": "2007/2011/2015 Rugby World Cup Fiji squads, Wikipedia (captained the 2015 squad); caps per Wikipedia squad list table (47 at 2015 tournament)."
+  },
+  {
+    "name": "Netani Talei",
+    "nation": "Fiji",
+    "position": "Back row",
+    "era_start": 2006,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 30,
+    "source_notes": "2007/2011/2015 Rugby World Cup Fiji squads, Wikipedia (three World Cups, flanker/No.8); caps per Wikipedia squad list table (30 at 2015 tournament)."
+  },
+  {
+    "name": "Census Johnston",
+    "nation": "Samoa",
+    "position": "Prop",
+    "era_start": 2005,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 48,
+    "source_notes": "2007/2011/2015 Rugby World Cup Samoa squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (48 at 2015 tournament)."
+  },
+  {
+    "name": "Mahonri Schwalger",
+    "nation": "Samoa",
+    "position": "Hooker",
+    "era_start": 2002,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 36,
+    "source_notes": "2003/2007/2011 Rugby World Cup Samoa squads, Wikipedia (captained the 2011 squad); caps per Wikipedia squad list table (36 at 2011 tournament)."
+  },
+  {
+    "name": "Kane Thompson",
+    "nation": "Samoa",
+    "position": "Lock",
+    "era_start": 2006,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 31,
+    "source_notes": "2007/2011/2015 Rugby World Cup Samoa squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (31 at 2015 tournament)."
+  },
+  {
+    "name": "Joe Tekori",
+    "nation": "Samoa",
+    "position": "Lock",
+    "era_start": 2007,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 32,
+    "source_notes": "2007/2011/2015 Rugby World Cup Samoa squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (32 at 2015 tournament)."
+  },
+  {
+    "name": "Ofisa Treviranus",
+    "nation": "Samoa",
+    "position": "Back row",
+    "era_start": 2009,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 32,
+    "source_notes": "2011/2015 Rugby World Cup Samoa squads, Wikipedia (captained the 2015 squad); caps per Wikipedia squad list table (32 at 2015 tournament)."
+  },
+  {
+    "name": "Tom Smith",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 1998,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 46,
+    "source_notes": "1999/2003 Rugby World Cup Scotland squads, Wikipedia; caps per Wikipedia squad list table (46 at 2003 tournament); British & Irish Lions Test starter in 1997 and 2001."
+  },
+  {
+    "name": "Allan Jacobsen",
+    "nation": "Scotland",
+    "position": "Prop",
+    "era_start": 2003,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 56,
+    "source_notes": "2003/2011 Rugby World Cup Scotland squads, Wikipedia; caps per Wikipedia squad list table (56 at 2011 tournament)."
+  },
+  {
+    "name": "Stuart Grimes",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 1997,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 51,
+    "source_notes": "1999/2003 Rugby World Cup Scotland squads, Wikipedia; caps per Wikipedia squad list table (51 at 2003 tournament)."
+  },
+  {
+    "name": "Nathan Hines",
+    "nation": "Scotland",
+    "position": "Lock",
+    "era_start": 2001,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 73,
+    "source_notes": "2003/2011 Rugby World Cup Scotland squads, Wikipedia; caps per Wikipedia squad list table (73 at 2011 tournament)."
+  },
+  {
+    "name": "Gordon Bulloch",
+    "nation": "Scotland",
+    "position": "Hooker",
+    "era_start": 1997,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 55,
+    "source_notes": "1999/2003 Rugby World Cup Scotland squads, Wikipedia; caps per Wikipedia squad list table (55 at 2003 tournament)."
+  },
+  {
+    "name": "Chris Paterson",
+    "nation": "Scotland",
+    "position": "Fullback",
+    "era_start": 1999,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 105,
+    "source_notes": "1999/2003/2011 Rugby World Cup Scotland squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (105 at 2011 tournament); Scotland's all-time leading cap-winner and points scorer at retirement."
+  },
+  {
+    "name": "Bryan Redpath",
+    "nation": "Scotland",
+    "position": "Scrum-half",
+    "era_start": 1995,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 55,
+    "source_notes": "1999/2003 Rugby World Cup Scotland squads, Wikipedia (captained the 2003 squad); caps per Wikipedia squad list table (55 at 2003 tournament)."
+  },
+  {
+    "name": "Martin Castrogiovanni",
+    "nation": "Italy",
+    "position": "Prop",
+    "era_start": 2001,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 113,
+    "source_notes": "2003/2007/2011/2015 Rugby World Cup Italy squads, Wikipedia (four World Cups); caps per Wikipedia squad list table (113 at 2015 tournament)."
+  },
+  {
+    "name": "Leonardo Ghiraldini",
+    "nation": "Italy",
+    "position": "Hooker",
+    "era_start": 2006,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 78,
+    "source_notes": "2007/2011/2015 Rugby World Cup Italy squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (78 at 2015 tournament)."
+  },
+  {
+    "name": "Marco Bortolami",
+    "nation": "Italy",
+    "position": "Lock",
+    "era_start": 2000,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 85,
+    "source_notes": "2003/2007/2011 Rugby World Cup Italy squads, Wikipedia (captained the 2007 squad); caps per Wikipedia squad list table (85 at 2011 tournament)."
+  },
+  {
+    "name": "Sergio Parisse",
+    "nation": "Italy",
+    "position": "Back row",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 113,
+    "source_notes": "2003/2007/2011/2015 Rugby World Cup Italy squads, Wikipedia (four World Cups; captained the 2011 and 2015 squads); caps per Wikipedia squad list table (113 at 2015 tournament); widely regarded Italy's greatest ever forward."
+  },
+  {
+    "name": "Alessandro Troncon",
+    "nation": "Italy",
+    "position": "Scrum-half",
+    "era_start": 1992,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 97,
+    "source_notes": "2003/2007 Rugby World Cup Italy squads, Wikipedia (captained the 2003 squad); caps per Wikipedia squad list table (97 at 2007 tournament)."
+  },
+  {
+    "name": "Andrea Masi",
+    "nation": "Italy",
+    "position": "Fullback",
+    "era_start": 2002,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 94,
+    "source_notes": "2003/2007/2011/2015 Rugby World Cup Italy squads, Wikipedia (four World Cups, versatile centre/fullback); caps per Wikipedia squad list table (94 at 2015 tournament)."
+  },
+  {
+    "name": "Mario Ledesma",
+    "nation": "Argentina",
+    "position": "Hooker",
+    "era_start": 1997,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 78,
+    "source_notes": "2003/2007/2011 Rugby World Cup Argentina squads, Wikipedia (three World Cups); caps per Wikipedia squad list table (78 at 2011 tournament)."
+  },
+  {
+    "name": "Ignacio Fernandez Lobbe",
+    "nation": "Argentina",
+    "position": "Lock",
+    "era_start": 1997,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 57,
+    "source_notes": "2003/2007 Rugby World Cup Argentina squads, Wikipedia; caps per Wikipedia squad list table (57 at 2007 tournament)."
+  },
+  {
+    "name": "Omar Hasan",
+    "nation": "Argentina",
+    "position": "Prop",
+    "era_start": 1997,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 58,
+    "source_notes": "2003/2007 Rugby World Cup Argentina squads, Wikipedia; caps per Wikipedia squad list table (58 at 2007 tournament)."
+  },
+  {
+    "name": "John Hayes",
+    "nation": "Ireland",
+    "position": "Prop",
+    "era_start": 1998,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 74,
+    "source_notes": "2003/2007 Rugby World Cup Ireland squads, Wikipedia; caps per Wikipedia squad list table (74 at 2007 tournament)."
+  },
+  {
+    "name": "Malcolm O'Kelly",
+    "nation": "Ireland",
+    "position": "Lock",
+    "era_start": 1995,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 86,
+    "source_notes": "2003/2007 Rugby World Cup Ireland squads, Wikipedia; caps per Wikipedia squad list table (86 at 2007 tournament); Ireland's most-capped lock at the time."
+  },
+  {
+    "name": "Shane Horgan",
+    "nation": "Ireland",
+    "position": "Winger",
+    "era_start": 2000,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 55,
+    "source_notes": "2003/2007 Rugby World Cup Ireland squads, Wikipedia; caps per Wikipedia squad list table (55 at 2007 tournament)."
+  },
+  {
+    "name": "Diego Lamelas",
+    "nation": "Uruguay",
+    "position": "Hooker",
+    "era_start": 1997,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 41,
+    "source_notes": "1999/2003 Rugby World Cup Uruguay squads, Wikipedia; caps per Wikipedia squad list table (41 at 2003 tournament)."
+  },
+  {
+    "name": "Pablo Lemoine",
+    "nation": "Uruguay",
+    "position": "Prop",
+    "era_start": 1996,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 32,
+    "source_notes": "1999/2003 Rugby World Cup Uruguay squads, Wikipedia; caps per Wikipedia squad list table (32 at 2003 tournament); later head coach of Uruguay at the 2015 Rugby World Cup."
+  },
+  {
+    "name": "Juan Carlos Bado",
+    "nation": "Uruguay",
+    "position": "Lock",
+    "era_start": 1994,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 41,
+    "source_notes": "1999/2003 Rugby World Cup Uruguay squads, Wikipedia; caps per Wikipedia squad list table (41 at 2003 tournament)."
+  },
+  {
+    "name": "Diego Aguirre",
+    "nation": "Uruguay",
+    "position": "Fly-half",
+    "era_start": 1995,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 46,
+    "source_notes": "1999/2003 Rugby World Cup Uruguay squads, Wikipedia (captained the 2003 squad); caps per Wikipedia squad list table (46 at 2003 tournament). Listed at fly-half in 1999, centre in 2003."
+  },
+  {
+    "name": "Santiago Vilaseca",
+    "nation": "Uruguay",
+    "position": "Lock",
+    "era_start": 2010,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup Uruguay squad, Wikipedia (captained the squad); caps per Wikipedia squad list table."
+  },
+  {
+    "name": "Carlos Arboleya",
+    "nation": "Uruguay",
+    "position": "Prop",
+    "era_start": 2008,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup Uruguay squad, Wikipedia; caps per Wikipedia squad list table (50 caps, indicating a lengthy career)."
+  },
+  {
+    "name": "Yukio Motoki",
+    "nation": "Japan",
+    "position": "Centre",
+    "era_start": 1993,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 61,
+    "source_notes": "1999/2003 Rugby World Cup Japan squads, Wikipedia; caps per Wikipedia squad list table (61 at 2003 tournament)."
+  },
+  {
+    "name": "Hiroyuki Tanuma",
+    "nation": "Japan",
+    "position": "Lock",
+    "era_start": 1996,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 41,
+    "source_notes": "1999/2003 Rugby World Cup Japan squads, Wikipedia; caps per Wikipedia squad list table (41 at 2003 tournament)."
+  },
+  {
+    "name": "Hitoshi Ono",
+    "nation": "Japan",
+    "position": "Lock",
+    "era_start": 2004,
+    "era_end": 2015,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2015
+      }
+    ],
+    "caps": 94,
+    "source_notes": "2007/2015 Rugby World Cup Japan squads, Wikipedia; caps per Wikipedia squad list table (94 at 2015 tournament)."
+  },
+  {
+    "name": "Shin Hasegawa",
+    "nation": "Japan",
+    "position": "Prop",
+    "era_start": 1997,
+    "era_end": 2003,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 1999
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      }
+    ],
+    "caps": 36,
+    "source_notes": "1999/2003 Rugby World Cup Japan squads, Wikipedia; caps per Wikipedia squad list table (36 at 2003 tournament)."
+  },
+  {
+    "name": "Hirotoki Onozawa",
+    "nation": "Japan",
+    "position": "Winger",
+    "era_start": 2002,
+    "era_end": 2011,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2011
+      }
+    ],
+    "caps": 64,
+    "source_notes": "2007/2011 Rugby World Cup Japan squads, Wikipedia; caps per Wikipedia squad list table (64 at 2011 tournament); Japan's all-time try-scoring record holder before Daisuke Ohata's mark."
+  },
+  {
+    "name": "Takuro Miuchi",
+    "nation": "Japan",
+    "position": "Back row",
+    "era_start": 2001,
+    "era_end": 2007,
+    "achievements": [
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2003
+      },
+      {
+        "award": "Rugby World Cup squad member",
+        "year": 2007
+      }
+    ],
+    "caps": 36,
+    "source_notes": "2003/2007 Rugby World Cup Japan squads, Wikipedia (captained the 2007 squad, flanker/No.8); caps per Wikipedia squad list table (36 at 2007 tournament)."
+  }
+]

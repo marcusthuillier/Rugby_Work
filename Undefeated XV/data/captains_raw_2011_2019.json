@@ -1,0 +1,38 @@
+{
+  "source": "https://en.wikipedia.org/wiki/2011_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/2015_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/2019_Rugby_World_Cup_squads",
+  "note": "Where a mid-tournament captaincy change occurred, 'captains' lists the PRIMARY/named captain and 'also_captained' notes the stand-in, so both can be credited.",
+  "captains": {
+    "2011": {
+      "Argentina": "Felipe Contepomi", "Australia": "James Horwill", "Canada": "Pat Riordan",
+      "England": "Lewis Moody", "Fiji": "Deacon Manu", "France": "Thierry Dusautoir",
+      "Georgia": "Irakli Abuseridze", "Ireland": "Brian O'Driscoll", "Italy": "Sergio Parisse",
+      "Japan": "Takashi Kikutani", "Namibia": "Jacques Burger", "New Zealand": "Richie McCaw",
+      "Romania": "Marius Tincu", "Russia": "Vladislav Korshunov", "Samoa": "Mahonri Schwalger",
+      "Scotland": "Alastair Kellock", "South Africa": "John Smit", "Tonga": "Finau Maka",
+      "United States": "Todd Clever", "Wales": "Sam Warburton"
+    },
+    "2015": {
+      "Argentina": "Agustin Creevy", "Australia": "Stephen Moore", "Canada": "Tyler Ardron",
+      "England": "Chris Robshaw", "Fiji": "Akapusi Qera", "France": "Thierry Dusautoir",
+      "Georgia": "Mamuka Gorgodze", "Ireland": "Paul O'Connell", "Italy": "Sergio Parisse",
+      "Japan": "Michael Leitch", "Namibia": "Jacques Burger", "New Zealand": "Richie McCaw",
+      "Romania": "Mihai Macovei", "Samoa": "Ofisa Treviranus", "Scotland": "Greig Laidlaw",
+      "South Africa": "Jean de Villiers", "Tonga": "Nili Latu", "United States": "Chris Wyles",
+      "Uruguay": "Santiago Vilaseca", "Wales": "Sam Warburton"
+    },
+    "2019": {
+      "Argentina": "Pablo Matera", "Australia": "Michael Hooper", "Canada": "Tyler Ardron",
+      "England": "Owen Farrell", "Fiji": "Dominiko Waqaniburotu", "France": "Guilhem Guirado",
+      "Georgia": "Merab Sharikadze", "Ireland": "Rory Best", "Italy": "Sergio Parisse",
+      "Japan": "Michael Leitch", "Namibia": "Johan Deysel", "New Zealand": "Kieran Read",
+      "Russia": "Vasily Artemyev", "Samoa": "Jack Lam", "Scotland": "Stuart McInally",
+      "South Africa": "Siya Kolisi", "Tonga": "Siale Piutau", "United States": "Blaine Scully",
+      "Uruguay": "Juan Manuel Gaminara", "Wales": "Alun Wyn Jones"
+    }
+  },
+  "also_captained": {
+    "2011": {"England": "Matthew Rees (named before injury ruled him out)", "Wales": "Matthew Rees (named before injury ruled him out)"},
+    "2015": {"Ireland": "Jamie Heaslip (captained after O'Connell's injury vs France)", "South Africa": "Fourie du Preez (captained after de Villiers's injury vs Samoa)"},
+    "2019": {"Samoa": "Chris Vui (captained opening match vs Russia, Lam injured)"}
+  }
+}

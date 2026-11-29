@@ -96,7 +96,7 @@ def fetch_matches(start_date: str | None, end_date: str) -> list[dict]:
         List of match dicts in fixtures.csv format.
     """
     all_matches = []
-    page = 1
+    page = 0  # PulseLive API pages are 0-indexed; starting at 1 silently drops the first pageSize entries
 
     while True:
         params = {
@@ -131,10 +131,10 @@ def fetch_matches(start_date: str | None, end_date: str) -> list[dict]:
             if row is not None:
                 all_matches.append(row)
 
-        print(f"  Page {page:>3}/{num_pages} | {len(all_matches):>5} matches collected "
+        print(f"  Page {page + 1:>3}/{num_pages} | {len(all_matches):>5} matches collected "
               f"(total API entries: {total})")
 
-        if page >= num_pages:
+        if page >= num_pages - 1:
             break
 
         page += 1
@@ -178,6 +178,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--replace", action="store_true",
                         help="Full rebuild: fetch all history from the API and replace fixtures.csv")
+    parser.add_argument("--since", metavar="YYYY-MM-DD",
+                        help="Backfill: re-fetch from this date instead of the day after the last match "
+                             "(existing rows are deduplicated)")
     args = parser.parse_args()
 
     fixtures_path = os.path.join("data", "input", "fixtures.csv")
@@ -208,6 +211,8 @@ def main():
 
     last_date = get_last_date(df_existing)
     start_date = (datetime.strptime(last_date, "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+    if args.since:
+        start_date = args.since
 
     print(f"Fetching new matches: {start_date} to {end_date}")
     print()

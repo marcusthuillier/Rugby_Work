@@ -1,0 +1,684 @@
+/* Palette sourced directly from rugbyrama.fr (the site this is pitched to):
+   dark forest green as the structural/brand color, a punchy yellow for
+   primary actions, a secondary gold for tags/highlights, red reserved for
+   losses/alerts, white ground, black text, all in Roboto — a sharp
+   newsroom look, deliberately not the soft warm-cream/serif look this game
+   used before. Sharper radius throughout (was a 14px/pill-everything
+   system) to match their boxy card language. */
+:root {
+  --bg: #ffffff;
+  --bg-panel: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-card-hover: #eaeeea;
+  --line: #e0e0e0;
+  --text: #141414;
+  --text-dim: #6b6b6b;
+  --accent: #2a502b;
+  --accent-light: #3c7a3d;
+  --accent-dim: #d7e4d8;
+  --accent-warm: #d5a542;
+  --gold: #feea00;
+  --gold-ink: #141414;
+  --win: #2a502b;
+  --loss: #ed282c;
+  --legend: #d5a542;
+  --shadow-sm: 0 1px 3px rgba(20, 20, 20, 0.08);
+  --shadow-md: 0 4px 16px rgba(20, 20, 20, 0.12);
+  --radius: 6px;
+  --max-w: 480px;
+  --font-display: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-body: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+#app {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  padding-bottom: 24px;
+}
+
+.hidden { display: none !important; }
+
+.screen { padding: 20px 16px 12px; }
+
+/* The draft screen breaks out of the phone-width frame on wider viewports
+   so the pick pane (left) and squad pane (right) can sit side by side, like
+   the reference games. Falls back to a stacked single column on phones. */
+.wide-screen {
+  width: 100vw;
+  max-width: 980px;
+  margin-left: calc(-50vw + 50%);
+  box-sizing: border-box;
+}
+
+.draft-columns {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+.pick-pane {
+  flex: 1 1 58%;
+  min-width: 0;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+}
+.squad-pane {
+  flex: 1 1 42%;
+  min-width: 0;
+  position: sticky;
+  top: 16px;
+}
+@media (max-width: 760px) {
+  .draft-columns { flex-direction: column; }
+  .squad-pane { position: static; width: 100%; }
+  .pick-pane { width: 100%; }
+}
+
+/* HOME */
+.home-inner {
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+}
+.logo {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  letter-spacing: -0.5px;
+  margin: 0;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.logo span { color: var(--gold-ink); background: var(--gold); padding: 0 6px; }
+.tagline {
+  color: var(--text-dim);
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+/* Home screen: Daily Challenge is the headline CTA — free play (spin draft,
+   load team) is real but secondary, tucked behind a <details> disclosure
+   so first-time visitors see the hook first. */
+.daily-cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+}
+.daily-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 20px;
+}
+.daily-cta-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  opacity: 0.85;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.free-play-details {
+  width: 100%;
+  max-width: 320px;
+  margin-top: 4px;
+}
+.free-play-details summary {
+  cursor: pointer;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  padding: 8px 0;
+  list-style: none;
+}
+.free-play-details summary::-webkit-details-marker { display: none; }
+.free-play-details summary::before {
+  content: "▸ ";
+}
+.free-play-details[open] summary::before {
+  content: "▾ ";
+}
+.free-play-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+}
+.free-play-body .btn { max-width: 320px; }
+
+/* Daily Challenge result */
+.daily-result-score-label {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  margin: 8px 0 0;
+}
+.daily-result-score {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0;
+}
+.daily-result-grid {
+  font-size: 1.6rem;
+  letter-spacing: 4px;
+  margin: 14px 0;
+  word-break: break-all;
+}
+.daily-result-streak {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+#daily-result-match {
+  margin: 4px 0 14px;
+  text-align: left;
+}
+
+/* Today's daily opponent, shown above the pick pane so the pick itself
+   carries real stakes ("can this squad beat X?"), not just abstract rating. */
+.daily-opponent-banner {
+  margin: 0 0 14px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+.daily-opponent-banner strong { color: var(--accent); }
+.daily-opponent-banner .dob-elo { color: var(--text-dim); }
+
+/* Stats / no-stats toggle — a real choice made before the draft starts, not
+   a settings checkbox, so it reads as a pill switch rather than a form field. */
+.stats-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 4px;
+  user-select: none;
+}
+.stats-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+.stats-toggle-track {
+  width: 42px;
+  height: 24px;
+  background: var(--line);
+  border-radius: 999px;
+  position: relative;
+  flex-shrink: 0;
+  transition: background 0.2s ease;
+}
+.stats-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: var(--bg-card);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease;
+}
+.stats-toggle input:checked ~ .stats-toggle-track { background: var(--accent); }
+.stats-toggle input:checked ~ .stats-toggle-track .stats-toggle-thumb { transform: translateX(18px); }
+.stats-toggle-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dim);
+}
+
+.btn {
+  font-family: var(--font-body);
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 320px;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+}
+.btn-primary:disabled {
+  background: var(--accent-dim);
+  color: #7a8f7b;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--text-dim);
+  border: 1px solid var(--line);
+}
+/* The one color lifted straight from rugbyrama.fr's own CTA buttons
+   ("S'abonner", "Je m'abonne") — reserved for the single most important
+   action on a screen (Daily Challenge, Explore), same as the source site
+   uses it exclusively for subscribe/paywall actions. */
+.btn-gold {
+  background: var(--gold);
+  color: var(--gold-ink);
+}
+.btn-spin {
+  font-size: 1.05rem;
+  box-shadow: 0 0 0 3px rgba(42, 80, 43, 0.16);
+}
+.spin-era-heading {
+  text-align: center;
+  padding: 4px 2px 14px;
+}
+.spin-era-heading .se-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.spin-era-heading .se-sub {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+.btn-ghost-small {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--text-dim);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+.ratings-list {
+  max-height: 80vh;
+  margin-top: 12px;
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.how-section-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 20px 0 6px;
+}
+.how-section-label:first-of-type { margin-top: 0; }
+.how-list {
+  color: var(--text-dim);
+  line-height: 1.6;
+  padding-left: 20px;
+}
+.how-list strong { color: var(--text); }
+#screen-how .btn { margin-top: 14px; }
+
+/* DRAFT */
+.draft-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.draft-header h2 { margin: 0; font-family: var(--font-display); }
+.draft-progress {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+}
+
+/* Squad pane: a real team-sheet layout — front row, second row, back row,
+   half-backs, centre/wing, fullback — not a flat list. Each .squad-row is
+   one "line" of the sheet, holding 1 or 2 slot cards side by side. */
+.slots-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.squad-row {
+  display: flex;
+  gap: 6px;
+}
+.squad-row .slot-row {
+  flex: 1;
+  min-width: 0;
+}
+.slot-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px;
+  cursor: pointer;
+  min-height: 30px;
+  box-shadow: var(--shadow-sm);
+}
+.slot-row:active { background: var(--bg-card-hover); }
+.slot-row.filled { border-color: var(--accent-light); }
+.slot-row .sr-pos {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  background: var(--bg-panel);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 2px 7px;
+  border-radius: 3px;
+}
+.slot-row .sr-body { max-width: 100%; }
+.slot-row .sr-name {
+  font-weight: 700;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.slot-row .sr-empty {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+.slot-row .sr-rating {
+  font-family: var(--font-display);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.squad-footer {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.team-preview {
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  text-align: center;
+  min-height: 18px;
+}
+.mode-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mode-buttons .btn { max-width: none; }
+
+/* PICK PANE */
+.spin-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.spin-controls .btn {
+  flex: 1;
+  min-width: 120px;
+  max-width: none;
+  padding: 12px 10px;
+  font-size: 0.85rem;
+}
+.pick-content { min-height: 160px; }
+.pick-empty {
+  color: var(--text-dim);
+  text-align: center;
+  padding: 50px 10px;
+}
+.pick-row .pr-meta .squad-tag {
+  color: var(--legend);
+}
+.team-status {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+.leaderboard-link {
+  display: block;
+  width: 100%;
+  margin: 10px 0 4px;
+  text-align: center;
+  border-style: dashed;
+}
+.leaderboard-caption {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  margin: 4px 0 16px;
+}
+
+/* World ranking — a horizontal bar chart: emphasis form (your team in the
+   accent hue, every real nation in a neutral muted tone), sorted by Elo,
+   value direct-labeled at the tip so no value is hover-gated. */
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px; /* the mark spec's 2px surface gap between adjacent bars */
+}
+.leaderboard-row {
+  display: grid;
+  grid-template-columns: 26px 20px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+.leaderboard-row.is-you {
+  background: var(--accent-dim);
+  border-radius: var(--radius);
+  padding: 3px 6px;
+  margin: 2px -6px;
+}
+.lb-rank {
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  text-align: right;
+}
+.leaderboard-row.is-you .lb-rank { color: var(--accent); font-weight: 700; }
+.lb-flag { font-size: 1rem; text-align: center; }
+.lb-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.lb-name {
+  flex: 0 0 auto;
+  width: 108px;
+  font-size: 0.78rem;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.leaderboard-row.is-you .lb-name { color: var(--accent); font-weight: 700; }
+.lb-track {
+  flex: 1;
+  min-width: 0;
+  height: 16px; /* mark spec: bar ≤24px thick, never fills the row */
+  display: flex;
+  align-items: center;
+}
+.lb-fill {
+  height: 100%;
+  border-radius: 0 4px 4px 0; /* 4px rounded data-end, square at the baseline */
+  background: var(--text-dim); /* the "gray" half of emphasis: 1 hue + gray */
+  min-width: 3px;
+}
+.leaderboard-row.is-you .lb-fill { background: var(--accent); }
+.lb-value {
+  flex: 0 0 auto;
+  width: 44px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.leaderboard-row.is-you .lb-value { color: var(--accent); font-weight: 700; }
+
+.picker-search {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+}
+.picker-list {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pick-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.pick-row:active { background: var(--bg-card-hover); }
+.pick-row .pr-left {
+  display: flex;
+  flex-direction: column;
+}
+.pick-row .pr-name { font-weight: 700; font-size: 0.9rem; }
+.pick-row .pr-meta { font-size: 0.72rem; color: var(--text-dim); }
+.pick-row .pr-rating {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1.05rem;
+}
+.pick-row.taken {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* RESULT LOG (used by the end screen's full match log) */
+.result-log {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--win);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  box-shadow: var(--shadow-sm);
+}
+.result-row.loss { border-left-color: var(--loss); }
+.result-row .rr-tag {
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+.log-narrative {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  font-style: italic;
+  padding: 4px 4px 0;
+}
+.log-narrative:first-child { padding-top: 0; }
+.result-row.win .rr-tag { color: var(--win); }
+.result-row.loss .rr-tag { color: var(--loss); }
+
+/* END */
+.end-panel { text-align: center; }
+.daily-result-panel {
+  max-width: 620px;
+  margin: 0 auto;
+}
+.daily-result-squad {
+  margin: 18px 0;
+  text-align: left;
+}
+.daily-result-squad .slot-row { cursor: default; }
+#end-title { font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 4px; }
+#end-subtitle { color: var(--text-dim); margin-bottom: 16px; }
+.end-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.save-team-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+.save-team-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+}
+.save-team-form .btn {
+  width: auto;
+  padding: 10px 18px;
+  max-width: none;
+}
+
+@media (min-width: 400px) {
+  .slots { grid-template-columns: repeat(3, 1fr); }
+}

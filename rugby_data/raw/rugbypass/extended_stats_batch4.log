@@ -1,0 +1,6 @@
+[super_rugby] 275 known matches; 275 already have extended stats; 0 previously confirmed zero-stat (skipped); 0 to attempt this run
+[super_rugby] [1/2] fijian-drua-vs-force g=949248 ...
+    -> 38 new (player, stat) rows
+[super_rugby] [2/2] crusaders-vs-moana-pasifika g=945296 ...
+    -> 39 new (player, stat) rows
+[super_rugby] Done. 2 matches attempted, 77 new rows added. Total rows now 87394. Outstanding errors: 0

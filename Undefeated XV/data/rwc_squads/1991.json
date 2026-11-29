@@ -1,0 +1,3234 @@
+[
+  {
+    "name": "John Olver",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Brian Moore",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Gary Pearce",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Jason Leonard",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Paul Rendall",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Jeff Probyn",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Paul Ackford",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Nigel Redman",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Wade Dooley",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Michael Skinner",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Peter Winterbottom",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Gary Rees",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Dean Richards",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Mike Teague",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Richard Hill",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Rob Andrew",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Will Carling",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Jeremy Guscott",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Simon Halliday",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Nigel Heslop",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Rory Underwood",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Chris Oti",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Jonathan Webb",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Simon Hodgkinson",
+    "nation": "England",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Carlo Orlandi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Giancarlo Pivetta",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Franco Properzi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Massimo Cuttitta",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Guido Rossi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Giovanni Grespan",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Carlo Checchinato",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Antonio Colella",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Roberto Favaro",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Giambattista Croci",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Massimo Giovanelli",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Gianni Zanon",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Alessandro Bottacchiari",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Roberto Saetti",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Ivan Francescato",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Francesco Pietrosanti",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Diego Domínguez",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Stefano Barba",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Massimo Bonomi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Paolo Vaccari",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Stefano Bordon",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Fabio Gaetaniello",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Marcello Cuttitta",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Edgardo Venturi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Daniele Tebaldi",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Luigi Troiani",
+    "nation": "Italy",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Sean Fitzpatrick",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Steve McDowall",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Graham Purvis",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Graham Dowd",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Richard Loe",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Ian Jones",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Gary Whetton",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Paul Henderson",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Michael Jones",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Mark Carter",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Andy Earl",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Alan Whetton",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Zinzan Brooke",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Graeme Bachop",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Half-back",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jason Hewett",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Half-back",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Jon Preston",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Half-back",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Grant Fox",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "First five-eighth",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Craig Innes",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Walter Little",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Bernie McCahill",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Va'aiga Tuigamala",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "John Kirwan",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Terry Wright",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Shayne Philpott",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "John Timu",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Kieran Crowley",
+    "nation": "New Zealand",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Tony Flay",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Pat Johnson",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Christopher Lippert",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Lance Manga",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Norm Mottram",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Fred Paoli",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Bill Leversee",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Kevin Swords",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Chuck Tunnacliffe",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Rob Farley",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Shawn Lipman",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Mark Sawicki",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Jay Wilkerson",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Brian Vizard",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Tony Ridnell",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Barry Daily",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Mark Pidcock",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Chris O'Brien",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Mike de Jong",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Joe Burke",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Kevin Higgins",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Mark Williams",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Gary Hein",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Eric Whitaker",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Ray Nelson",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Paul Sheehy",
+    "nation": "United States",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Terry Kingston",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Steve Smith",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Gary Halpin",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Nick Popplewell",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Des Fitzgerald",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Donal Lenihan",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Mick Galwey",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Neil Francis",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Phillip Matthews",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Brian Robinson",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Gordon Hamilton",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Noel Mannion",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Fergus Aherne",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Rob Saunders",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Ralph Keyes",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Vince Cunningham",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "David Curtis",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Brendan Mullin",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Pat O'Hara",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Keith Crossan",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Simon Geoghegan",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Jack Clarke",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Kenny Murphy",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Jim Staples",
+    "nation": "Ireland",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tsuyoshi Fujita",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Masahiro Kunda",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Osamu Ota",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Masanori Takura",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Kenichi Kimura",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Kazuaki Takahashi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Toshiyuki Hayashi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Atsushi Oyagi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Ekeroma Luaiufi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Hirofumi Ouchi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Hiroyuki Kajihara",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Katsufumi Miyamoto",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Shuji Nakashima",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Sinali Latu",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Masami Horikoshi",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Wataru Murata",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Shinobu Aoki",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Katsuhiro Matsuo",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Eiji Kutsuki",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Seiji Hirao",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Yukio Motoki",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Terunori Masuho",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Yoshihito Yoshida",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Tsutomu Matsuda",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Takahiro Hosokawa",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tatsuya Maeda",
+    "nation": "Japan",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "John Allan",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Kenny Milne",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "David Sole",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Paul Burnell",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "David Milne",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Alan Watt",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Chris Gray",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Doddie Weir",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "John Jeffrey",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Finlay Calder",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Graham Marshall",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Derek White",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Gary Armstrong",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Greig Oliver",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Craig Chalmers",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Sean Lineen",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Scott Hastings",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Graham Shiel",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Iwan Tukalo",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Tony Stanger",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Douglas Wyllie",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Gavin Hastings",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Peter Dods",
+    "nation": "Scotland",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Brian Beattie",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Adrian Garvey",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Robin Hunter",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Alex Nicholls",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Gary Snyder",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Chris Roberts",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Michael Martin",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Neville Kloppers",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Rob Demblon",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Chris Botha",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Brendon Dawson",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Darren Muirhead",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Brenton Catterall",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Honeywell Nguruve",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Andy Ferreira",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Ewan MacMillan",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Craig Brown",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Ralph Kuhn",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Mark Letcher",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Ian Noble",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Richard Tsimba",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Dave Walters",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "William Schultz",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Elimon Chimbima",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Brian Currin",
+    "nation": "Zimbabwe",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Federico Méndez",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Ricardo Le Fort",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Mariano Bosch",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Mariano Lombardi",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Manuel Aguirre",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Luis Molina",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Diego Cash",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Pablo Buabse",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Pedro Sporleder",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Agustín Zanoni",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Germán Llanes",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Francisco Irarrázaval",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Pablo Garretón",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Mario Carreras",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "José Santamarina",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Gonzalo Camardón",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Guillermo del Castillo",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Lisandro Arbizu",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Hernán García Simón",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Eduardo Laborde",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Matías Allen",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Diego Cuesta Silva",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Martín Terán",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Gustavo Jorge",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Santiago Mesón",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Guillermo Angaut",
+    "nation": "Argentina",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Phil Kearns",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "David Nucifora",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Dan Crowley",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Tony Daly",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Ewen McKenzie",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Cameron Lillicrap",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "John Eales",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Rod McCall",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Steve Cutler",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Simon Poidevin",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Jeff Miller",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Brendon Nasser",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Viliami Ofahengaue",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Troy Coker",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Nick Farr-Jones",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Peter Slattery",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Michael Lynagh",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "David Knox",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Tim Horan",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Jason Little",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Richard Tombs",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "David Campese",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 58
+  },
+  {
+    "name": "Bob Egerton",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "John Flett",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Marty Roebuck",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Anthony Herbert",
+    "nation": "Australia",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Garin Jenkins",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Ken Waters",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Mark Davis",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Hugh Williams-Jones",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Laurance Delaney",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Mike Griffiths",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Paul Arnold",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Phil May",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Kevin Moseley",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Phil Davies",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Martyn Morris",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Richie Collins",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Richard Webster",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Emyr Lewis",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Andy Booth",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Robert Jones",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Tony Clement",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Adrian Davies",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "David Wyn Evans",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Scott Gibbs",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Mike Hall",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Mark Ring",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Arthur Emyr",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Ieuan Evans",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Steve Ford",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Mike Rayer",
+    "nation": "Wales",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Stan To'omalatai",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Peter Fatialofa",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Palamia Lilomaiava",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Vili Alaalatoa",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "David Sio",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Mark Birtwistle",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Mat Keenan",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Eddie Ioane",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Junior Paramore",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Danny Kaleopa",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Apollo Perelini",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Sila Vaifale",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Pat Lam",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Mathew Vaea",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Tu Nu'uali'itia",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Stephen Bachop",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Filipo Saena",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "To'o Vaega",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Frank Bunce",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Tupo Fa'amasino",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Timo Tagaloa",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Brian Lima",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Freddie Tuilagi",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Andrew Aiolupo",
+    "nation": "Western Samoa",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "David Speirs",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Karl Svoboda",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Eddie Evans",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Dan Jackart",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Gary Dukelow",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Paul Szabo",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Norm Hadley",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "John Robertsen",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Ron van den Brink",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Al Charron",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Roy Radu",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Bruce Breen",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Gord MacKinnon",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Glen Ennis",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "John Graf",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Chris Tynan",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Gareth Rees",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Scott Stewart",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Steve Gray",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Christian Stewart",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Tom Woods",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "John Lecky",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Dave Lougheed",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Pat Palmer",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Mark Wyatt",
+    "nation": "Canada",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Mosese Taga",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Dranivesi Baleiwai",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Salacieli Naivilawasa",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Epeli Naituivau",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Peni Volavola",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Naibuka Vuli",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Sam Domoni",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Ilaitia Savai",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Aisake Nadolo",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Alifereti Dere",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Laisenia Kato",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Max Olsson",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Pita Naruma",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Ifereimi Tawake",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Pauliasi Tabulutu",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Mosese Vosanibola",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Waisale Serevi",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Tomasi Rabaka",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Kalaveti Naisoro",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Savenaca Aria",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tomasi Lovo",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Noa Nadruku",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Fili Seru",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tevita Vonolagi",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Severo Koroduadua",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Opeti Turuva",
+    "nation": "Fiji",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Grégoire Lascubé",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Philippe Marocco",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Pascal Ondarts",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Philippe Gimbert",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Louis Armary",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Jean-Marie Cadieu",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Olivier Roumat",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Thierry Devergie",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Éric Champ",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Laurent Cabannes",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Michel Courtiols",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Abdelatif Benazzi",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Marc Cécillon",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Fabien Galthié",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Henri Sanz",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Didier Camberabero",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Thierry Lacroix",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Philippe Sella",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 76
+  },
+  {
+    "name": "Franck Mesnel",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Philippe Saint-André",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Jean-Baptiste Lafond",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Patrice Lagisquet",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Serge Blanco",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 89
+  },
+  {
+    "name": "Jean-Luc Sadourny",
+    "nation": "France",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Christian Gheorghe",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Gheorghe Ion",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Hooker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Gabriel Vlad",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Viorel Ionescu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Constantin Stan",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Gheorghe Leonte",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Gheorghe Corneliu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Prop",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Sandu Ciorăscu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Constantin Cojocariu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Nicușor Marin",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Lock",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Gheorghe Dinu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ioan Doja",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Andrei Gurănescu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Flanker",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Haralambie Dumitraș",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Tiberiu Brînză",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Number 8",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Mihai Foca",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Daniel Neaga",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Scrum-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Ilie Ivanciuc",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Neculai Nichitean",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Fly-half",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Nicolae Fulina",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Nicolae Răcean",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Adrian Lungu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "George Sava",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Ștefan Tofan",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Centre",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Lucian Colceriu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Cătălin Sasu",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Wing",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Marian Dumitru",
+    "nation": "Romania",
+    "year": 1991,
+    "position_raw": "Fullback",
+    "source_notes": "1991 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  }
+]

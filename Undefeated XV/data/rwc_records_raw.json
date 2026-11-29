@@ -1,0 +1,61 @@
+{
+  "source": "https://en.wikipedia.org/wiki/Records_and_statistics_of_the_Rugby_World_Cup",
+  "note": "Career records span multiple tournaments already reflected in existing data (caps/appearances). Single-tournament and single-match records are the new signal - a real, RWC-specific standout performance, distinct from career longevity.",
+  "career_records": [
+    {"record": "Most points, career", "name": "Jonny Wilkinson", "nation": "England", "value": 277},
+    {"record": "Most tries, career", "name": "Jonah Lomu", "nation": "New Zealand", "value": 15},
+    {"record": "Most tries, career", "name": "Bryan Habana", "nation": "South Africa", "value": 15},
+    {"record": "Most conversions, career", "name": "Dan Carter", "nation": "New Zealand", "value": 58},
+    {"record": "Most penalty goals, career", "name": "Jonny Wilkinson", "nation": "England", "value": 58},
+    {"record": "Most drop goals, career", "name": "Jonny Wilkinson", "nation": "England", "value": 14},
+    {"record": "Most appearances, career", "name": "Sam Whitelock", "nation": "New Zealand", "value": 26},
+    {"record": "Most tournaments played", "name": "Brian Lima", "nation": "Samoa", "value": 5},
+    {"record": "Most tournaments played", "name": "Mauro Bergamasco", "nation": "Italy", "value": 5},
+    {"record": "Most tournaments played", "name": "Sergio Parisse", "nation": "Italy", "value": 5}
+  ],
+  "single_tournament_records": [
+    {"record": "Most points in a single tournament", "name": "Grant Fox", "nation": "New Zealand", "value": 126, "year": 1987},
+    {"record": "Most points in a single tournament", "name": "Jonny Wilkinson", "nation": "England", "value": 113, "year": 2003},
+    {"record": "Most points in a single tournament", "name": "Thierry Lacroix", "nation": "France", "value": 112, "year": 1995},
+    {"record": "Most points in a single tournament", "name": "Percy Montgomery", "nation": "South Africa", "value": 105, "year": 2007},
+    {"record": "Most points in a single tournament", "name": "Gavin Hastings", "nation": "Scotland", "value": 104, "year": 1995},
+    {"record": "Most tries in a single tournament", "name": "Jonah Lomu", "nation": "New Zealand", "value": 8, "year": 1999},
+    {"record": "Most tries in a single tournament", "name": "Bryan Habana", "nation": "South Africa", "value": 8, "year": 2007},
+    {"record": "Most tries in a single tournament", "name": "Julian Savea", "nation": "New Zealand", "value": 8, "year": 2015},
+    {"record": "Most tries in a single tournament", "name": "Will Jordan", "nation": "New Zealand", "value": 8, "year": 2023},
+    {"record": "Most conversions in a single tournament", "name": "Grant Fox", "nation": "New Zealand", "value": 30, "year": 1987},
+    {"record": "Most conversions in a single tournament", "name": "Dan Carter", "nation": "New Zealand", "value": 23, "year": 2015},
+    {"record": "Most conversions in a single tournament", "name": "Thomas Ramos", "nation": "France", "value": 21, "year": 2023},
+    {"record": "Most conversions in a single tournament", "name": "Michael Lynagh", "nation": "Australia", "value": 20, "year": 1987},
+    {"record": "Most conversions in a single tournament", "name": "Simon Culhane", "nation": "New Zealand", "value": 20, "year": 1995},
+    {"record": "Most conversions in a single tournament", "name": "Leon MacDonald", "nation": "New Zealand", "value": 20, "year": 2003},
+    {"record": "Most conversions in a single tournament", "name": "Nick Evans", "nation": "New Zealand", "value": 20, "year": 2007},
+    {"record": "Most conversions in a single tournament", "name": "Richie Mo'unga", "nation": "New Zealand", "value": 20, "year": 2019},
+    {"record": "Most penalty goals in a single tournament", "name": "Gonzalo Quesada", "nation": "Argentina", "value": 31, "year": 1999},
+    {"record": "Most penalty goals in a single tournament", "name": "Thierry Lacroix", "nation": "France", "value": 26, "year": 1995},
+    {"record": "Most penalty goals in a single tournament", "name": "Jonny Wilkinson", "nation": "England", "value": 23, "year": 2003},
+    {"record": "Most penalty goals in a single tournament", "name": "Handre Pollard", "nation": "South Africa", "value": 23, "year": 2015},
+    {"record": "Most penalty goals in a single tournament", "name": "Grant Fox", "nation": "New Zealand", "value": 21, "year": 1987},
+    {"record": "Most penalty goals in a single tournament", "name": "Elton Flatley", "nation": "Australia", "value": 21, "year": 2003},
+    {"record": "Most drop goals in a single tournament", "name": "Jonny Wilkinson", "nation": "England", "value": 8, "year": 2003},
+    {"record": "Most drop goals in a single tournament", "name": "Jannie de Beer", "nation": "South Africa", "value": 6, "year": 1999},
+    {"record": "Most drop goals in a single tournament", "name": "Jonny Wilkinson", "nation": "England", "value": 5, "year": 2007},
+    {"record": "Most drop goals in a single tournament", "name": "Juan Martin Hernandez", "nation": "Argentina", "value": 4, "year": 2007}
+  ],
+  "single_match_records": [
+    {"record": "Most points in a single match", "name": "Simon Culhane", "nation": "New Zealand", "value": 45, "year": 1995},
+    {"record": "Most points in a single match", "name": "Gavin Hastings", "nation": "Scotland", "value": 44, "year": 1995},
+    {"record": "Most points in a single match", "name": "Mat Rogers", "nation": "Australia", "value": 42, "year": 2003},
+    {"record": "Most points in a single match", "name": "Tony Brown", "nation": "New Zealand", "value": 36, "year": 1999},
+    {"record": "Most points in a single match", "name": "Paul Grayson", "nation": "England", "value": 36, "year": 1999},
+    {"record": "Most tries in a single match", "name": "Marc Ellis", "nation": "New Zealand", "value": 6, "year": 1995},
+    {"record": "Most conversions in a single match", "name": "Simon Culhane", "nation": "New Zealand", "value": 20, "year": 1995},
+    {"record": "Most penalty goals in a single match", "name": "Gavin Hastings", "nation": "Scotland", "value": 8, "year": 1995},
+    {"record": "Most penalty goals in a single match", "name": "Thierry Lacroix", "nation": "France", "value": 8, "year": 1995},
+    {"record": "Most drop goals in a single match", "name": "Jannie de Beer", "nation": "South Africa", "value": 5, "year": 1999}
+  ],
+  "age_records": [
+    {"record": "Youngest try scorer", "name": "George North", "nation": "Wales", "value": "19y 166d", "year": 2011},
+    {"record": "Oldest try scorer", "name": "Diego Ormaechea", "nation": "Uruguay", "value": "40y 13d", "year": 1999}
+  ]
+}

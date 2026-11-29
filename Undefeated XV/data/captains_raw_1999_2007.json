@@ -1,0 +1,33 @@
+{
+  "source": "https://en.wikipedia.org/wiki/1999_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/2003_Rugby_World_Cup_squads ; https://en.wikipedia.org/wiki/2007_Rugby_World_Cup_squads",
+  "note": "Samoa 1999/2003 captains sourced from player bio pages, not squad-list (c) markers, per agent notes. Georgia spelling varies by year on Wikipedia itself (Zedginidze 2003 vs Zedguinidze 2007) - same person.",
+  "captains": {
+    "1999": {
+      "Argentina": "Lisandro Arbizu", "Australia": "John Eales", "Canada": "Gareth Rees",
+      "England": "Martin Johnson", "Fiji": "Greg Smith", "France": "Raphael Ibanez",
+      "Ireland": "Dion O'Cuinneagain", "Italy": "Massimo Giovanelli", "Japan": "Andrew McCormick",
+      "Namibia": "Quinn Hough", "New Zealand": "Taine Randell", "Romania": "Tudor Constantin",
+      "Samoa": "Pat Lam", "Scotland": "Gary Armstrong", "South Africa": "Joost van der Westhuizen",
+      "Spain": "Alberto Malo", "Tonga": "Salesi Finau", "United States": "Dan Lyle",
+      "Uruguay": "Diego Ormaechea", "Wales": "Rob Howley"
+    },
+    "2003": {
+      "Argentina": "Agustin Pichot", "Australia": "George Gregan", "Canada": "Al Charron",
+      "England": "Martin Johnson", "Fiji": "Greg Smith", "France": "Fabien Galthie",
+      "Georgia": "Ilia Zedginidze", "Ireland": "Keith Wood", "Italy": "Alessandro Troncon",
+      "Japan": "Takuro Miuchi", "Namibia": "Sean Furter", "New Zealand": "Reuben Thorne",
+      "Romania": "Romeo Gontineac", "Samoa": "Semo Sititi", "Scotland": "Bryan Redpath",
+      "South Africa": "Corne Krige", "Tonga": "Inoke Afeaki", "United States": "Dave Hodges",
+      "Uruguay": "Diego Aguirre", "Wales": "Colin Charvis"
+    },
+    "2007": {
+      "Argentina": "Agustin Pichot", "Australia": "Stirling Mortlock", "Canada": "Morgan Williams",
+      "England": "Phil Vickery", "Fiji": "Mosese Rauluni", "France": "Raphael Ibanez",
+      "Georgia": "Ilia Zedguinidze", "Ireland": "Brian O'Driscoll", "Italy": "Marco Bortolami",
+      "Japan": "Takuro Miuchi", "Namibia": "Kees Lensing", "New Zealand": "Richie McCaw",
+      "Portugal": "Vasco Uva", "Romania": "Sorin Socol", "Samoa": "Semo Sititi",
+      "Scotland": "Jason White", "South Africa": "John Smit", "Tonga": "Nili Latu",
+      "United States": "Mike Hercus", "Wales": "Gareth Thomas"
+    }
+  }
+}

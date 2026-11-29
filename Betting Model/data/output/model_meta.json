@@ -1,10 +1,10 @@
 {
-  "n_games": 25612,
+  "n_games": 26435,
   "date_range": [
     "1893-01-07",
-    "2026-07-04"
+    "2026-11-24"
   ],
-  "trained_at": "2026-07-25T21:10:17",
+  "trained_at": "2026-11-25T18:49:13",
   "feature_cols": [
     "elo_diff",
     "home_prob_elo",
@@ -26,12 +26,12 @@
     "home_home_form_5",
     "away_away_form_5"
   ],
-  "xgb_cv_accuracy": 0.7149773543651413,
-  "xgb_cv_brier": 0.18778025591626651,
-  "xgb_cv_logloss": 0.5546310343838017,
-  "lr_cv_accuracy": 0.7113462439481493,
-  "lr_cv_brier": 0.1893769062086659,
-  "lr_cv_logloss": 0.5587361597764806,
-  "elo_baseline_accuracy": 0.7077541777291895,
-  "elo_baseline_brier": 0.19225622864282368
+  "xgb_cv_accuracy": 0.7115188197465482,
+  "xgb_cv_brier": 0.18817759074242194,
+  "xgb_cv_logloss": 0.5556503257993192,
+  "lr_cv_accuracy": 0.7099678456591639,
+  "lr_cv_brier": 0.18990224176802611,
+  "lr_cv_logloss": 0.5598909114966356,
+  "elo_baseline_accuracy": 0.7070172120295063,
+  "elo_baseline_brier": 0.19269872237563837
 }

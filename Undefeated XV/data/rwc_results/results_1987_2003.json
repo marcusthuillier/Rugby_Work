@@ -1,0 +1,380 @@
+{
+  "1987": {
+    "pools": [
+      {
+        "pool": "1",
+        "standings": [
+          "Australia",
+          "England",
+          "United States",
+          "Japan"
+        ]
+      },
+      {
+        "pool": "2",
+        "standings": [
+          "Wales",
+          "Ireland",
+          "Canada",
+          "Tonga"
+        ]
+      },
+      {
+        "pool": "3",
+        "standings": [
+          "New Zealand",
+          "Fiji",
+          "Italy",
+          "Argentina"
+        ]
+      },
+      {
+        "pool": "4",
+        "standings": [
+          "France",
+          "Scotland",
+          "Romania",
+          "Zimbabwe"
+        ]
+      }
+    ],
+    "quarterfinals": [
+      {
+        "winner": "New Zealand",
+        "loser": "Scotland"
+      },
+      {
+        "winner": "Australia",
+        "loser": "Ireland"
+      },
+      {
+        "winner": "France",
+        "loser": "Fiji"
+      },
+      {
+        "winner": "Wales",
+        "loser": "England"
+      }
+    ],
+    "semifinals": [
+      {
+        "winner": "New Zealand",
+        "loser": "Wales"
+      },
+      {
+        "winner": "France",
+        "loser": "Australia"
+      }
+    ],
+    "final": {
+      "winner": "New Zealand",
+      "loser": "France"
+    },
+    "_notes": "Wikipedia labels pools numerically (Pool 1-4) rather than A-D for 1987. Third-place match (Wales def. Australia) is not included in the JSON schema but occurred."
+  },
+  "1991": {
+    "pools": [
+      {
+        "pool": "A",
+        "standings": [
+          "New Zealand",
+          "England",
+          "Italy",
+          "United States"
+        ]
+      },
+      {
+        "pool": "B",
+        "standings": [
+          "Scotland",
+          "Ireland",
+          "Japan",
+          "Zimbabwe"
+        ]
+      },
+      {
+        "pool": "C",
+        "standings": [
+          "Australia",
+          "Western Samoa",
+          "Wales",
+          "Argentina"
+        ]
+      },
+      {
+        "pool": "D",
+        "standings": [
+          "France",
+          "Canada",
+          "Romania",
+          "Fiji"
+        ]
+      }
+    ],
+    "quarterfinals": [
+      {
+        "winner": "England",
+        "loser": "France"
+      },
+      {
+        "winner": "Scotland",
+        "loser": "Western Samoa"
+      },
+      {
+        "winner": "Australia",
+        "loser": "Ireland"
+      },
+      {
+        "winner": "New Zealand",
+        "loser": "Canada"
+      }
+    ],
+    "semifinals": [
+      {
+        "winner": "England",
+        "loser": "Scotland"
+      },
+      {
+        "winner": "Australia",
+        "loser": "New Zealand"
+      }
+    ],
+    "final": {
+      "winner": "Australia",
+      "loser": "England"
+    },
+    "_notes": "Third-place match (New Zealand def. Scotland) is not included in the JSON schema but occurred."
+  },
+  "1995": {
+    "pools": [
+      {
+        "pool": "A",
+        "standings": [
+          "South Africa",
+          "Australia",
+          "Canada",
+          "Romania"
+        ]
+      },
+      {
+        "pool": "B",
+        "standings": [
+          "England",
+          "Western Samoa",
+          "Italy",
+          "Argentina"
+        ]
+      },
+      {
+        "pool": "C",
+        "standings": [
+          "New Zealand",
+          "Ireland",
+          "Wales",
+          "Japan"
+        ]
+      },
+      {
+        "pool": "D",
+        "standings": [
+          "France",
+          "Scotland",
+          "Tonga",
+          "Ivory Coast"
+        ]
+      }
+    ],
+    "quarterfinals": [
+      {
+        "winner": "France",
+        "loser": "Ireland"
+      },
+      {
+        "winner": "South Africa",
+        "loser": "Western Samoa"
+      },
+      {
+        "winner": "England",
+        "loser": "Australia"
+      },
+      {
+        "winner": "New Zealand",
+        "loser": "Scotland"
+      }
+    ],
+    "semifinals": [
+      {
+        "winner": "South Africa",
+        "loser": "France"
+      },
+      {
+        "winner": "New Zealand",
+        "loser": "England"
+      }
+    ],
+    "final": {
+      "winner": "South Africa",
+      "loser": "New Zealand"
+    },
+    "_notes": "Semifinal score for New Zealand v England was 45-29 to New Zealand (source extraction initially transposed the digits; winner/loser confirmed correct). Third-place match (New Zealand def. France) is not included in the JSON schema but occurred."
+  },
+  "1999": {
+    "pools": [
+      {
+        "pool": "A",
+        "standings": [
+          "South Africa",
+          "Scotland",
+          "Uruguay",
+          "Spain"
+        ]
+      },
+      {
+        "pool": "B",
+        "standings": [
+          "New Zealand",
+          "England",
+          "Tonga",
+          "Italy"
+        ]
+      },
+      {
+        "pool": "C",
+        "standings": [
+          "France",
+          "Fiji",
+          "Canada",
+          "Namibia"
+        ]
+      },
+      {
+        "pool": "D",
+        "standings": [
+          "Wales",
+          "Samoa",
+          "Argentina",
+          "Japan"
+        ]
+      },
+      {
+        "pool": "E",
+        "standings": [
+          "Australia",
+          "Ireland",
+          "Romania",
+          "United States"
+        ]
+      }
+    ],
+    "quarterfinals": [
+      {
+        "winner": "Australia",
+        "loser": "Wales"
+      },
+      {
+        "winner": "South Africa",
+        "loser": "England"
+      },
+      {
+        "winner": "New Zealand",
+        "loser": "Scotland"
+      },
+      {
+        "winner": "France",
+        "loser": "Argentina"
+      }
+    ],
+    "semifinals": [
+      {
+        "winner": "France",
+        "loser": "New Zealand"
+      },
+      {
+        "winner": "Australia",
+        "loser": "South Africa"
+      }
+    ],
+    "final": {
+      "winner": "Australia",
+      "loser": "France"
+    },
+    "_notes": "1999 used a non-standard format: 5 pools of 4 teams (not 4 pools). The 5 pool winners received byes; three quarterfinal play-off matches (England def. Fiji, Scotland def. Samoa, Ireland def. Argentina) determined the other 3 quarterfinalists alongside pool winners, producing 8 teams for the 4 quarterfinals listed above. These play-off matches are not represented in the JSON schema's 'quarterfinals' field, which instead captures the 4 true quarterfinal matches. Wikipedia calls this nation 'Samoa' (not 'Western Samoa') starting in 1999, consistent with the name change in 1997. Third-place match (South Africa def. Wales) is not included in the JSON schema but occurred."
+  },
+  "2003": {
+    "pools": [
+      {
+        "pool": "A",
+        "standings": [
+          "Australia",
+          "Ireland",
+          "Argentina",
+          "Romania",
+          "Namibia"
+        ]
+      },
+      {
+        "pool": "B",
+        "standings": [
+          "France",
+          "Scotland",
+          "Fiji",
+          "United States",
+          "Japan"
+        ]
+      },
+      {
+        "pool": "C",
+        "standings": [
+          "England",
+          "South Africa",
+          "Samoa",
+          "Uruguay",
+          "Georgia"
+        ]
+      },
+      {
+        "pool": "D",
+        "standings": [
+          "New Zealand",
+          "Wales",
+          "Italy",
+          "Canada",
+          "Tonga"
+        ]
+      }
+    ],
+    "quarterfinals": [
+      {
+        "winner": "England",
+        "loser": "Wales"
+      },
+      {
+        "winner": "France",
+        "loser": "Ireland"
+      },
+      {
+        "winner": "New Zealand",
+        "loser": "South Africa"
+      },
+      {
+        "winner": "Australia",
+        "loser": "Scotland"
+      }
+    ],
+    "semifinals": [
+      {
+        "winner": "Australia",
+        "loser": "New Zealand"
+      },
+      {
+        "winner": "England",
+        "loser": "France"
+      }
+    ],
+    "final": {
+      "winner": "England",
+      "loser": "Australia"
+    },
+    "_notes": "2003 pools had 5 teams each (not 4). Third-place match (New Zealand def. France) is not included in the JSON schema but occurred."
+  }
+}

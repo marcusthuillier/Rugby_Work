@@ -1,0 +1,8 @@
+330 total discovered matches; 285 usable (short id)
+248 already fetched (rows on disk), 35 logged zero-stat, 2 previously errored (will retry) -- 2 left to attempt this run
+[1/2] sale-vs-toulon g=943409 (2025-01-19) ...
+  266 (player, stat) rows
+[2/2] sale-vs-ulster g=932607 (2022-12-11) ...
+  261 (player, stat) rows
+
+Done this run. 2 matches attempted. Total matches accounted for: 285/285. Total stat rows on disk: 67175. Zero-stat: 35. Outstanding errors: 0.

@@ -26,7 +26,7 @@ OUT_PATH = os.path.join("data", "input", "match_meta.csv")
 
 def fetch_year(year: int) -> list[dict]:
     rows = []
-    page = 1
+    page = 0  # PulseLive API pages are 0-indexed
     start = f"{year}-01-01"
     end = f"{year}-12-31"
 
@@ -88,7 +88,7 @@ def fetch_year(year: int) -> list[dict]:
                 "Venue_Country": venue_country,
             })
 
-        if page >= num_pages:
+        if page >= num_pages - 1:
             break
         page += 1
         time.sleep(0.15)

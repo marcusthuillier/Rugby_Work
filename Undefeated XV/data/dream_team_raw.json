@@ -1,0 +1,21 @@
+{
+  "source": "https://web.archive.org/web/20031211035731/http://rugbyworldcup.com/RugbyWorldCup/EN/Tournament/News/kb2311_awardsreview.htm (official rugbyworldcup.com, 23 Nov 2003, 'IRB Awards: The perfect finale')",
+  "note": "CORRECTED: the originally-used '2015 Dream Team' turned out to be a mislabeled fantasy-sports product (dreamteam.rugbyworldcup.com), not a real selection - verified absent from World Rugby's own official 2015 awards archive. Re-verification against archived official tournament sites (not just Wikipedia/general search) found the genuine article is 2003's 'VISA RWC Fan-tastic XV', explicitly published by the tournament's own official site as 'the team of the Tournament'. Caveat: it was fan-voted (VISA-sponsored), not an expert panel selection - flagged in case that distinction matters, but it is a real, officially-published, single-source selection, unlike every other year checked (1987/1991/1995/1999/2007/2011/2015/2019: nothing official exists at all; 2023: only a same-named but different calendar-year award, and competing unofficial media picks).",
+  "2003": [
+    {"name": "Jean-Jacques Crenca", "nation": "France", "position": "Prop"},
+    {"name": "Keith Wood", "nation": "Ireland", "position": "Hooker"},
+    {"name": "Phil Vickery", "nation": "England", "position": "Prop"},
+    {"name": "Martin Johnson", "nation": "England", "position": "Lock"},
+    {"name": "Chris Jack", "nation": "New Zealand", "position": "Lock"},
+    {"name": "George Smith", "nation": "Australia", "position": "Flanker"},
+    {"name": "Richie McCaw", "nation": "New Zealand", "position": "Flanker"},
+    {"name": "Lawrence Dallaglio", "nation": "England", "position": "Number 8"},
+    {"name": "George Gregan", "nation": "Australia", "position": "Scrum-half"},
+    {"name": "Jonny Wilkinson", "nation": "England", "position": "Fly-half"},
+    {"name": "Joe Rokocoko", "nation": "New Zealand", "position": "Wing"},
+    {"name": "Will Greenwood", "nation": "England", "position": "Centre"},
+    {"name": "Brian O'Driscoll", "nation": "Ireland", "position": "Centre"},
+    {"name": "Doug Howlett", "nation": "New Zealand", "position": "Wing"},
+    {"name": "Mils Muliaina", "nation": "New Zealand", "position": "Fullback"}
+  ]
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Undefeated XV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1785637084">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ROTATE WARNING -->
+  <div id="rotate-warning" class="screen hidden">
+    <p>Undefeated XV is best played in portrait mode.</p>
+  </div>
+
+  <!-- HOME -->
+  <section id="screen-home" class="screen">
+    <div class="home-inner">
+      <div id="account-bar" class="account-bar">
+        <span id="account-status" class="account-status">Playing without an account — teams save to this browser only.</span>
+        <button id="btn-account" class="btn-ghost-small">Sign in</button>
+      </div>
+      <div id="signin-form" class="signin-form hidden">
+        <p class="signin-lede">Sign in to save your teams and streak across devices. No password — we'll email you a link.</p>
+        <input id="signin-email-input" type="email" placeholder="you@email.com" autocomplete="email">
+        <div class="signin-actions">
+          <button id="btn-signin-send" class="btn btn-primary">Send magic link</button>
+          <button id="btn-signin-cancel" class="btn-ghost-small">Cancel</button>
+        </div>
+        <p id="signin-status" class="signin-status"></p>
+      </div>
+      <h1 class="logo">UNDEFEATED<span>XV</span></h1>
+      <p class="tagline">A new challenge every day, built from real World Cup squads and real ratings.</p>
+
+      <div class="daily-cta-group">
+        <button id="btn-daily" class="btn btn-primary btn-gold daily-cta">
+          🗓️ Daily Challenge
+          <span class="daily-cta-sub">4 real picks per slot, no ratings shown · then beat today's opponent</span>
+        </button>
+      </div>
+
+      <details class="free-play-details">
+        <summary>Free play — build any team, test it against anyone</summary>
+        <div class="free-play-body">
+          <label class="stats-toggle">
+            <input type="checkbox" id="toggle-stats" checked>
+            <span class="stats-toggle-track"><span class="stats-toggle-thumb"></span></span>
+            <span class="stats-toggle-label" id="toggle-stats-label">See the stats</span>
+          </label>
+          <button id="btn-start" class="btn btn-ghost">Start the draft</button>
+          <button id="btn-load-team" class="btn btn-ghost">Load a saved team</button>
+        </div>
+      </details>
+
+      <button id="btn-ratings" class="btn btn-ghost">Browse player ratings</button>
+      <button id="btn-how" class="btn btn-ghost">How it works</button>
+    </div>
+  </section>
+
+  <!-- SAVED TEAMS -->
+  <section id="screen-saved-teams" class="screen hidden">
+    <header class="draft-header">
+      <h2>Saved teams</h2>
+      <button id="btn-saved-teams-back" class="btn-ghost-small">Back</button>
+    </header>
+    <div id="saved-teams-list" class="picker-list"></div>
+  </section>
+
+  <!-- RATINGS BROWSER -->
+  <section id="screen-ratings" class="screen hidden">
+    <header class="draft-header">
+      <h2>Player ratings</h2>
+      <button id="btn-ratings-back" class="btn-ghost-small">Back</button>
+    </header>
+    <input id="ratings-search" class="picker-search" type="text" placeholder="Search players, nations, positions...">
+    <div id="ratings-list" class="picker-list ratings-list"></div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="screen-how" class="screen hidden">
+    <div class="panel">
+      <h2>How it works</h2>
+      <p class="how-section-label">Daily Challenge</p>
+      <ol class="how-list">
+        <li><strong>15 slots, 4 real options each.</strong> Same puzzle for everyone, every day — no ratings shown. Go with who you'd actually pick, not the biggest number.</li>
+        <li><strong>One attempt a day.</strong> Your finished XV then plays a real simulated match against today's opponent — same mid-table nation for everyone, revealed before you pick, so the test is fair every day. Win, and your streak continues; lose, and it resets, same as missing a day.</li>
+      </ol>
+
+      <p class="how-section-label">Free play (secondary)</p>
+      <ol class="how-list">
+        <li><strong>Fill a full 15-man XV.</strong> Loosehead + tighthead Prop, Hooker, 2 Locks, 2 Flankers, Number 8, Scrum-half, Fly-half, 2 Wings, 2 Centres, Fullback — a real matchday team sheet, shirt numbers 1-15.</li>
+        <li><strong>Spin, don't shop.</strong> Hit "Respin" and it lands on a random real nation's squad from a real World Cup; pick anyone from that squad for an open slot. Repeat until full — no picking from the whole game's player pool.</li>
+        <li><strong>Build chemistry.</strong> Players from the same nation link up, and players who were literally on the same World Cup squad link up even harder.</li>
+        <li><strong>Explore.</strong> Once your XV is full, pick ANY opponent — any of the 26 real nations at their current Elo, or any real team from a specific past World Cup — and simulate a match to see what your XV can do against them.</li>
+        <li><strong>Climb the ladder.</strong> Your team starts at its own computed Elo and moves up or down after every match, exactly like a real Elo rating — the nation you played keeps its own Elo unchanged. Shows where you'd rank against the real current world rankings.</li>
+        <li><strong>Save your team.</strong> Name it and it's saved right in your browser — come back anytime and keep playing matches with the same team, same Elo, same history.</li>
+      </ol>
+      <button class="btn btn-primary" id="btn-how-back">Back</button>
+    </div>
+  </section>
+
+  <!-- DRAFT -->
+  <section id="screen-draft" class="screen wide-screen hidden">
+    <header class="draft-header">
+      <h2>Build your XV</h2>
+      <div id="draft-progress" class="draft-progress">0 / 15</div>
+    </header>
+    <p id="daily-opponent-banner" class="daily-opponent-banner hidden"></p>
+
+    <div class="draft-columns">
+      <!-- PICK PANE (left) -->
+      <div class="pick-pane">
+        <div id="spin-controls" class="spin-controls">
+          <button id="btn-spin-all" class="btn btn-primary btn-spin">🎲 Respin all</button>
+          <button id="btn-spin-date" class="btn btn-ghost" disabled>📅 Change date</button>
+          <button id="btn-spin-team" class="btn btn-ghost" disabled>🌍 Change team</button>
+        </div>
+        <div id="pick-content" class="pick-content">
+          <p class="pick-empty">Hit "Respin all" to land on a random nation and World Cup.</p>
+        </div>
+      </div>
+
+      <!-- SQUAD PANE (right) -->
+      <div class="squad-pane">
+        <div id="slots" class="slots-list"></div>
+        <div class="squad-footer">
+          <div id="team-preview" class="team-preview"></div>
+          <div id="mode-buttons" class="mode-buttons hidden">
+            <button id="btn-explore" class="btn btn-primary btn-gold">Explore what this XV can do</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLORE: pick any opponent, current or historical -->
+  <section id="screen-explore" class="screen hidden">
+    <header class="draft-header">
+      <h2>Pick an opponent</h2>
+      <button id="btn-explore-back" class="btn-ghost-small">Back to team</button>
+    </header>
+    <div id="team-status" class="team-status"></div>
+    <button id="btn-leaderboard" class="btn-ghost-small leaderboard-link">🏆 See the full world ranking</button>
+    <input id="explore-search" class="picker-search" type="text" placeholder="Search nations, years (e.g. 2003, New Zealand)...">
+    <div id="explore-list" class="picker-list ratings-list"></div>
+  </section>
+
+  <!-- WORLD RANKING: your team's Elo plotted against the real current table -->
+  <section id="screen-leaderboard" class="screen hidden">
+    <header class="draft-header">
+      <h2>World ranking</h2>
+      <button id="btn-leaderboard-back" class="btn-ghost-small">Back</button>
+    </header>
+    <p class="leaderboard-caption">Your team, plotted against the real current Elo of every 2027 World Cup nation.</p>
+    <div id="leaderboard-list" class="leaderboard-list"></div>
+
+    <div id="global-leaderboard-section" class="global-leaderboard-section hidden">
+      <p class="leaderboard-caption">Every Undefeated XV team, ranked against each other.</p>
+      <div id="global-leaderboard-list" class="picker-list ratings-list"></div>
+    </div>
+  </section>
+
+  <!-- DAILY CHALLENGE RESULT -->
+  <section id="screen-daily-result" class="screen wide-screen hidden">
+    <div class="panel end-panel daily-result-panel">
+      <h2 id="daily-result-title"></h2>
+      <p class="daily-result-score-label">Squad rating</p>
+      <p id="daily-result-score" class="daily-result-score"></p>
+      <div id="daily-result-squad" class="slots-list daily-result-squad"></div>
+      <div id="daily-result-match" class="result-row hidden"></div>
+      <div id="daily-result-grid" class="daily-result-grid"></div>
+      <p id="daily-result-streak" class="daily-result-streak"></p>
+      <div class="end-actions">
+        <button id="btn-daily-share" class="btn btn-ghost">📋 Share result</button>
+        <button id="btn-daily-back" class="btn btn-primary btn-gold">Back home</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATCH RESULT -->
+  <section id="screen-end" class="screen hidden">
+    <div class="panel end-panel">
+      <h2 id="end-title"></h2>
+      <p id="end-subtitle"></p>
+      <div id="end-log" class="result-log"></div>
+      <div id="save-team-form" class="save-team-form hidden">
+        <input id="save-team-name-input" type="text" placeholder="Name your team..." maxlength="40">
+        <button id="btn-save-team-confirm" class="btn btn-primary">Confirm</button>
+      </div>
+      <div class="end-actions">
+        <button id="btn-save-team" class="btn btn-ghost">💾 Save team</button>
+        <button id="btn-play-another" class="btn btn-primary btn-gold">Play another match</button>
+        <button id="btn-restart" class="btn btn-ghost">New team</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="config.js?v=1785637084"></script>
+<script src="backend.js?v=1785637084"></script>
+<script src="main.js?v=1785637084"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "2007": {
+    "pools": [
+      {"pool": "A", "standings": ["South Africa", "England", "Tonga", "Samoa", "USA"]},
+      {"pool": "B", "standings": ["Australia", "Fiji", "Wales", "Japan", "Canada"]},
+      {"pool": "C", "standings": ["New Zealand", "Scotland", "Italy", "Romania", "Portugal"]},
+      {"pool": "D", "standings": ["Argentina", "France", "Ireland", "Georgia", "Namibia"]}
+    ],
+    "quarterfinals": [
+      {"winner": "England", "loser": "Australia"},
+      {"winner": "France", "loser": "New Zealand"},
+      {"winner": "South Africa", "loser": "Fiji"},
+      {"winner": "Argentina", "loser": "Scotland"}
+    ],
+    "semifinals": [
+      {"winner": "England", "loser": "France"},
+      {"winner": "South Africa", "loser": "Argentina"}
+    ],
+    "final": {"winner": "South Africa", "loser": "England"}
+  },
+  "2011": {
+    "pools": [
+      {"pool": "A", "standings": ["New Zealand", "France", "Tonga", "Canada", "Japan"]},
+      {"pool": "B", "standings": ["England", "Argentina", "Scotland", "Georgia", "Romania"]},
+      {"pool": "C", "standings": ["Ireland", "Australia", "Italy", "USA", "Russia"]},
+      {"pool": "D", "standings": ["South Africa", "Wales", "Samoa", "Fiji", "Namibia"]}
+    ],
+    "quarterfinals": [
+      {"winner": "Wales", "loser": "Ireland"},
+      {"winner": "France", "loser": "England"},
+      {"winner": "Australia", "loser": "South Africa"},
+      {"winner": "New Zealand", "loser": "Argentina"}
+    ],
+    "semifinals": [
+      {"winner": "France", "loser": "Wales"},
+      {"winner": "New Zealand", "loser": "Australia"}
+    ],
+    "final": {"winner": "New Zealand", "loser": "France"}
+  },
+  "2015": {
+    "pools": [
+      {"pool": "A", "standings": ["Australia", "Wales", "England", "Fiji", "Uruguay"]},
+      {"pool": "B", "standings": ["South Africa", "Scotland", "Japan", "Samoa", "USA"]},
+      {"pool": "C", "standings": ["New Zealand", "Argentina", "Tonga", "Georgia", "Namibia"]},
+      {"pool": "D", "standings": ["France", "Ireland", "Italy", "Canada", "Romania"]}
+    ],
+    "quarterfinals": [
+      {"winner": "New Zealand", "loser": "France"},
+      {"winner": "Australia", "loser": "Scotland"},
+      {"winner": "Argentina", "loser": "Ireland"},
+      {"winner": "South Africa", "loser": "Wales"}
+    ],
+    "semifinals": [
+      {"winner": "New Zealand", "loser": "Argentina"},
+      {"winner": "Australia", "loser": "South Africa"}
+    ],
+    "final": {"winner": "New Zealand", "loser": "Australia"}
+  },
+  "2019": {
+    "pools": [
+      {"pool": "A", "standings": ["Japan", "Ireland", "Scotland", "Samoa", "Russia"]},
+      {"pool": "B", "standings": ["New Zealand", "South Africa", "Italy", "Namibia", "Canada"]},
+      {"pool": "C", "standings": ["England", "France", "Argentina", "Tonga", "USA"]},
+      {"pool": "D", "standings": ["Wales", "Australia", "Fiji", "Georgia", "Uruguay"]}
+    ],
+    "quarterfinals": [
+      {"winner": "England", "loser": "Australia"},
+      {"winner": "New Zealand", "loser": "Ireland"},
+      {"winner": "Wales", "loser": "France"},
+      {"winner": "South Africa", "loser": "Japan"}
+    ],
+    "semifinals": [
+      {"winner": "England", "loser": "New Zealand"},
+      {"winner": "South Africa", "loser": "Wales"}
+    ],
+    "final": {"winner": "South Africa", "loser": "England"}
+  },
+  "2023": {
+    "pools": [
+      {"pool": "A", "standings": ["France", "New Zealand", "Italy", "Uruguay", "Namibia"]},
+      {"pool": "B", "standings": ["Ireland", "South Africa", "Scotland", "Tonga", "Romania"]},
+      {"pool": "C", "standings": ["Wales", "Fiji", "Australia", "Portugal", "Georgia"]},
+      {"pool": "D", "standings": ["England", "Argentina", "Japan", "Samoa", "Chile"]}
+    ],
+    "quarterfinals": [
+      {"winner": "Argentina", "loser": "Wales"},
+      {"winner": "New Zealand", "loser": "Ireland"},
+      {"winner": "England", "loser": "Fiji"},
+      {"winner": "South Africa", "loser": "France"}
+    ],
+    "semifinals": [
+      {"winner": "New Zealand", "loser": "Argentina"},
+      {"winner": "South Africa", "loser": "England"}
+    ],
+    "final": {"winner": "South Africa", "loser": "New Zealand"}
+  }
+}

@@ -1,0 +1,59 @@
+League-average score per team per match (baseline): 22.56
+Grid-searching K_att, K_def, home_adv (scored by cross-validated, look-ahead-free calibrated Brier score)...
+Chosen K_att=20, K_def=20, home_adv=30 (cross-validated calibrated Brier=0.1864)
+
+Running full attack/defense Elo update over the complete match history...
+
+Attack/Defense split model Brier score (full history, calibrated): 0.1822
+Existing single-Elo system Brier score:                        0.1901
+(Lower is better; both computed the same way -- in-sequence fit, not a held-out backtest.)
+
+Saved 1082 team attack/defense ratings -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\ELOR\data\output\attack_defense_ratings.csv
+
+Top 15 by Net rating:
+                 Team  Attack  Defense   Net  Matches  Imbalance
+         South Africa  1761.7   1801.3 563.0      871      -39.6
+          New Zealand  1733.1   1727.2 460.3     1247        5.9
+               France  1764.6   1691.1 455.7      928       73.5
+              England  1729.6   1702.0 431.6      876       27.6
+              Ireland  1711.6   1717.9 429.5      784       -6.3
+             Scotland  1710.2   1712.7 422.9      828       -2.5
+            Argentina  1743.5   1665.5 409.0      612       78.0
+            Australia  1689.2   1669.6 358.8     1076       19.6
+British & Irish Lions  1629.3   1715.0 344.3      497      -85.7
+                 Fiji  1654.8   1649.1 303.9      442        5.7
+    Junior All Blacks  1639.9   1663.7 303.6       23      -23.8
+                Italy  1613.3   1671.3 284.6      500      -58.0
+     Maori All Blacks  1631.1   1642.9 274.0       25      -11.8
+                Wales  1631.6   1640.8 272.4      851       -9.2
+                Japan  1643.2   1626.4 269.6      452       16.8
+
+Imbalance leaderboards restricted to 50+ matches (201 of 1082 teams qualify) -- imbalance on a handful of games is mostly noise, not signal.
+
+Attack-heavy, defense-weak:
+              Team  Matches  Attack  Defense  Imbalance
+        Barbarians       62  1678.1   1574.8      103.3
+       Golden Cats       55  1511.7   1425.1       86.6
+             Spain      305  1607.9   1525.2       82.7
+         Argentina      612  1743.5   1665.5       78.0
+Northampton Saints      148  1577.7   1501.4       76.3
+            France      928  1764.6   1691.1       73.5
+        Madagascar       55  1548.6   1480.6       68.0
+           Hungary       97  1425.4   1368.3       57.1
+             Blues      342  1569.3   1517.9       51.4
+         Crusaders      357  1573.8   1523.4       50.4
+
+Defense-heavy, attack-weak:
+          Team  Matches  Attack  Defense  Imbalance
+Czechoslovakia       77  1370.5   1550.8     -180.3
+ Cardiff Blues      392  1382.7   1522.6     -139.9
+       Borders       55  1344.8   1472.3     -127.5
+        Aironi       56  1384.3   1493.9     -109.6
+          Sale      374  1522.3   1624.8     -102.5
+       Finland       74  1410.6   1511.7     -101.1
+          Peru       56  1420.8   1521.1     -100.3
+       Moldova       99  1400.3   1496.7      -96.4
+     Hong Kong      175  1475.2   1568.7      -93.5
+          Lyon      120  1484.6   1576.4      -91.8
+
+Model meta: {'K_att': 20, 'K_def': 20, 'home_advantage_points': 30, 'baseline_score': np.float64(22.56), 'calibration_coef': 0.009839115495926233, 'calibration_intercept': 0.3355770793688105, 'cv_brier': np.float64(0.1864), 'full_history_brier': 0.1822}

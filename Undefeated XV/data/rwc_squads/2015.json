@@ -1,0 +1,5178 @@
+[
+  {
+    "name": "James Hanson",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Stephen Moore",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 96,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tatafu Polota-Nau",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 54,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Greg Holmes",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sekope Kepu",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 56,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Scott Sio",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "James Slipper",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 68,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Toby Smith",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Carter",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kane Douglas",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dean Mumm",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rob Simmons",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 53,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Will Skelton",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Scott Fardy",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michael Hooper",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sean McMahon",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "David Pocock",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben McCalman",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Wycliff Palu",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 56,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Will Genia",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nick Phipps",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Quade Cooper",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 57,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Bernard Foley",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kurtley Beale",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 53,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matt Giteau",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 96,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tevita Kuridrani",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matt To'omua",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Adam Ashley-Cooper",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 108,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rob Horne",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Drew Mitchell",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 65,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Henry Speight",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Tomane",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Israel Folau",
+    "nation": "Australia",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jamie George",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rob Webber",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tom Youngs",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kieran Brookes",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dan Cole",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 52,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Marler",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mako Vunipola",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "David Wilson",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "George Kruis",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Launchbury",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Courtney Lawes",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Geoff Parling",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "James Haskell",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Chris Robshaw",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 39,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tom Wood",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nick Easter",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 52,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben Morgan",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Billy Vunipola",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Danny Care",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 52,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richard Wigglesworth",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben Youngs",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 49,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Owen Farrell",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "George Ford",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Brad Barritt",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Burgess",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jonathan Joseph",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Henry Slade",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jonny May",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jack Nowell",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Anthony Watson",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mike Brown",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 39,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alex Goode",
+    "nation": "England",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sunia Koto",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Talemaitoga Tuapati",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viliame Veikoso",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lee Roy Atalifo",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Isei Colati",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Taniela Koroi",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Campese Ma'afu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Peni Ravai",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Manasa Saulo",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tevita Cavubati",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leone Nakarawa",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Api Ratuniyarawa",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nemia Soqeta",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Akapusi Qera",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Malakai Ravulo",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dominiko Waqaniburotu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Peceli Yato",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sakiusa Matadigo",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Netani Talei",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nemia Kenatale",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nikola Matawalu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Henry Seniloli",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Josh Matavesi",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben Volavola",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Levani Botia",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vereniki Goneva",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gabiriele Lovobalavu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nemani Nadolo",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Timoci Nagusa",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Waisea Nayacalevu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Asaeli Tikoirotuma",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kini Murimurivalu",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Metuisela Talebula",
+    "nation": "Fiji",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Germán Kessler",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nicolás Klappenbach",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Carlos Arboleya",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alejo Corral",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Oscar Durán",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mario Sagario",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mateo Sanguinetti",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Franco Lamanna",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mathias Palomeque",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Santiago Vilaseca",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jorge Zerbino",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Agustín Alonso",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fernando Bascou",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matías Beer",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan de Freitas",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Manuel Gaminara",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Diego Magno",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 49,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alejandro Nieto",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alejo Durán",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Agustín Ormaechea",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Felipe Berchesi",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Manuel Blengio",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joaquín Prada",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alberto Román",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrés Vilaseca",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Francisco Bulanti",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jerónimo Etcheverry",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 42,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Santiago Gibernau",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leandro Leivas",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gastón Mieres",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rodrigo Silva",
+    "nation": "Uruguay",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Scott Baldwin",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ken Owens",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tomas Francis",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paul James",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 62,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Aaron Jarvis",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gethin Jenkins",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 116,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Samson Lee",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jake Ball",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Luke Charteris",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 57,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Bradley Davies",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dominic Day",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alun Wyn Jones",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 90,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "James King",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dan Lydiate",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ross Moriarty",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Justin Tipuric",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Warburton",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 55,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Taulupe Faletau",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 48,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gareth Davies",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mike Phillips",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 94,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lloyd Williams",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gareth Anscombe",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dan Biggar",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rhys Priestland",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Cory Allen",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "James Hook",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 78,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tyler Morgan",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jamie Roberts",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 70,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Scott Williams",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hallam Amos",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alex Cuthbert",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "George North",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 51,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eli Walker",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matthew Morgan",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Liam Williams",
+    "nation": "Wales",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shota Horie",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Takeshi Kizu",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hiroki Yuhara",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kensuke Hatakeyama",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 68,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Keita Inagaki",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Masataka Mikami",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hiroshi Yamashita",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 45,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shoji Ito",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shinya Makabe",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hitoshi Ono",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 94,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Luke Thompson",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 58,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michael Broadhurst",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Justin Ives",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michael Leitch",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hendrik Tui",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Koliniasi Holani",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Amanaki Mafi",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Atsushi Hiwasa",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fumiaki Tanaka",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 49,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Harumichi Tatekawa",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kosei Ono",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kotaro Matsushima",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Male Sa'u",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Yu Tamura",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Craig Wing",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Yoshikazu Fujita",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kenki Fukuoka",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Karne Hesketh",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Toshiaki Hirose",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Akihito Yamada",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ayumu Goromaru",
+    "nation": "Japan",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 52,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ole Avei",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Manu Leiataua",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Motu Matu'u",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viliamu Afatia",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jake Grey",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Census Johnston",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 48,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Anthony Perenise",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sakaria Taulafo",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Filo Paulo",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Tekori",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kane Thompson",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Maurie Fa'asavalu",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alafoti Faosiliva",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jack Lam",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Faifili Levave",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ofisa Treviranus",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "TJ Ioane",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sanele Vavae Tuilagi",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vavao Afemai",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kahn Fotuali'i",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Patrick Fa'apale",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tusi Pisi",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michael Stanley",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rey Lee-Lo",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johnny Leota",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paul Perez",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "George Pisi",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fa'atoina Autagavaia",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ken Pisi",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alesana Tuilagi",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tim Nanai-Williams",
+    "nation": "Samoa",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fraser Brown",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kevin Bryce",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ross Ford",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 89,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alasdair Dickinson",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ryan Grant",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "WP Nel",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gordon Reid",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rory Sutherland",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jon Welsh",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Grant Gilchrist",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jonny Gray",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richie Gray",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tim Swinson",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Blair Cowan",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "John Hardie",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alasdair Strokosch",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ryan Wilson",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "David Denton",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Josh Strauss",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Hidalgo-Clyne",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Greig Laidlaw",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Henry Pyrgos",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Finn Russell",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Duncan Weir",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mark Bennett",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Peter Horne",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matt Scott",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richie Vernon",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sean Lamont",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 97,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sean Maitland",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tommy Seymour",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tim Visser",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Stuart Hogg",
+    "nation": "Scotland",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Schalk Brits",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Bismarck du Plessis",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 73,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Adriaan Strauss",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 48,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jannie du Plessis",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 64,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Frans Malherbe",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tendai Mtawarira",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 68,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Trevor Nyakane",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Coenie Oosthuizen",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lood de Jager",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pieter-Steph du Toit",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eben Etzebeth",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Victor Matfield",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 123,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Willem Alberts",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Schalk Burger",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 79,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Siya Kolisi",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Francois Louw",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Duane Vermeulen",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fourie du Preez",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 70,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rudy Paige",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ruan Pienaar",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 84,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pat Lambie",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 44,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Handré Pollard",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Morné Steyn",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 59,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Damian de Allende",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jean de Villiers",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 107,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jesse Kriel",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jan Serfontein",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Bryan Habana",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 110,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lwazi Mvovo",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "JP Pietersen",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Zane Kirchner",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Willie le Roux",
+    "nation": "South Africa",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Zach Fenoglio",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Phil Thiel",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Chris Baumann",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eric Fry",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Olive Kilifi",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Titi Lamositele",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matekitonga Moeakiola",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Taufete'e",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Cam Dolan",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Greg Peterson",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hayden Smith",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Louis Stanfill",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 55,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrew Durutalo",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matt Trouville",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alastair McFarland",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "John Quill",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Danny Barrett",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Samu Manoa",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Niku Kruger",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mike Petri",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 54,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "AJ MacGinty",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shalom Suniula",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Seamus Kelly",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Folau Niua",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Thretton Palamo",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrew Suniula",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Takudzwa Ngwenya",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Blaine Scully",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Zack Test",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Brett Thompson",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Chris Wyles",
+    "nation": "United States",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Agustín Creevy",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Julián Montoya",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Marcos Ayerza",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Figallo",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Santiago García Botta",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ramiro Herrera",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lucas Noguera Paz",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Pablo Orlandi",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nahuel Tetaz Chaparro",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matías Alemanno",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mariano Galarza",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tomás Lavanini",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Guido Petti",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Martín Fernández Lobbe",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 64,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Manuel Leguizamón",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 62,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pablo Matera",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Javier Ortega Desio",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Facundo Isa",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leonardo Senatore",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tomás Cubelli",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Martín Landajo",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Santiago González Iglesias",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nicolás Sánchez",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Marcelo Bosch",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jerónimo de la Fuente",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Martín Hernández",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 53,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matías Moroni",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Pablo Socino",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Horacio Agulla",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Santiago Cordero",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Juan Imhoff",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lucas González Amorosino",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joaquín Tuculet",
+    "nation": "Argentina",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jaba Bregvadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shalva Mamukashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Simon Maisuradze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kakha Asieshvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Levan Chilachava",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Davit Kubriashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mikheil Nariashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Anton Peikrishvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Davit Zirakashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Chkhaidze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 85,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Levan Datunashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 71,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Konstantin Mikautadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Nemsadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 51,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mamuka Gorgodze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 61,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viktor Kolelishvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Shalva Sutiashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 49,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Tkhilaishvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lasha Lomidze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Begadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vazha Khutsishvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vasil Lobzhanidze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lasha Khmaladze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 39,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lasha Malaghuradze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 58,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Davit Kacharava",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 83,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Merab Sharikadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tamaz Mchedlidze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Aptsiauri",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Muraz Giorgadze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giorgi Pruidze",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alexander Todua",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 48,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Merab Kvirikashvili",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 85,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Beka Tsiklauri",
+    "nation": "Georgia",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Torsten van Jaarsveld",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Louis van der Westhuizen",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Aranos Coetzee",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "AJ de Klerk",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jaco Engels",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Raoul Larson",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johnny Redelinghuys",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Casper Viviers",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tjiuee Uanivi",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Janco Venter",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Renaldo Bothma",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jacques Burger",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Wian Conradie",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tinus du Plessis",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 44,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rohan Kitshoff",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leneve Damens",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "PJ van Lill",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 39,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eniell Buitendag",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eugene Jantjies",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 45,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Damian Stevens",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Theuns Kotzé",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Darryl de la Harpe",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johan Deysel",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "JC Greyling",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Danie van Wyk",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Conrad Marais",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "David Philander",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 23,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Heinrich Smit",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Russell van Wyk",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Chrysander Botha",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johann Tromp",
+    "nation": "Namibia",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dane Coles",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Keven Mealamu",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 126,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Codie Taylor",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Wyatt Crockett",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Charlie Faumuina",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben Franks",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Owen Franks",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 72,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pauliasi Manu",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Moody",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tony Woodcock",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 115,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Brodie Retallick",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Luke Romano",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Whitelock",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 66,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sam Cane",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jerome Kaino",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richie McCaw",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 142,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Liam Messam",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 42,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kieran Read",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 77,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Victor Vito",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tawera Kerr-Barlow",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "TJ Perenara",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Aaron Smith",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Beauden Barrett",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dan Carter",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 106,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Colin Slade",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Malakai Fekitoa",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ma'a Nonu",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 97,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Conrad Smith",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 88,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sonny Bill Williams",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nehe Milner-Skudder",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Waisake Naholo",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Julian Savea",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ben Smith",
+    "nation": "New Zealand",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Aleki Lutui",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paul Ngauamo",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Elvis Taione",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Halani Aulika",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tevita Mailau",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sila Puafisi",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sona Taumalolo",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Soane Tongaʻuiha",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Uili Koloʻofai",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tukulua Lokotui",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Steve Mafi",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joe Tuineau",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sione Kalamafoni",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nili Latu",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jack Ram",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hale T-Pole",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Opeti Fonua",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viliami Maʻafu",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Samisoni Fisilau",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sosefo Maʻake",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sonatane Takulua",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Latiume Fosita",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kurt Morath",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sione Piukala",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Siale Piutau",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viliami Tahituʻa",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "David Halaifonua",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "William Helu",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fetuʻu Vainikolo",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Telusa Veainu",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vunga Lilo",
+    "nation": "Tonga",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ray Barkwill",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Aaron Carpenter",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 67,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Benoît Piffero",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Hubert Buydens",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jake Ilnicki",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Djustice Sears-Duru",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrew Tiedemann",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Doug Wooldridge",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Brett Beukeboom",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jamie Cudmore",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Evan Olmstead",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nanyak Dala",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Kyle Gilmour",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "John Moonlight",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jebb Sinclair",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 39,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tyler Ardron",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richard Thorpe",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 6,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Phil Mack",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jamie Mackenzie",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gordon McRorie",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nathan Hirayama",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Liam Underwood",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nick Blevins",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Connor Braid",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ciaran Hearn",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 45,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pat Parfrey",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Conor Trainor",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jeff Hassler",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Phil Mackenzie",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "D. T. H. van der Merwe",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matt Evans",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Harry Jones",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "James Pritchard",
+    "nation": "Canada",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 61,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Guilhem Guirado",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 34,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Benjamin Kayser",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 33,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dimitri Szarzewski",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 81,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Uini Atonio",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eddy Ben Arous",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vincent Debaty",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nicolas Mas",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 80,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rabah Slimani",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alexandre Flanquart",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 15,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Yoann Maestri",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 38,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Pascal Papé",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 61,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Thierry Dusautoir",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 76,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Bernard Le Roux",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Yannick Nyanga",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Fulgence Ouedraogo",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Damien Chouly",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Louis Picamoles",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rory Kockott",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Morgan Parra",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 61,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sébastien Tillous-Borde",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 16,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Frédéric Michalak",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 73,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rémi Talès",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mathieu Bastareaud",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alexandre Dumoulin",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gaël Fickou",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Wesley Fofana",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 35,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rémy Grosso",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sofiane Guitoune",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Yoann Huget",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Noa Nakaitaci",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 4,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Brice Dulin",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Scott Spedding",
+    "nation": "France",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rory Best",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 85,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Seán Cronin",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 45,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Richardt Strauss",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tadhg Furlong",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Cian Healy",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 51,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jack McGrath",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 20,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mike Ross",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 52,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Nathan White",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Iain Henderson",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mike McCarthy",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paul O'Connell",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 104,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Donnacha Ryan",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Devin Toner",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Chris Henry",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jordi Murphy",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Seán O'Brien",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Peter O'Mahony",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 32,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rhys Ruddock",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jamie Heaslip",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 75,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Isaac Boss",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Conor Murray",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eoin Reddan",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 64,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paddy Jackson",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ian Madigan",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johnny Sexton",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 53,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Darren Cave",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Keith Earls",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 41,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Robbie Henshaw",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 12,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Jared Payne",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tommy Bowe",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 63,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Luke Fitzgerald",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 30,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dave Kearney",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 10,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Simon Zebo",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Rob Kearney",
+    "nation": "Ireland",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 63,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leonardo Ghiraldini",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 78,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Davide Giazzon",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrea Manici",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 13,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Matías Agüero",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 36,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Martin Castrogiovanni",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 113,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dario Chistolini",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Lorenzo Cittadini",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 40,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alberto De Marchi",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 28,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrea Lovotti",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michele Rizzo",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Valerio Bernabò",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 25,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Joshua Furno",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Marco Fuser",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 5,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Quintin Geldenhuys",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 57,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mauro Bergamasco",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 104,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Simone Favaro",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 24,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Francesco Minto",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Samuela Vunisa",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 8,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alessandro Zanni",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 90,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sergio Parisse",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 113,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Edoardo Gori",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 43,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Guglielmo Palazzani",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 11,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Marcello Violi",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 2,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tommaso Allan",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Carlo Canna",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Enrico Bacchin",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 3,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tommaso Benvenuti",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 31,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michele Campagnaro",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Gonzalo García",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 37,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Leonardo Sarto",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Giovanbattista Venditti",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 29,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michele Visentin",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrea Masi",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 94,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Luke McLean",
+    "nation": "Italy",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 71,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Eugen Căpățână",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 18,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrei Rădoi",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 46,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Otar Turashvili",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Hooker",
+    "caps": 21,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mihai Lazăr",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paulică Ion",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 70,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Horațiu Pungea",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 26,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Alexandru Țăruș",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 7,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Andrei Ursache",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Prop",
+    "caps": 22,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Marius Antonescu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 9,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Valentin Popârlan",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 47,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Valentin Ursache",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 60,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Johan van Heerden",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Lock",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Stelian Burcea",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 50,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Viorel Lucaci",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 42,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mihai Macovei",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Flanker",
+    "caps": 64,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Daniel Carpo",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 51,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ovidiu Tonița",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 70,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Vlad Nistor",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Number 8",
+    "caps": 14,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Tudorel Bratu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 0,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Valentin Calafeteanu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 73,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Florin Surugiu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Scrum-half",
+    "caps": 51,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Dănuț Dumbravă",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 72,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Michael Wiringi",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Fly-half",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Csaba Gál",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 84,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Paula Kinikinilau",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Florin Vlaicu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Centre",
+    "caps": 81,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Adrian Apostol",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 19,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Ionuț Botezatu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Florin Ioniță",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 17,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Mădălin Lemnaru",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Wing",
+    "caps": 27,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Cătălin Fercu",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 80,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  },
+  {
+    "name": "Sabin Strătilă",
+    "nation": "Romania",
+    "year": 2015,
+    "position_raw": "Fullback",
+    "caps": 1,
+    "source_notes": "2015 Rugby World Cup squads, Wikipedia"
+  }
+]

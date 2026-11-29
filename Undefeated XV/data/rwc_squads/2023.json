@@ -1,0 +1,5602 @@
+[
+  {
+    "name": "Dane Coles",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 87
+  },
+  {
+    "name": "Samisoni Taukei'aho",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Codie Taylor",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 79
+  },
+  {
+    "name": "Ethan de Groot",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Nepo Laulala",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Tyrel Lomax",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Fletcher Newell",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ofa Tu'ungafasi",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Tamaiti Williams",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Scott Barrett",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Brodie Retallick",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 103
+  },
+  {
+    "name": "Tupou Vaa'i",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Sam Whitelock",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 146
+  },
+  {
+    "name": "Ethan Blackadder",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Sam Cane (c)",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 90
+  },
+  {
+    "name": "Shannon Frizell",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Luke Jacobson",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Dalton Papalii",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Ardie Savea",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Finlay Christie",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Cam Roigard",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Aaron Smith",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 119
+  },
+  {
+    "name": "Beauden Barrett",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 116
+  },
+  {
+    "name": "Damian McKenzie",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Richie Mo'unga",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Jordie Barrett",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "David Havili",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Rieko Ioane",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Anton Lienert-Brown",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Caleb Clarke",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Leicester Fainga'anuku",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Emoni Narawa",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Mark Tele'a",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Will Jordan",
+    "nation": "New Zealand",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Pierre Bourgarit",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Julien Marchand",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Peato Mauvaka",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Dorian Aldegheri",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Uini Atonio",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Cyril Baille",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Sipili Falatea",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jean-Baptiste Gros",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Reda Wardi",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Bastien Chalureau",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Thibaud Flament",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Romain Taofifenua",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Paul Willemse",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Cameron Woki",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Grégory Alldritt",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Paul Boudehent",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "François Cros",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Anthony Jelonch",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Sekou Macalou",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Charles Ollivon",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Baptiste Couilloud",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Antoine Dupont (c)",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Maxime Lucu",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Antoine Hastoy",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Matthieu Jalibert",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Jonathan Danty",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Gaël Fickou",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 81
+  },
+  {
+    "name": "Yoram Moefana",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Arthur Vincent",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Louis Bielle-Biarrey",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Damian Penaud",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Gabin Villière",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Melvyn Jaminet",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Thomas Ramos",
+    "nation": "France",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Luca Bigi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Hame Faiva",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Marco Manfredi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Giacomo Nicotera",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Pietro Ceccarelli",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Simone Ferrari",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Danilo Fischetti",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Ivan Nemer",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Marco Riccioni",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Federico Zani",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Niccolò Cannone",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Dino Lamb",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Federico Ruzza",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Dave Sisi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Lorenzo Cannone",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Toa Halafihi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Michele Lamaro (c)",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Sebastian Negri",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Giovanni Pettinelli",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Manuel Zuliani",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Alessandro Fusco",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Alessandro Garbisi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Martin Page-Relo",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Stephen Varney",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Tommaso Allan",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Giacomo Da Re",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Paolo Garbisi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Ignacio Brex",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Luca Morisi",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Pierre Bruno",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Monty Ioane",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Paolo Odogwu",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Ange Capuozzo",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Lorenzo Pani",
+    "nation": "Italy",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Facundo Gattas",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Germán Kessler",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Guillermo Pujadas",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Diego Arbelo",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Matías Benítez",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Ignacio Péculo",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Reinaldo Piussi",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Mateo Sanguinetti",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 80
+  },
+  {
+    "name": "Felipe Aliaga",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Ignacio Dotti",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Manuel Leindekar",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Juan Manuel Rodríguez",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Manuel Ardao",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Lucas Bianchi",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Santiago Civetta",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Carlos Deus",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Manuel Diana",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Eric Dosantos",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Santiago Álvarez",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Santiago Arata",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Agustín Ormaechea",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 56
+  },
+  {
+    "name": "Felipe Berchesi",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Felipe Etcheverry",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Felipe Arcos Pérez",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Tomás Inciarte",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Andrés Vilaseca (c)",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Juan Manuel Alonso",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Bautista Basso",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Ignacio Facciolo",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Nicolás Freitas",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Gastón Mieres",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 82
+  },
+  {
+    "name": "Baltazar Amaya",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Rodrigo Silva",
+    "nation": "Uruguay",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Obert Nortjé",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Torsten van Jaarsveld",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Louis van der Westhuizen",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Jason Benade",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Aranos Coetzee",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Des Sethie",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Haitembu Shikufa",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Casper Viviers",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Tiaan de Klerk",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Adriaan Ludick",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Mahepisa Tjeriko",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Tjiuee Uanivi",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "P. J. van Lill",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 60
+  },
+  {
+    "name": "Adriaan Booysen",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Wian Conradie",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Prince ǃGaoseb",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Richard Hardwick",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Max Katjijeko",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Johan Retief",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Oela Blaauw",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "TC Kisting",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Damian Stevens",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Jacques Theron",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Cliven Loubser",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Tiaan Swanepoel",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "André van den Berg",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Danco Burger",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Johan Deysel (c)",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Alcino Izaacs",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Lloyd Jacobs",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Le Roux Malan",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "JC Greyling",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Gerswin Mouton",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Chad Plato",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Divan Rossouw",
+    "nation": "Namibia",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Malcolm Marx",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Bongi Mbonambi",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Steven Kitshoff",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 76
+  },
+  {
+    "name": "Vincent Koch",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "Frans Malherbe",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Ox Nché",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Trevor Nyakane",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Eben Etzebeth",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 113
+  },
+  {
+    "name": "Jean Kleyn",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Franco Mostert",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Marvin Orie",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "RG Snyman",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Pieter-Steph du Toit",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 71
+  },
+  {
+    "name": "Deon Fourie",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Siya Kolisi (c)",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 77
+  },
+  {
+    "name": "Kwagga Smith",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Marco van Staden",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Duane Vermeulen",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Jasper Wiese",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Loose forward",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Faf de Klerk",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Jaden Hendrikse",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Cobus Reinach",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Grant Williams",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Manie Libbok",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Handré Pollard",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 65
+  },
+  {
+    "name": "Damian Willemse",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Lukhanyo Am",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Damian de Allende",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 73
+  },
+  {
+    "name": "André Esterhuizen",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Jesse Kriel",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Kurt-Lee Arendse",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Cheslin Kolbe",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Makazole Mapimpi",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Canan Moodie",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Willie le Roux",
+    "nation": "South Africa",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 87
+  },
+  {
+    "name": "Rob Herring",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Rónan Kelleher",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Dan Sheehan",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Finlay Bealham",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Tadhg Furlong",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 67
+  },
+  {
+    "name": "Dave Kilcoyne",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Jeremy Loughman",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Tom O'Toole",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Andrew Porter",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 54
+  },
+  {
+    "name": "Ryan Baird",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Tadhg Beirne",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Iain Henderson",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 74
+  },
+  {
+    "name": "Joe McCarthy",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "James Ryan",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Jack Conan",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Caelan Doris",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Peter O'Mahony",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 96
+  },
+  {
+    "name": "Josh van der Flier",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Craig Casey",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Jamison Gibson-Park",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Conor Murray",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 106
+  },
+  {
+    "name": "Ross Byrne",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Jack Crowley",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Johnny Sexton (c)",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 113
+  },
+  {
+    "name": "Bundee Aki",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Robbie Henshaw",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 64
+  },
+  {
+    "name": "Stuart McCloskey",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Garry Ringrose",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 51
+  },
+  {
+    "name": "Keith Earls",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 100
+  },
+  {
+    "name": "Mack Hansen",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "James Lowe",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Hugo Keenan",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Jimmy O'Brien",
+    "nation": "Ireland",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Ewan Ashman",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Dave Cherry",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Johnny Matthews",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Stuart McInally",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "George Turner",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Jamie Bhatti",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Zander Fagerson",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "WP Nel",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 56
+  },
+  {
+    "name": "Pierre Schoeman",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Javan Sebastian",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Rory Sutherland",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Scott Cummings",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Grant Gilchrist",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 65
+  },
+  {
+    "name": "Richie Gray",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Sam Skinner",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Luke Crosbie",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Rory Darge",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Jack Dempsey",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Matt Fagerson",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Jamie Ritchie (c)",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Hamish Watson",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 58
+  },
+  {
+    "name": "George Horne",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Ali Price",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Ben White",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Ben Healy",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Finn Russell",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 72
+  },
+  {
+    "name": "Chris Harris",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Huw Jones",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Cameron Redpath",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Sione Tuipulotu",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Darcy Graham",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Kyle Steyn",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Duhan van der Merwe",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Blair Kinghorn",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 46
+  },
+  {
+    "name": "Ollie Smith",
+    "nation": "Scotland",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Sione Angaʻaelangi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Siua Maile",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Sam Moli",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Paul Ngauamo",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Joe Apikotoa",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Siegfried Fisiʻihoi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Feao Fotuaika",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Tau Koloamatangi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Paula Latu",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Ben Tameifuna",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Siate Tokolahi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Adam Coleman",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Leva Fifita",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Sam Lousi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Steve Mafi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Semisi Paea",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Vaea Fifita",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Penitoa Finau",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Solomone Funaki",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Tanginoa Halaifonua",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Sione Havili Talitui",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Sione Vailanu",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Manu Paea",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Augustine Pulu",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Sonatane Takulua (c)",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "William Havili",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Otumaka Mausia",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Patrick Pellegrini",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Pita Ahki",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Malakai Fekitoa",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "George Moala",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Afusipa Taumoepeau",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Fine Inisi",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Solomone Kata",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Kyren Taumoefolau",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Anzelo Tuitavuki",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Charles Piutau",
+    "nation": "Tonga",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Florin Bărdașu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Ovidiu Cojocaru",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Robert Irimescu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Costel Burțilă",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Thomas Crețu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Gheorghe Gajion",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Alexandru Gordaș",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Iulian Harțig",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Alexandru Savin",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Ștefan Iancu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Marius Iftimiciuc",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Adrian Moțoc",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Cristi Boboc",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Cristi Chirică (c)",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "André Gorin",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Mihai Macovei",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 104
+  },
+  {
+    "name": "Vlad Neculau",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Florian Roșu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Dragoș Ser",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Damian Strătilă",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Alin Conache",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Gabriel Rupanu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Florin Surugiu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 103
+  },
+  {
+    "name": "Tudor Boldor",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Mihai Mureșan",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Luca Nichitean",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Gabriel Pop",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Alexandru Bucur",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Taylor Gontineac",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Mihai Graure",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Tevita Manumua",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Taliaʻuli Sikuea",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Jason Tomane",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Sioeli Lama",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Nicolas Onuțu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Marius Simionescu",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Fonovai Tangimana",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Paul Popoaia",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Hinckley Vaovasa",
+    "nation": "Romania",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Elliot Dee",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Ryan Elias",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Dewi Lake (c)",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Corey Domachowski",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Tomas Francis",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 72
+  },
+  {
+    "name": "Dillon Lewis",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 51
+  },
+  {
+    "name": "Nicky Smith",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Gareth Thomas",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Henry Thomas",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Adam Beard",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Dafydd Jenkins",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Will Rowlands",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Christ Tshiunza",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Taine Basham",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Taulupe Faletau",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 100
+  },
+  {
+    "name": "Dan Lydiate",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 71
+  },
+  {
+    "name": "Jac Morgan (c)",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Tommy Reffell",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Aaron Wainwright",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Gareth Davies",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 69
+  },
+  {
+    "name": "Kieran Hardy",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Tomos Williams",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Gareth Anscombe",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Dan Biggar",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 109
+  },
+  {
+    "name": "Sam Costelow",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Mason Grady",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "George North",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 114
+  },
+  {
+    "name": "Nick Tompkins",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Johnny Williams",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Josh Adams",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 50
+  },
+  {
+    "name": "Rio Dyer",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Louis Rees-Zammit",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Leigh Halfpenny",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 100
+  },
+  {
+    "name": "Liam Williams",
+    "nation": "Wales",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 85
+  },
+  {
+    "name": "Matt Faessler",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Dave Porecki",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Jordan Uelese",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Angus Bell",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Pone Fa'amausili",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Zane Nonggorr",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Blake Schoupp",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "James Slipper",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 131
+  },
+  {
+    "name": "Taniela Tupou",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Richie Arnold",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Nick Frost",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Matt Philip",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Will Skelton (c)",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Langi Gleeson",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Tom Hooper",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Josh Kemeny",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Rob Leota",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Fraser McReight",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Rob Valetini",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Issak Fines-Leleiwasa",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Tate McDermott (c)",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Nic White",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Carter Gordon",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Ben Donaldson",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Lalakai Foketi",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Samu Kerevi",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Izaia Perese",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Jordan Petaia",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Max Jorgensen",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Marika Koroibete",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Mark Nawaqanitawase",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Suliasi Vunivalu",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Andrew Kellaway",
+    "nation": "Australia",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Tevita Ikanivere",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Sam Matavesi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Zuriel Togiatama",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Mesake Doge",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Jone Koroiduadua",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Eroni Mawi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Peni Ravai",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Luke Tagi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 9
+  },
+  {
+    "name": "Samu Tawake",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Emosi Tuqiri",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Te Ahiwaru Cirikidaveta",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Temo Mayanavanua",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Isoa Nasilasila",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Api Ratuniyarawa",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 41
+  },
+  {
+    "name": "Lekima Tagitagivalu",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Levani Botia",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Meli Derenalagi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Viliame Mata",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Vilive Miramira",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Albert Tuisue",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Simione Kuruvoli",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Frank Lomani",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Ratu Peni Matawalu",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Caleb Muntz",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Teti Tela",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Vilimoni Botitu",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Sireli Maqala",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Iosefo Masi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Waisea Nayacalevu (c)",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Semi Radradra",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Josua Tuisova",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Vinaya Habosi",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Kalaveti Ravouvou",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Selestino Ravutaumada",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Jiuta Wainiqolo",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Ilaisa Droasese",
+    "nation": "Fiji",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Shalva Mamukashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 100
+  },
+  {
+    "name": "Luka Nioradze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Tengiz Zamtaradze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Vano Karkadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Nika Abuladze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Irakli Aptsiauri",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Beka Gigashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Guram Gogichashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 39
+  },
+  {
+    "name": "Luka Japaridze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Mikheil Nariashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 73
+  },
+  {
+    "name": "Guram Papidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Lado Chachanidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Nodar Tcheishvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Mikheil Babunashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Lasha Jaiani",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Konstantin Mikautadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 84
+  },
+  {
+    "name": "Mikheil Gachechiladze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Otar Giorgadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Beka Gorgadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 40
+  },
+  {
+    "name": "Luka Ivanishvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Tornike Jalagonia",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Beka Saghinadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 36
+  },
+  {
+    "name": "Giorgi Tsutskiridze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Gela Aprasidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Vasil Lobzhanidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 78
+  },
+  {
+    "name": "Tengiz Peranidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Tedo Abzhandadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 43
+  },
+  {
+    "name": "Luka Matkava",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Tornike Kakhoidze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Giorgi Kveseladze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 48
+  },
+  {
+    "name": "Merab Sharikadze (c)",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 96
+  },
+  {
+    "name": "Demur Tapladze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 28
+  },
+  {
+    "name": "Mirian Modebadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Otar Lashkhi",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Aka Tabutsadze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Alexander Todua",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 108
+  },
+  {
+    "name": "Lasha Khmaladze",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 96
+  },
+  {
+    "name": "Davit Niniashvili",
+    "nation": "Georgia",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Lionel Campergue",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Duarte Diniz",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Mike Tadjer",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Anthony Alves",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Francisco Bruno",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "David Costa",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Francisco Fernandes",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 44
+  },
+  {
+    "name": "Diogo Hasse Ferreira",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "António Machado Santos",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Martim Bello",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Steevy Cerqueira",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "José Madeira",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 32
+  },
+  {
+    "name": "Duarte Torgal",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Thibault de Freitas",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "João Granate",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Nicolas Martins",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Manuel Picão",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Rafael Simões",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "David Wallis",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "João Bello",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Pedro Lucas",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Samuel Marques",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Joris Moura",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Jerónimo Portela",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Tomás Appleton (c)",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 62
+  },
+  {
+    "name": "Pedro Bettencourt",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "José Lima",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 55
+  },
+  {
+    "name": "Rodrigo Marta",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Vincent Pinto",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Manuel Cardoso Pinto",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Raffaele Storti",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Simão Bento",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Nuno Sousa Guedes",
+    "nation": "Portugal",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Theo Dan",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Jamie George",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 79
+  },
+  {
+    "name": "Jack Walker",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Dan Cole",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 102
+  },
+  {
+    "name": "Ellis Genge (c)",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 52
+  },
+  {
+    "name": "Joe Marler",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 82
+  },
+  {
+    "name": "Bevan Rodd",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Kyle Sinckler",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 63
+  },
+  {
+    "name": "Will Stuart",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Ollie Chessum",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Maro Itoje",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Courtney Lawes (c)",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 100
+  },
+  {
+    "name": "George Martin",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "David Ribbans",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Tom Curry",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 45
+  },
+  {
+    "name": "Ben Earl",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Lewis Ludlam",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Sam Underhill",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Jack Willis",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Billy Vunipola",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 70
+  },
+  {
+    "name": "Danny Care",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 90
+  },
+  {
+    "name": "Alex Mitchell",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Jack van Poortvliet",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Ben Youngs",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 124
+  },
+  {
+    "name": "Owen Farrell (c)",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 107
+  },
+  {
+    "name": "George Ford",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 85
+  },
+  {
+    "name": "Marcus Smith",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Elliot Daly",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 59
+  },
+  {
+    "name": "Ollie Lawrence",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Joe Marchant",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Manu Tuilagi",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Max Malins",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Jonny May",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 72
+  },
+  {
+    "name": "Anthony Watson",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 56
+  },
+  {
+    "name": "Henry Arundell",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Freddie Steward",
+    "nation": "England",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Shota Horie",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 72
+  },
+  {
+    "name": "Kosuke Horikoshi",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Atsushi Sakate",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Asaeli Ai Valu",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Sione Halasili",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Keita Inagaki",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 49
+  },
+  {
+    "name": "Koo Ji-won",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Shinnosuke Kakinaga",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Craig Millar",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jack Cornelsen",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Warner Dearns",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Amato Fakatava",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Uwe Helu",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "James Moore",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Amanaki Saumaki",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Shota Fukui",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Ben Gunter",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Kazuki Himeno (c)",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 29
+  },
+  {
+    "name": "Lappies Labuschagné",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Michael Leitch",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 80
+  },
+  {
+    "name": "Kanji Shimokawa",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Kenta Fukuda",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Yutaka Nagare",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 34
+  },
+  {
+    "name": "Naoto Saito",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Jumpei Ogura",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Rikiya Matsuda",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 33
+  },
+  {
+    "name": "Lee Seung-sin",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Ryoto Nakamura",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Shōgo Nakano",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Dylan Riley",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Tomoki Osada",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Ryohei Yamanaka",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Siosaia Fifita",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Lomano Lemeki",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Semisi Masirewa",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Jone Naikabula",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Kotaro Matsushima",
+    "nation": "Japan",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 51
+  },
+  {
+    "name": "Agustín Creevy",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 101
+  },
+  {
+    "name": "Julián Montoya (c)",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 89
+  },
+  {
+    "name": "Ignacio Ruiz",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Eduardo Bello",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Thomas Gallo",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 17
+  },
+  {
+    "name": "Francisco Gómez Kodela",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 31
+  },
+  {
+    "name": "Joel Sclavi",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Nahuel Tetaz Chaparro",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 78
+  },
+  {
+    "name": "Mayco Vivas",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Matías Alemanno",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 87
+  },
+  {
+    "name": "Tomás Lavanini",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 82
+  },
+  {
+    "name": "Lucas Paulos",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Guido Petti",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 75
+  },
+  {
+    "name": "Pedro Rubiolo",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Rodrigo Bruni",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Juan Martín González",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Santiago Grondona",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Facundo Isa",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Marcos Kremer",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 57
+  },
+  {
+    "name": "Pablo Matera",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 95
+  },
+  {
+    "name": "Joaquín Oviedo",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Lautaro Bazán",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Gonzalo Bertranou",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Tomás Cubelli",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 89
+  },
+  {
+    "name": "Santiago Carreras",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 35
+  },
+  {
+    "name": "Nicolás Sánchez",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 98
+  },
+  {
+    "name": "Santiago Chocobares",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Lucio Cinti",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Jerónimo de la Fuente",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 76
+  },
+  {
+    "name": "Matías Moroni",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 74
+  },
+  {
+    "name": "Emiliano Boffelli",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 53
+  },
+  {
+    "name": "Mateo Carreras",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Juan Imhoff",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 42
+  },
+  {
+    "name": "Rodrigo Isgró",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Martín Bogado",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 2
+  },
+  {
+    "name": "Juan Cruz Mallía",
+    "nation": "Argentina",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Seilala Lam",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Sama Malolo",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Ray Niuia",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Luteru Tolai",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Michael Alaalatoa (c)",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Paul Alo-Emile",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Charlie Faumuina",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "James Lay",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Jordan Lay",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 26
+  },
+  {
+    "name": "Brian Alainu'uese",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Theo McFarland",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Sam Slade",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 4
+  },
+  {
+    "name": "Chris Vui (c)",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "So'otala Fa'aso'o",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Miracle Faiʻilagi",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Fritz Lee",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Steve Luatua",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Alamanda Motuga",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Taleni Seu",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Jordan Taufua",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Ere Enari",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Melani Matavao",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 13
+  },
+  {
+    "name": "Jonathan Taumateine",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Christian Leali'ifano",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 3
+  },
+  {
+    "name": "Lima Sopoaga",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "D'Angelo Leuila",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Tumua Manu",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 7
+  },
+  {
+    "name": "Duncan Paia'aua",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "UJ Seuteni",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Nigel Ah Wong",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ed Fidow",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Neria Fomai",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Ben Lam",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Danny Toala",
+    "nation": "Samoa",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 8
+  },
+  {
+    "name": "Augusto Böhme",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Tomás Dussaillant",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 37
+  },
+  {
+    "name": "Diego Escobar",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Hooker",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Javier Carrasco",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Matías Dittus",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Iñaki Gurruchaga",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Esteban Inostroza",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Vittorio Lastra",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 22
+  },
+  {
+    "name": "Salvador Lues",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Prop",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  },
+  {
+    "name": "Javier Eissmann",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 21
+  },
+  {
+    "name": "Pablo Huete",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 30
+  },
+  {
+    "name": "Santiago Pedrero",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Augusto Sarmiento",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Lock",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Alfonso Escobar",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 18
+  },
+  {
+    "name": "Raimundo Martínez",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 10
+  },
+  {
+    "name": "Thomas Orchard",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Clemente Saavedra",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 20
+  },
+  {
+    "name": "Martín Sigren (c)",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 27
+  },
+  {
+    "name": "Ignacio Silva",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Back row",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 38
+  },
+  {
+    "name": "Lukas Carvallo",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 6
+  },
+  {
+    "name": "Nicolás Herreros",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 5
+  },
+  {
+    "name": "Marcelo Torrealba",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "Benjamín Videla",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Scrum-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 0
+  },
+  {
+    "name": "Rodrigo Fernández",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 23
+  },
+  {
+    "name": "Santiago Videla",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Fly-half",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 25
+  },
+  {
+    "name": "Pablo Casas",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 15
+  },
+  {
+    "name": "Matías Garafulic",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 12
+  },
+  {
+    "name": "José Ignacio Larenas",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 47
+  },
+  {
+    "name": "Domingo Saavedra",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Centre",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 24
+  },
+  {
+    "name": "Cristóbal Game Jiménez",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 1
+  },
+  {
+    "name": "Nicolás Garafulic",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 19
+  },
+  {
+    "name": "Franco Velarde",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Wing",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 16
+  },
+  {
+    "name": "Iñaki Ayarza",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 14
+  },
+  {
+    "name": "Francisco Urroz",
+    "nation": "Chile",
+    "year": 2023,
+    "position_raw": "Fullback",
+    "source_notes": "2023 Rugby World Cup squads, Wikipedia",
+    "caps": 11
+  }
+]

@@ -68,3 +68,9 @@ rugby_data/raw/epcr/champions_cup/
 rugby_data/raw/epcr/challenge_cup/
 # Temp/scratch scripts used only during exploration
 rugby_data/_tmp_*.py
+
+# Game Prints: broadcast-derived material stays local (frames and commentary text from the match video)
+Game Prints/review/
+Game Prints/video_logs/*_commentary*.csv
+# World Rugby API per-match raw cache (bulk_fetch_wr_stats.py) -- large, reproducible from the coverage index
+rugby_data/raw/world_rugby_api/matches/

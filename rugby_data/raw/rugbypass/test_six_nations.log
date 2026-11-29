@@ -1,0 +1,26 @@
+
+=== Discovering: six_nations ===
+[six_nations] season=None candidate teams=6 mapped=6 unmapped=0 []
+15 candidate pairings to check (both teams in the 6-club candidate set)
+  [1/15] england-vs-france: 5 meetings, 5 match competition keyword(s)
+  [2/15] england-vs-ireland: 5 meetings, 4 match competition keyword(s)
+  [3/15] england-vs-italy: 5 meetings, 5 match competition keyword(s)
+  [4/15] england-vs-scotland: 5 meetings, 5 match competition keyword(s)
+  [5/15] england-vs-wales: 5 meetings, 3 match competition keyword(s)
+  [6/15] france-vs-ireland: 5 meetings, 5 match competition keyword(s)
+  [7/15] france-vs-italy: 5 meetings, 4 match competition keyword(s)
+  [8/15] france-vs-scotland: 5 meetings, 3 match competition keyword(s)
+  [9/15] france-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [10/15] ireland-vs-italy: 5 meetings, 4 match competition keyword(s)
+  [11/15] ireland-vs-scotland: 5 meetings, 4 match competition keyword(s)
+  [12/15] ireland-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [13/15] italy-vs-scotland: 5 meetings, 4 match competition keyword(s)
+  [14/15] italy-vs-wales: 5 meetings, 5 match competition keyword(s)
+  [15/15] scotland-vs-wales: 5 meetings, 5 match competition keyword(s)
+
+66 unique matches discovered across 15 candidate pairings
+[six_nations] saved 66 matches -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\rugbypass_six_nations_matches.json
+[six_nations] by competition: {'Six Nations': 66}
+[six_nations] game_id length distribution: {6: 66}
+
+Saved discovery summary -> C:\Users\mthui\OneDrive\Desktop\Code\Rugby_Work\rugby_data\raw\rugbypass\other_competitions_discovery_summary.json

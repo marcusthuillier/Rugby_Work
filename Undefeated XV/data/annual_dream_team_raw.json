@@ -1,0 +1,54 @@
+{
+  "source": "https://www.world.rugby/tournaments/awards/past-winners/2021 through /2024, plus https://www.world.rugby/news/1018839/ for 2025 (not yet archived on past-winners)",
+  "note": "World Rugby's official annual 'Men's 15s Dream Team of the Year' - a real calendar-year award, confirmed to have started in 2021 (2018/2019 only had a nation-level 'Team of the Year', not an individual 15-player roster; 2020 had no annual awards, COVID). Women's 15s Dream Team also exists but isn't used since this game only covers men's international rugby. No bench/reserves named in any year, 15-player XV only.",
+  "2021": [
+    {"name": "Wyn Jones", "nation": "Wales"}, {"name": "Malcolm Marx", "nation": "South Africa"},
+    {"name": "Tadhg Furlong", "nation": "Ireland"}, {"name": "Maro Itoje", "nation": "England"},
+    {"name": "Eben Etzebeth", "nation": "South Africa"}, {"name": "Siya Kolisi", "nation": "South Africa"},
+    {"name": "Michael Hooper", "nation": "Australia"}, {"name": "Ardie Savea", "nation": "New Zealand"},
+    {"name": "Antoine Dupont", "nation": "France"}, {"name": "Beauden Barrett", "nation": "New Zealand"},
+    {"name": "Makazole Mapimpi", "nation": "South Africa"}, {"name": "Samu Kerevi", "nation": "Australia"},
+    {"name": "Lukhanyo Am", "nation": "South Africa"}, {"name": "Will Jordan", "nation": "New Zealand"},
+    {"name": "Stuart Hogg", "nation": "Scotland"}
+  ],
+  "2022": [
+    {"name": "Ellis Genge", "nation": "England"}, {"name": "Malcolm Marx", "nation": "South Africa"},
+    {"name": "Tadhg Furlong", "nation": "Ireland"}, {"name": "Tadhg Beirne", "nation": "Ireland"},
+    {"name": "Sam Whitelock", "nation": "New Zealand"}, {"name": "Pablo Matera", "nation": "Argentina"},
+    {"name": "Josh van der Flier", "nation": "Ireland"}, {"name": "Gregory Alldritt", "nation": "France"},
+    {"name": "Antoine Dupont", "nation": "France"}, {"name": "Johnny Sexton", "nation": "Ireland"},
+    {"name": "Marika Koroibete", "nation": "Australia"}, {"name": "Damian de Allende", "nation": "South Africa"},
+    {"name": "Lukhanyo Am", "nation": "South Africa"}, {"name": "Will Jordan", "nation": "New Zealand"},
+    {"name": "Freddie Steward", "nation": "England"}
+  ],
+  "2023": [
+    {"name": "Cyril Baille", "nation": "France"}, {"name": "Dan Sheehan", "nation": "Ireland"},
+    {"name": "Tadhg Furlong", "nation": "Ireland"}, {"name": "Eben Etzebeth", "nation": "South Africa"},
+    {"name": "Scott Barrett", "nation": "New Zealand"}, {"name": "Caelan Doris", "nation": "Ireland"},
+    {"name": "Charles Ollivon", "nation": "France"}, {"name": "Ardie Savea", "nation": "New Zealand"},
+    {"name": "Antoine Dupont", "nation": "France"}, {"name": "Richie Mo'unga", "nation": "New Zealand"},
+    {"name": "Will Jordan", "nation": "New Zealand"}, {"name": "Bundee Aki", "nation": "Ireland"},
+    {"name": "Garry Ringrose", "nation": "Ireland"}, {"name": "Damian Penaud", "nation": "France"},
+    {"name": "Thomas Ramos", "nation": "France"}
+  ],
+  "2024": [
+    {"name": "Ox Nche", "nation": "South Africa"}, {"name": "Malcolm Marx", "nation": "South Africa"},
+    {"name": "Tyrel Lomax", "nation": "New Zealand"}, {"name": "Eben Etzebeth", "nation": "South Africa"},
+    {"name": "Tadhg Beirne", "nation": "Ireland"}, {"name": "Pablo Matera", "nation": "Argentina"},
+    {"name": "Pieter-Steph du Toit", "nation": "South Africa"}, {"name": "Caelan Doris", "nation": "Ireland"},
+    {"name": "Jamison Gibson-Park", "nation": "Ireland"}, {"name": "Damian McKenzie", "nation": "New Zealand"},
+    {"name": "James Lowe", "nation": "Ireland"}, {"name": "Damian de Allende", "nation": "South Africa"},
+    {"name": "Jesse Kriel", "nation": "South Africa"}, {"name": "Cheslin Kolbe", "nation": "South Africa"},
+    {"name": "Will Jordan", "nation": "New Zealand"}
+  ],
+  "2025": [
+    {"name": "Ox Nche", "nation": "South Africa"}, {"name": "Malcolm Marx", "nation": "South Africa"},
+    {"name": "Thomas du Toit", "nation": "South Africa"}, {"name": "Maro Itoje", "nation": "England"},
+    {"name": "Tadhg Beirne", "nation": "Ireland"}, {"name": "Pieter-Steph du Toit", "nation": "South Africa"},
+    {"name": "Tom Curry", "nation": "England"}, {"name": "Harry Wilson", "nation": "Australia"},
+    {"name": "Cam Roigard", "nation": "New Zealand"}, {"name": "Sacha Feinberg-Mngomezulu", "nation": "South Africa"},
+    {"name": "Louis Bielle-Biarrey", "nation": "France"}, {"name": "Len Ikitau", "nation": "Australia"},
+    {"name": "Huw Jones", "nation": "Scotland"}, {"name": "Cheslin Kolbe", "nation": "South Africa"},
+    {"name": "Will Jordan", "nation": "New Zealand"}
+  ]
+}

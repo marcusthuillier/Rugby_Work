@@ -1,0 +1,6 @@
+[urc] 565 total discovered matches; 534 usable (short id)
+[urc] 510 already fetched (rows on disk), 23 logged zero-stat, 1 previously errored (will retry) -- 1 left to attempt this run
+[urc] [1/1] munster-vs-stormers g=942262 (2024-10-19) ...
+  277 (player, stat) rows
+
+[urc] Done this run. 1 matches attempted. Total matches accounted for: 534/534. Total stat rows on disk: 137678. Zero-stat: 23. Outstanding errors: 0.

@@ -1,0 +1,15 @@
+{
+  "source": "Wikipedia national rugby union team pages, e.g. https://en.wikipedia.org/wiki/Georgia_national_rugby_union_team",
+  "note": "Ties: Fiji top try-scorer (Vereniki Goneva / Nemani Nadolo, 22 each) and Georgia most-capped (Davit Kacharava / Sandro Todua, 122 each) - both credited. Argentina's most-capped figure (112, Matera) is a Wikipedia infobox snapshot that may lag his live total since he's still active.",
+  "records": {
+    "Argentina": {"most_capped": [["Pablo Matera", 112]], "top_tries": [["Jose Maria Nunez Piossek", 30]], "top_points": [["Nicolas Sanchez", 899]]},
+    "Fiji": {"most_capped": [["Nicky Little", 71]], "top_tries": [["Vereniki Goneva", 22], ["Nemani Nadolo", 22]], "top_points": [["Nicky Little", 670]]},
+    "Georgia": {"most_capped": [["Davit Kacharava", 122], ["Sandro Todua", 122]], "top_tries": [["Aka Tabutsadze", 50]], "top_points": [["Merab Kvirikashvili", 838]]},
+    "Italy": {"most_capped": [["Sergio Parisse", 142]], "top_tries": [["Marcello Cuttitta", 26]], "top_points": [["Diego Dominguez", 983]]},
+    "Japan": {"most_capped": [["Hitoshi Ono", 98]], "top_tries": [["Daisuke Ohata", 69]], "top_points": [["Ayumu Goromaru", 708]]},
+    "Samoa": {"most_capped": [["Brian Lima", 67]], "top_tries": [["Brian Lima", 29]], "top_points": [["Tusi Pisi", 245]]},
+    "Tonga": {"most_capped": [["Sonatane Takulua", 66]], "top_tries": [["Sonatane Takulua", 19]], "top_points": [["Kurt Morath", 340]]},
+    "Canada": {"most_capped": [["Aaron Carpenter", 80]], "top_tries": [["D.T.H. van der Merwe", 38]], "top_points": [["James Pritchard", 607]]},
+    "Namibia": {"most_capped": [["Eugene Jantjies", 70]], "top_tries": [["J.C. Greyling", 29]], "top_points": [["Theuns Kotze", 430]]}
+  }
+}
