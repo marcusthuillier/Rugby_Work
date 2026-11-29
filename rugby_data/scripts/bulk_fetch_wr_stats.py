@@ -135,7 +135,7 @@ def main():
         ps = play.groupby(["match_id", "team"])[stat].sum()
         tt = team.set_index(["match_id", "team"])[stat]
         diff = (ps.reindex(tt.index).fillna(0) - tt.fillna(0)).abs()
-        n = int((diff > 0.5).sum())
+        n = int((diff > 0.05 * tt.abs().clip(lower=20)).sum())     # >5% off (metres round per player)
         bad += n
         print(f"  {stat}: {n} of {len(tt)} team-matches where player sum != team total")
     print(f"Wrote {len(team)} team rows, {len(play)} player rows, {len(lin)} lineup rows; "
