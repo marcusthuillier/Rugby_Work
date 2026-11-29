@@ -1,0 +1,25 @@
+{
+  "cutoff": "2026-01-01",
+  "n_test": 1045,
+  "shrink_K": 400,
+  "bench_weight": 0.4,
+  "corr_lineup_vs_elo": 0.49365928184908886,
+  "margin_r2_elo": 0.23678003009359172,
+  "margin_r2_elo_lineup": 0.2494632981111118,
+  "logloss_gain_mean": 0.0061378329429393275,
+  "logloss_gain_ci95": [
+    -0.0016555809775514396,
+    0.014294111165117513
+  ],
+  "coef_elo": 0.003943891692142628,
+  "coef_lineup": 0.0731075612458131,
+  "elo_log_loss": 0.5573701805379552,
+  "elo_brier": 0.18881059502223513,
+  "elo_accuracy": 0.7148325358851675,
+  "elo+lineup_log_loss": 0.5512323475950158,
+  "elo+lineup_brier": 0.1859019840517425,
+  "elo+lineup_accuracy": 0.7157894736842105,
+  "lineup_log_loss": 0.5944574387895846,
+  "lineup_brier": 0.20380023895613641,
+  "lineup_accuracy": 0.6832535885167464
+}
