@@ -1,0 +1,58 @@
+[
+ {
+  "id": 26,
+  "vt": 5638,
+  "clock": "69:20",
+  "q": "Ref arm to South Africa around 69:20 (talks to Ollivon), then a South Africa scrum at 70:05. Penalty that South Africa took as a scrum, or a knock-on (scrum, no penalty)?",
+  "options": [
+   "Penalty to South Africa: they chose a scrum",
+   "Knock-on by France: plain scrum",
+   "Free kick to South Africa"
+  ]
+ },
+ {
+  "id": 27,
+  "vt": 5718,
+  "clock": "70:20",
+  "q": "Ref arm up after the 70:05 scrum, South Africa play on. Was that just advantage (played on), or a penalty?",
+  "options": [
+   "Advantage only, played on",
+   "Penalty to South Africa"
+  ],
+  "dense": true
+ },
+ {
+  "id": 28,
+  "vt": 5932,
+  "clock": "73:20",
+  "q": "France run back South Africa's clearance (73:10-73:18). How did South Africa get the ball back before their 74:03 lineout?",
+  "options": [
+   "France kicked to touch: South Africa lineout",
+   "South Africa turnover, then kicked out, South Africa throw after a France... (unclear)",
+   "France carried into touch"
+  ]
+ },
+ {
+  "id": 29,
+  "vt": 6040,
+  "clock": "74:43",
+  "q": "South Africa attacking 74:10-74:38; then a scrum (South Africa feed) at about 75:06 after a long stoppage. What happened?",
+  "options": [
+   "France knock-on: South Africa scrum",
+   "South Africa knock-on: France scrum",
+   "Penalty to South Africa: chose a scrum"
+  ]
+ },
+ {
+  "id": 30,
+  "vt": 6327,
+  "clock": "78:02",
+  "q": "Ref arm at 78:02 after South Africa's 12 phases, South Africa bench furious, ref talks to Dupont; then a scrum at 78:25. Who got what?",
+  "options": [
+   "Penalty to France: France kicked to touch (no scrum)",
+   "South Africa knock-on: France scrum",
+   "Penalty to South Africa: chose a scrum",
+   "France knock-on: South Africa scrum"
+  ]
+ }
+]

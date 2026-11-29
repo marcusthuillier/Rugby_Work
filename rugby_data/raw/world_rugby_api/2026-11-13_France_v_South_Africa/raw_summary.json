@@ -1,0 +1,3293 @@
+{
+ "match": {
+  "matchId": "5dd5bcc0-29dc-4855-bf16-744cc913c569",
+  "matchAltId": "5dd5bcc0-29dc-4855-bf16-744cc913c569",
+  "description": null,
+  "eventPhase": null,
+  "eventPhaseId": null,
+  "venue": {
+   "id": "6",
+   "altId": "af3c815c-81c4-460a-8670-027a5f7297c9",
+   "name": "Stade de France",
+   "city": "Saint-Denis",
+   "country": "France"
+  },
+  "time": {
+   "millis": 1794600600000,
+   "gmtOffset": 1.0,
+   "label": "2026-11-13"
+  },
+  "attendance": null,
+  "teams": [
+   {
+    "id": "42",
+    "altId": "6f456794-9a4a-4623-abba-c7f93fbaf7d7",
+    "name": "France",
+    "abbreviation": "FRA",
+    "countryCode": null,
+    "annotations": null,
+    "metadata": {}
+   },
+   {
+    "id": "39",
+    "altId": "a49729a5-a9e7-4a53-b18b-13b81d4752f4",
+    "name": "South Africa",
+    "abbreviation": "RSA",
+    "countryCode": null,
+    "annotations": null,
+    "metadata": {}
+   }
+  ],
+  "scores": [
+   21,
+   19
+  ],
+  "kc": null,
+  "status": "C",
+  "clock": {
+   "secs": 4839,
+   "label": "80:39"
+  },
+  "outcome": "A",
+  "events": [
+   {
+    "id": "46294cf5-dee3-4234-957a-dbe1f08049f2",
+    "altId": "46294cf5-dee3-4234-957a-dbe1f08049f2",
+    "label": "Nations Championship 2026",
+    "sport": "mru",
+    "start": {
+     "millis": 1783036800000,
+     "gmtOffset": 0.0,
+     "label": "2026-07-03"
+    },
+    "end": {
+     "millis": 1795910400000,
+     "gmtOffset": 0.0,
+     "label": "2026-11-29"
+    },
+    "abbr": "",
+    "winningTeam": null,
+    "eventStatus": {
+     "eventStatusID": 1,
+     "eventStatusName": "Scheduled"
+    },
+    "seriesId": null,
+    "seriesAltId": null,
+    "rankingsWeight": 0.0,
+    "metadata": {},
+    "impactPlayers": null,
+    "teamPerformances": null
+   }
+  ],
+  "sport": "mru",
+  "competition": "Nations Championship 2026",
+  "weather": {
+   "matchWeather": null,
+   "matchMinTemperature": null,
+   "matchMaxTemperature": null,
+   "matchWindConditions": null,
+   "matchPitchConditions": null
+  },
+  "rankingsWeight": null
+ },
+ "teams": [
+  {
+   "teamList": {
+    "list": [
+     {
+      "player": {
+       "id": "62409",
+       "altId": "0b5844e0-8031-412b-a9f2-fdb5e645696a",
+       "name": {
+        "initials": "M",
+        "first": {
+         "known": "Maxime",
+         "official": "Maxime"
+        },
+        "last": {
+         "known": "Lamothe",
+         "official": "Lamothe"
+        },
+        "display": "Maxime Lamothe"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 907372800000,
+        "gmtOffset": 0.0,
+        "label": "1998-10-03"
+       },
+       "dod": null,
+       "age": {
+        "years": 28,
+        "months": 1,
+        "days": 24
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 9,
+       "role": "Player"
+      },
+      "number": "16",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 31
+     },
+     {
+      "player": {
+       "id": "73029",
+       "altId": "6e6b3e2b-d593-49d8-b6e1-f51a315a535d",
+       "name": {
+        "initials": "E",
+        "first": {
+         "known": "Esteban",
+         "official": "Esteban"
+        },
+        "last": {
+         "known": "Capilla",
+         "official": "Capilla"
+        },
+        "display": "Esteban Capilla"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1041724800000,
+        "gmtOffset": 0.0,
+        "label": "2003-01-05"
+       },
+       "dod": null,
+       "age": {
+        "years": 23,
+        "months": 10,
+        "days": 22
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 3,
+       "role": "Player"
+      },
+      "number": "21",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 36
+     },
+     {
+      "player": {
+       "id": "56944",
+       "altId": "0fbc8bdd-8915-4f4a-977c-db8e2233f37b",
+       "name": {
+        "initials": "FRD",
+        "first": {
+         "known": "Florian",
+         "official": "Florian Roger Daniel"
+        },
+        "last": {
+         "known": "Verhaeghe",
+         "official": "Verhaeghe"
+        },
+        "display": "Florian Verhaeghe"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Saint-Pol-sur-Mer, France",
+       "dob": {
+        "millis": 862099200000,
+        "gmtOffset": 0.0,
+        "label": "1997-04-27"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 7,
+        "days": 0
+       },
+       "country": "France",
+       "height": 204,
+       "weight": 107,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 8,
+       "role": "Player"
+      },
+      "number": "4",
+      "position": "SR",
+      "positionLabel": "Lock",
+      "order": 6
+     },
+     {
+      "player": {
+       "id": "59917",
+       "altId": "ab3b969e-d1bf-4c74-821c-e9c9216b0039",
+       "name": {
+        "initials": "C",
+        "first": {
+         "known": "Cameron",
+         "official": "Cameron Antoine"
+        },
+        "last": {
+         "known": "Woki",
+         "official": "Woki"
+        },
+        "display": "Cameron Woki"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 910396800000,
+        "gmtOffset": 0.0,
+        "label": "1998-11-07"
+       },
+       "dod": null,
+       "age": {
+        "years": 28,
+        "months": 0,
+        "days": 20
+       },
+       "country": "France",
+       "height": 197,
+       "weight": 109,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 35,
+       "role": "Player"
+      },
+      "number": "7",
+      "position": "FL",
+      "positionLabel": "Flanker",
+      "order": 11
+     },
+     {
+      "player": {
+       "id": "65538",
+       "altId": "ee947a78-3c80-42da-bcb2-f42bc6704d07",
+       "name": {
+        "initials": "GV",
+        "first": {
+         "known": "Gregory",
+         "official": "Gregory Victor"
+        },
+        "last": {
+         "known": "Alldritt",
+         "official": "Alldritt"
+        },
+        "display": "Gregory Alldritt"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Toulouse, France",
+       "dob": {
+        "millis": 859075200000,
+        "gmtOffset": 0.0,
+        "label": "1997-03-23"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 8,
+        "days": 4
+       },
+       "country": "France",
+       "height": 191,
+       "weight": 111,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 60,
+       "role": "Player"
+      },
+      "number": "8",
+      "position": "N8",
+      "positionLabel": "Number 8",
+      "order": 12
+     },
+     {
+      "player": {
+       "id": "75918",
+       "altId": "11361905-a773-45c8-aa0b-0b5399514127",
+       "name": {
+        "initials": "TA",
+        "first": {
+         "known": "Theo",
+         "official": "Theo Amowoto"
+        },
+        "last": {
+         "known": "Attissogbe",
+         "official": "Attissogbe"
+        },
+        "display": "Theo Attissogbe"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1100822400000,
+        "gmtOffset": 0.0,
+        "label": "2004-11-19"
+       },
+       "dod": null,
+       "age": {
+        "years": 22,
+        "months": 0,
+        "days": 8
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 19,
+       "role": "Player"
+      },
+      "number": "15",
+      "position": "FB",
+      "positionLabel": "Full Back",
+      "order": 26
+     },
+     {
+      "player": {
+       "id": "2325",
+       "altId": "3e2e34e0-fcb4-459d-ba8c-c3d20a00df83",
+       "name": {
+        "initials": "FP",
+        "first": {
+         "known": "Fabien",
+         "official": "Fabien Pierre"
+        },
+        "last": {
+         "known": "Galthi\u00e9",
+         "official": "Galthi\u00e9"
+        },
+        "display": "Fabien Galthi\u00e9"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Cahors, France",
+       "dob": {
+        "millis": -24796800000,
+        "gmtOffset": 0.0,
+        "label": "1969-03-20"
+       },
+       "dod": null,
+       "age": {
+        "years": 57,
+        "months": 8,
+        "days": 7
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 64,
+       "role": "Management"
+      },
+      "number": null,
+      "position": null,
+      "positionLabel": "Head Coach",
+      "order": 1
+     },
+     {
+      "player": {
+       "id": "54574",
+       "altId": "91fee3b3-f3da-435a-9b35-5b7bebad2f10",
+       "name": {
+        "initials": "C",
+        "first": {
+         "known": "Charles",
+         "official": "Charles"
+        },
+        "last": {
+         "known": "Ollivon",
+         "official": "Ollivon"
+        },
+        "display": "Charles Ollivon"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Bayonne, France",
+       "dob": {
+        "millis": 737078400000,
+        "gmtOffset": 0.0,
+        "label": "1993-05-11"
+       },
+       "dod": null,
+       "age": {
+        "years": 33,
+        "months": 6,
+        "days": 16
+       },
+       "country": "France",
+       "height": 199,
+       "weight": 114,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 56,
+       "role": "Player"
+      },
+      "number": "19",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 34
+     },
+     {
+      "player": {
+       "id": "68960",
+       "altId": "f94592f4-271a-4b0d-9f76-c73beb9dfad5",
+       "name": {
+        "initials": "M",
+        "first": {
+         "known": "Maxime",
+         "official": "Maxime"
+        },
+        "last": {
+         "known": "Lucu",
+         "official": "Lucu"
+        },
+        "display": "Maxime Lucu"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 726796800000,
+        "gmtOffset": 0.0,
+        "label": "1993-01-12"
+       },
+       "dod": null,
+       "age": {
+        "years": 33,
+        "months": 10,
+        "days": 15
+       },
+       "country": "France",
+       "height": 177,
+       "weight": 85,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 36,
+       "role": "Player"
+      },
+      "number": "9",
+      "position": "SH",
+      "positionLabel": "Scrum Half",
+      "order": 13
+     },
+     {
+      "player": {
+       "id": "66968",
+       "altId": "1c60739c-674c-4458-8a68-5bd3c4a8fd18",
+       "name": {
+        "initials": "R",
+        "first": {
+         "known": "Regis",
+         "official": "Regis"
+        },
+        "last": {
+         "known": "Montagne",
+         "official": "Montagne"
+        },
+        "display": "Regis Montagne"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 970272000000,
+        "gmtOffset": 0.0,
+        "label": "2000-09-30"
+       },
+       "dod": null,
+       "age": {
+        "years": 26,
+        "months": 1,
+        "days": 28
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 12,
+       "role": "Player"
+      },
+      "number": "18",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 33
+     },
+     {
+      "player": {
+       "id": "69030",
+       "altId": "915d75ab-a13c-49d6-a4f7-e0d711f75ac4",
+       "name": {
+        "initials": "M",
+        "first": {
+         "known": "Mickael",
+         "official": "Mickael"
+        },
+        "last": {
+         "known": "Guillard",
+         "official": "Guillard"
+        },
+        "display": "Mickael Guillard"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 976406400000,
+        "gmtOffset": 0.0,
+        "label": "2000-12-10"
+       },
+       "dod": null,
+       "age": {
+        "years": 25,
+        "months": 11,
+        "days": 17
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 22,
+       "role": "Player"
+      },
+      "number": "5",
+      "position": "SR",
+      "positionLabel": "Lock",
+      "order": 8
+     },
+     {
+      "player": {
+       "id": "56995",
+       "altId": "2001cce3-7cae-4472-8317-68cef35b3590",
+       "name": {
+        "initials": "PPO",
+        "first": {
+         "known": "Peato",
+         "official": "Peato Pulufegu Ofaloto"
+        },
+        "last": {
+         "known": "Mauvaka",
+         "official": "Mauvaka"
+        },
+        "display": "Peato Mauvaka"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Noumea, Pacific Islands",
+       "dob": {
+        "millis": 852854400000,
+        "gmtOffset": 0.0,
+        "label": "1997-01-10"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 10,
+        "days": 17
+       },
+       "country": "France",
+       "height": 184,
+       "weight": 116,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 51,
+       "role": "Player"
+      },
+      "number": "16",
+      "position": "HK",
+      "positionLabel": "Hooker",
+      "order": 4
+     },
+     {
+      "player": {
+       "id": "65778",
+       "altId": "ecba4ac7-426e-4d06-8107-edd561a73b5f",
+       "name": {
+        "initials": "YMP",
+        "first": {
+         "known": "Yoram",
+         "official": "Yoram Mulifenua Pio"
+        },
+        "last": {
+         "known": "Moefana",
+         "official": "Moefana"
+        },
+        "display": "Yoram Moefana"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 963878400000,
+        "gmtOffset": 0.0,
+        "label": "2000-07-18"
+       },
+       "dod": null,
+       "age": {
+        "years": 26,
+        "months": 4,
+        "days": 9
+       },
+       "country": "France",
+       "height": 182,
+       "weight": 97,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 45,
+       "role": "Player"
+      },
+      "number": "12",
+      "position": "CE",
+      "positionLabel": "Centre",
+      "order": 19
+     },
+     {
+      "player": {
+       "id": "74043",
+       "altId": "d0dee3da-7e53-473c-9a06-384bc19b74cb",
+       "name": {
+        "initials": "LAE",
+        "first": {
+         "known": "Louis",
+         "official": "Louis Adrien Eduoard"
+        },
+        "last": {
+         "known": "Bielle-Biarrey",
+         "official": "Bielle-Biarrey"
+        },
+        "display": "Louis Bielle-Biarrey"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "La Tronche, France",
+       "dob": {
+        "millis": 1055980800000,
+        "gmtOffset": 0.0,
+        "label": "2003-06-19"
+       },
+       "dod": null,
+       "age": {
+        "years": 23,
+        "months": 5,
+        "days": 8
+       },
+       "country": "France",
+       "height": 185,
+       "weight": 85,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 30,
+       "role": "Player"
+      },
+      "number": "11",
+      "position": "WI",
+      "positionLabel": "Wing",
+      "order": 18
+     },
+     {
+      "player": {
+       "id": "48774",
+       "altId": "eb66f9ee-adc7-4ee1-a7b4-5980cfa467d2",
+       "name": {
+        "initials": "FLG",
+        "first": {
+         "known": "Francois",
+         "official": "Francois Louis Georges"
+        },
+        "last": {
+         "known": "Cros",
+         "official": "Cros"
+        },
+        "display": "Francois Cros"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Toulouse, France",
+       "dob": {
+        "millis": 764553600000,
+        "gmtOffset": 0.0,
+        "label": "1994-03-25"
+       },
+       "dod": null,
+       "age": {
+        "years": 32,
+        "months": 8,
+        "days": 2
+       },
+       "country": "France",
+       "height": 191,
+       "weight": 108,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 46,
+       "role": "Player"
+      },
+      "number": "6",
+      "position": "FL",
+      "positionLabel": "Flanker",
+      "order": 9
+     },
+     {
+      "player": {
+       "id": "71432",
+       "altId": "e1754e0b-b6df-4926-979d-b9eff1c836bf",
+       "name": {
+        "initials": "E",
+        "first": {
+         "known": "Emilien",
+         "official": "Emilien"
+        },
+        "last": {
+         "known": "Gailleton",
+         "official": "Gailleton"
+        },
+        "display": "Emilien Gailleton"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1058054400000,
+        "gmtOffset": 0.0,
+        "label": "2003-07-13"
+       },
+       "dod": null,
+       "age": {
+        "years": 23,
+        "months": 4,
+        "days": 14
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 16,
+       "role": "Player"
+      },
+      "number": "23",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 38
+     },
+     {
+      "player": {
+       "id": "48598",
+       "altId": "8bc78ce7-4cc1-4414-b02a-69b01338e981",
+       "name": {
+        "initials": "T",
+        "first": {
+         "known": "Tom",
+         "official": "Thomas"
+        },
+        "last": {
+         "known": "Staniforth",
+         "official": "Staniforth"
+        },
+        "display": "Tom Staniforth"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 776736000000,
+        "gmtOffset": 0.0,
+        "label": "1994-08-13"
+       },
+       "dod": null,
+       "age": {
+        "years": 32,
+        "months": 3,
+        "days": 14
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 5,
+       "role": "Player"
+      },
+      "number": "20",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 35
+     },
+     {
+      "player": {
+       "id": "62406",
+       "altId": "9ea7ee88-2729-45dc-85fa-a8f3a02bf8fc",
+       "name": {
+        "initials": "JB",
+        "first": {
+         "known": "Jean-Baptiste",
+         "official": "Jean-Baptiste Michel Julien"
+        },
+        "last": {
+         "known": "Gros",
+         "official": "Gros"
+        },
+        "display": "Jean-Baptiste Gros"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 927936000000,
+        "gmtOffset": 0.0,
+        "label": "1999-05-29"
+       },
+       "dod": null,
+       "age": {
+        "years": 27,
+        "months": 5,
+        "days": 29
+       },
+       "country": "France",
+       "height": 195,
+       "weight": 105,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 47,
+       "role": "Player"
+      },
+      "number": "1",
+      "position": "PR",
+      "positionLabel": "Prop",
+      "order": 1
+     },
+     {
+      "player": {
+       "id": "55619",
+       "altId": "2604d101-218e-427c-a9cf-f41fbb8cdd9e",
+       "name": {
+        "initials": "AGL",
+        "first": {
+         "known": "Antoine",
+         "official": "Antoine Gilbert Louis"
+        },
+        "last": {
+         "known": "Dupont",
+         "official": "Dupont"
+        },
+        "display": "Antoine Dupont"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Lannemazan, France",
+       "dob": {
+        "millis": 848016000000,
+        "gmtOffset": 0.0,
+        "label": "1996-11-15"
+       },
+       "dod": null,
+       "age": {
+        "years": 30,
+        "months": 0,
+        "days": 12
+       },
+       "country": "France",
+       "height": 175,
+       "weight": 85,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": true,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 67,
+       "role": "Player"
+      },
+      "number": "10",
+      "position": "FH",
+      "positionLabel": "Fly Half",
+      "order": 17
+     },
+     {
+      "player": {
+       "id": "71076",
+       "altId": "8df11abf-8c59-4bd4-afa0-35d2536d4a87",
+       "name": {
+        "initials": "A",
+        "first": {
+         "known": "Aaron",
+         "official": "Aaron"
+        },
+        "last": {
+         "known": "Grandidier Nkanang",
+         "official": "Grandidier Nkanang"
+        },
+        "display": "Aaron Grandidier Nkanang"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 958608000000,
+        "gmtOffset": 0.0,
+        "label": "2000-05-18"
+       },
+       "dod": null,
+       "age": {
+        "years": 26,
+        "months": 6,
+        "days": 9
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": true,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 5,
+       "role": "Player"
+      },
+      "number": "14",
+      "position": "WI",
+      "positionLabel": "Wing",
+      "order": 25
+     },
+     {
+      "player": {
+       "id": "75924",
+       "altId": "e168f487-865e-4368-8f4b-7acb168edd0f",
+       "name": {
+        "initials": "A",
+        "first": {
+         "known": "Axel",
+         "official": "Axel"
+        },
+        "last": {
+         "known": "Desperes-Rigou",
+         "official": "Desperes-Rigou"
+        },
+        "display": "Axel Desperes-Rigou"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1074211200000,
+        "gmtOffset": 0.0,
+        "label": "2004-01-16"
+       },
+       "dod": null,
+       "age": {
+        "years": 22,
+        "months": 10,
+        "days": 11
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 0,
+       "role": "Player"
+      },
+      "number": "22",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 37
+     },
+     {
+      "player": {
+       "id": "124605cc-b380-4d26-97be-5ac9e21dc9a4",
+       "altId": "124605cc-b380-4d26-97be-5ac9e21dc9a4",
+       "name": {
+        "initials": "K",
+        "first": {
+         "known": "Kalvin",
+         "official": "Kalvin"
+        },
+        "last": {
+         "known": "Gourgues",
+         "official": "Gourgues"
+        },
+        "display": "Kalvin Gourgues"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1111881600000,
+        "gmtOffset": 0.0,
+        "label": "2005-03-27"
+       },
+       "dod": null,
+       "age": {
+        "years": 21,
+        "months": 8,
+        "days": 0
+       },
+       "country": "France",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 7,
+       "role": "Player"
+      },
+      "number": "13",
+      "position": "CE",
+      "positionLabel": "Centre",
+      "order": 21
+     },
+     {
+      "player": {
+       "id": "69899",
+       "altId": "1748df1c-ba64-44cf-a635-0aeaa35d0c0a",
+       "name": {
+        "initials": "R",
+        "first": {
+         "known": "Rodrigue",
+         "official": "Rodrigue"
+        },
+        "last": {
+         "known": "Neti",
+         "official": "Neti"
+        },
+        "display": "Rodrigue Neti"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Noumea, New Caledonia",
+       "dob": {
+        "millis": 798854400000,
+        "gmtOffset": 0.0,
+        "label": "1995-04-26"
+       },
+       "dod": null,
+       "age": {
+        "years": 31,
+        "months": 7,
+        "days": 1
+       },
+       "country": "New Caledonia",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 11,
+       "role": "Player"
+      },
+      "number": "17",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 32
+     },
+     {
+      "player": {
+       "id": "71728",
+       "altId": "a55bbfb2-578a-4912-93fa-d3bc0f3a8c44",
+       "name": {
+        "initials": "S",
+        "first": {
+         "known": "Sipili",
+         "official": "Sipili"
+        },
+        "last": {
+         "known": "Falatea",
+         "official": "Falatea"
+        },
+        "display": "Sipili Falatea"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 865555200000,
+        "gmtOffset": 0.0,
+        "label": "1997-06-06"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 5,
+        "days": 21
+       },
+       "country": "France",
+       "height": 183,
+       "weight": 115,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 18,
+       "role": "Player"
+      },
+      "number": "3",
+      "position": "PR",
+      "positionLabel": "Prop",
+      "order": 5
+     }
+    ],
+    "captainIds": [
+     "2604d101-218e-427c-a9cf-f41fbb8cdd9e"
+    ],
+    "captainAltIds": null
+   },
+   "scoring": {
+    "Con": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 953,
+       "label": "15:53"
+      },
+      "type": "C2",
+      "typeLabel": "Conversion",
+      "group": null,
+      "points": null,
+      "playerId": "68960",
+      "playerAltId": "f94592f4-271a-4b0d-9f76-c73beb9dfad5",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794601553000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1399,
+       "label": "23:19"
+      },
+      "type": "C2",
+      "typeLabel": "Conversion",
+      "group": null,
+      "points": null,
+      "playerId": "68960",
+      "playerAltId": "f94592f4-271a-4b0d-9f76-c73beb9dfad5",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794601999000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1955,
+       "label": "32:35"
+      },
+      "type": "C2",
+      "typeLabel": "Conversion",
+      "group": null,
+      "points": null,
+      "playerId": "68960",
+      "playerAltId": "f94592f4-271a-4b0d-9f76-c73beb9dfad5",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794602555000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ],
+    "Try": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 896,
+       "label": "14:56"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "71076",
+      "playerAltId": "8df11abf-8c59-4bd4-afa0-35d2536d4a87",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794601496000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1383,
+       "label": "23:03"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "75918",
+      "playerAltId": "11361905-a773-45c8-aa0b-0b5399514127",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794601983000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1896,
+       "label": "31:36"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "74043",
+      "playerAltId": "d0dee3da-7e53-473c-9a06-384bc19b74cb",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794602496000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ]
+   },
+   "disciplinary": {
+    "YC": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 2304,
+       "label": "38:24"
+      },
+      "type": "Yellow",
+      "typeLabel": "Yellow Card",
+      "group": null,
+      "points": null,
+      "playerId": "68960",
+      "playerAltId": "f94592f4-271a-4b0d-9f76-c73beb9dfad5",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794602904000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 2967,
+       "label": "49:27"
+      },
+      "type": "Yellow",
+      "typeLabel": "Yellow Card",
+      "group": null,
+      "points": null,
+      "playerId": "71076",
+      "playerAltId": "8df11abf-8c59-4bd4-afa0-35d2536d4a87",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794603567000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 4081,
+       "label": "68:01"
+      },
+      "type": "Yellow",
+      "typeLabel": "Yellow Card",
+      "group": null,
+      "points": null,
+      "playerId": "66968",
+      "playerAltId": "1c60739c-674c-4458-8a68-5bd3c4a8fd18",
+      "teamIndex": 1,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794604681000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "teamList": {
+    "list": [
+     {
+      "player": {
+       "id": "c6a3108c-0ca8-42f7-81b5-5bc102f6a7d2",
+       "altId": "c6a3108c-0ca8-42f7-81b5-5bc102f6a7d2",
+       "name": {
+        "initials": "EN",
+        "first": {
+         "known": "Ethan",
+         "official": "Ethan Newman"
+        },
+        "last": {
+         "known": "Hooker",
+         "official": "Hooker"
+        },
+        "display": "Ethan Hooker"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1043020800000,
+        "gmtOffset": 0.0,
+        "label": "2003-01-20"
+       },
+       "dod": null,
+       "age": {
+        "years": 23,
+        "months": 10,
+        "days": 7
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 17,
+       "role": "Player"
+      },
+      "number": "11",
+      "position": "WI",
+      "positionLabel": "Wing",
+      "order": 18
+     },
+     {
+      "player": {
+       "id": "60620",
+       "altId": "48e6943f-f89a-4823-a915-9963ad3940e6",
+       "name": {
+        "initials": "D",
+        "first": {
+         "known": "Damian",
+         "official": "Damian"
+        },
+        "last": {
+         "known": "Willemse",
+         "official": "Willemse"
+        },
+        "display": "Damian Willemse"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Strand, South Africa",
+       "dob": {
+        "millis": 894499200000,
+        "gmtOffset": 0.0,
+        "label": "1998-05-07"
+       },
+       "dod": null,
+       "age": {
+        "years": 28,
+        "months": 6,
+        "days": 20
+       },
+       "country": "South Africa",
+       "height": 183,
+       "weight": 86,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 58,
+       "role": "Player"
+      },
+      "number": "15",
+      "position": "FB",
+      "positionLabel": "Full Back",
+      "order": 26
+     },
+     {
+      "player": {
+       "id": "49029",
+       "altId": "3ce2fa85-839f-45d1-82f9-b5a53a73c1d4",
+       "name": {
+        "initials": "J",
+        "first": {
+         "known": "Jesse",
+         "official": "Jesse Andre"
+        },
+        "last": {
+         "known": "Kriel",
+         "official": "Kriel"
+        },
+        "display": "Jesse Kriel"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Cape Town, South Africa",
+       "dob": {
+        "millis": 761270400000,
+        "gmtOffset": 0.0,
+        "label": "1994-02-15"
+       },
+       "dod": null,
+       "age": {
+        "years": 32,
+        "months": 9,
+        "days": 12
+       },
+       "country": "South Africa",
+       "height": 186,
+       "weight": 96,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 97,
+       "role": "Player"
+      },
+      "number": "13",
+      "position": "CE",
+      "positionLabel": "Centre",
+      "order": 21
+     },
+     {
+      "player": {
+       "id": "71061",
+       "altId": "74216d79-d5a0-415a-ab95-f90ec05059dc",
+       "name": {
+        "initials": "J",
+        "first": {
+         "known": "Jasper",
+         "official": "Jasper"
+        },
+        "last": {
+         "known": "Wiese",
+         "official": "Wiese"
+        },
+        "display": "Jasper Wiese"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Upington, South Africa",
+       "dob": {
+        "millis": 814233600000,
+        "gmtOffset": 0.0,
+        "label": "1995-10-21"
+       },
+       "dod": null,
+       "age": {
+        "years": 31,
+        "months": 1,
+        "days": 6
+       },
+       "country": "South Africa",
+       "height": 189,
+       "weight": 110,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 52,
+       "role": "Player"
+      },
+      "number": "8",
+      "position": "N8",
+      "positionLabel": "Number 8",
+      "order": 12
+     },
+     {
+      "player": {
+       "id": "55744",
+       "altId": "4166ba27-3a3b-4032-832b-f7bc8aa00a05",
+       "name": {
+        "initials": "R",
+        "first": {
+         "known": "Ox",
+         "official": "Retshegofaditswe"
+        },
+        "last": {
+         "known": "Nche",
+         "official": "Nche"
+        },
+        "display": "Ox Nche"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 806457600000,
+        "gmtOffset": 0.0,
+        "label": "1995-07-23"
+       },
+       "dod": null,
+       "age": {
+        "years": 31,
+        "months": 4,
+        "days": 4
+       },
+       "country": "South Africa",
+       "height": 173,
+       "weight": 105,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 56,
+       "role": "Player"
+      },
+      "number": "1",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 32
+     },
+     {
+      "player": {
+       "id": "71498",
+       "altId": "bef734d8-b564-48d8-958b-d15a67acec4b",
+       "name": {
+        "initials": "JH",
+        "first": {
+         "known": "Jan-Hendrik",
+         "official": "Jan-Hendrik"
+        },
+        "last": {
+         "known": "Wessels",
+         "official": "Wessels"
+        },
+        "display": "Jan-Hendrik Wessels"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 989280000000,
+        "gmtOffset": 0.0,
+        "label": "2001-05-08"
+       },
+       "dod": null,
+       "age": {
+        "years": 25,
+        "months": 6,
+        "days": 19
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 18,
+       "role": "Player"
+      },
+      "number": "16",
+      "position": "HK",
+      "positionLabel": "Hooker",
+      "order": 4
+     },
+     {
+      "player": {
+       "id": "74033",
+       "altId": "92fe9794-6201-4d1d-ba72-5ce54160bbf7",
+       "name": {
+        "initials": "P",
+        "first": {
+         "known": "Paul",
+         "official": "Paul"
+        },
+        "last": {
+         "known": "de Villiers",
+         "official": "de Villiers"
+        },
+        "display": "Paul de Villiers"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1042416000000,
+        "gmtOffset": 0.0,
+        "label": "2003-01-13"
+       },
+       "dod": null,
+       "age": {
+        "years": 23,
+        "months": 10,
+        "days": 14
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 8,
+       "role": "Player"
+      },
+      "number": "21",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 36
+     },
+     {
+      "player": {
+       "id": "50681",
+       "altId": "f77a9070-ba85-4e00-9ae9-b9fe17b916b9",
+       "name": {
+        "initials": "D",
+        "first": {
+         "known": "Damian",
+         "official": "Damian"
+        },
+        "last": {
+         "known": "de Allende",
+         "official": "de Allende"
+        },
+        "display": "Damian de Allende"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Cape Town, South Africa",
+       "dob": {
+        "millis": 691027200000,
+        "gmtOffset": 0.0,
+        "label": "1991-11-25"
+       },
+       "dod": null,
+       "age": {
+        "years": 35,
+        "months": 0,
+        "days": 2
+       },
+       "country": "South Africa",
+       "height": 189,
+       "weight": 101,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 106,
+       "role": "Player"
+      },
+      "number": "12",
+      "position": "CE",
+      "positionLabel": "Centre",
+      "order": 19
+     },
+     {
+      "player": {
+       "id": "71665",
+       "altId": "e89cb81b-5209-486b-8071-d3e5ff8aac82",
+       "name": {
+        "initials": "M",
+        "first": {
+         "known": "Morne",
+         "official": "Morne"
+        },
+        "last": {
+         "known": "van den Berg",
+         "official": "van den Berg"
+        },
+        "display": "Morne van den Berg"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 877651200000,
+        "gmtOffset": 0.0,
+        "label": "1997-10-24"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 1,
+        "days": 3
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 14,
+       "role": "Player"
+      },
+      "number": "9",
+      "position": "SH",
+      "positionLabel": "Scrum Half",
+      "order": 13
+     },
+     {
+      "player": {
+       "id": "39774",
+       "altId": "939da402-9c57-4ae4-8977-29e21a022bd9",
+       "name": {
+        "initials": "S",
+        "first": {
+         "known": "Siya",
+         "official": "Siyamthanda"
+        },
+        "last": {
+         "known": "Kolisi",
+         "official": "Kolisi"
+        },
+        "display": "Siya Kolisi"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Port Elizabeth, South Africa",
+       "dob": {
+        "millis": 677030400000,
+        "gmtOffset": 0.0,
+        "label": "1991-06-16"
+       },
+       "dod": null,
+       "age": {
+        "years": 35,
+        "months": 5,
+        "days": 11
+       },
+       "country": "South Africa",
+       "height": 186,
+       "weight": 99,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 110,
+       "role": "Player"
+      },
+      "number": "6",
+      "position": "FL",
+      "positionLabel": "Flanker",
+      "order": 9
+     },
+     {
+      "player": {
+       "id": "74031",
+       "altId": "d602c56a-93d6-421d-a60c-b0a222415680",
+       "name": {
+        "initials": "C",
+        "first": {
+         "known": "Cameron",
+         "official": "Cameron"
+        },
+        "last": {
+         "known": "Hanekom",
+         "official": "Hanekom"
+        },
+        "display": "Cameron Hanekom"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1020988800000,
+        "gmtOffset": 0.0,
+        "label": "2002-05-10"
+       },
+       "dod": null,
+       "age": {
+        "years": 24,
+        "months": 6,
+        "days": 17
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 8,
+       "role": "Player"
+      },
+      "number": "20",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 35
+     },
+     {
+      "player": {
+       "id": "71485",
+       "altId": "5131cf4a-a1af-4be9-bdff-683596ac4b1b",
+       "name": {
+        "initials": "S",
+        "first": {
+         "known": "Sacha",
+         "official": "Sacha"
+        },
+        "last": {
+         "known": "Feinberg-Mngomezulu",
+         "official": "Feinberg-Mngomezulu"
+        },
+        "display": "Sacha Feinberg-Mngomezulu"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 1014336000000,
+        "gmtOffset": 0.0,
+        "label": "2002-02-22"
+       },
+       "dod": null,
+       "age": {
+        "years": 24,
+        "months": 9,
+        "days": 5
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 28,
+       "role": "Player"
+      },
+      "number": "10",
+      "position": "FH",
+      "positionLabel": "Fly Half",
+      "order": 17
+     },
+     {
+      "player": {
+       "id": "66060",
+       "altId": "4f52e0d7-481d-4649-8932-86f088a04868",
+       "name": {
+        "initials": "KL",
+        "first": {
+         "known": "Kurt-Lee",
+         "official": "Kurt-Lee"
+        },
+        "last": {
+         "known": "Arendse",
+         "official": "Arendse"
+        },
+        "display": "Kurt-Lee Arendse"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 834969600000,
+        "gmtOffset": 0.0,
+        "label": "1996-06-17"
+       },
+       "dod": null,
+       "age": {
+        "years": 30,
+        "months": 5,
+        "days": 10
+       },
+       "country": "South Africa",
+       "height": 177,
+       "weight": 80,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 38,
+       "role": "Player"
+      },
+      "number": "14",
+      "position": "WI",
+      "positionLabel": "Wing",
+      "order": 25
+     },
+     {
+      "player": {
+       "id": "58426",
+       "altId": "6bea42f6-bb0a-4d99-ada4-e9a5c1ceb4d9",
+       "name": {
+        "initials": "FJ",
+        "first": {
+         "known": "Franco",
+         "official": "Franco John"
+        },
+        "last": {
+         "known": "Mostert",
+         "official": "Mostert"
+        },
+        "display": "Franco Mostert"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Johannesburg, South Africa",
+       "dob": {
+        "millis": 659664000000,
+        "gmtOffset": 0.0,
+        "label": "1990-11-27"
+       },
+       "dod": null,
+       "age": {
+        "years": 36,
+        "months": 0,
+        "days": 0
+       },
+       "country": "South Africa",
+       "height": 198,
+       "weight": 112,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 88,
+       "role": "Player"
+      },
+      "number": "19",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 34
+     },
+     {
+      "player": {
+       "id": "53956",
+       "altId": "4cc15ba4-35ad-40f5-a6aa-dd6afad1ba66",
+       "name": {
+        "initials": "JM",
+        "first": {
+         "known": "Cobus",
+         "official": "Jacobus Meyer"
+        },
+        "last": {
+         "known": "Reinach",
+         "official": "Reinach"
+        },
+        "display": "Cobus Reinach"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Bloemfontein, South Africa",
+       "dob": {
+        "millis": 634348800000,
+        "gmtOffset": 0.0,
+        "label": "1990-02-07"
+       },
+       "dod": null,
+       "age": {
+        "years": 36,
+        "months": 9,
+        "days": 20
+       },
+       "country": "South Africa",
+       "height": 175,
+       "weight": 84,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 58,
+       "role": "Player"
+      },
+      "number": "22",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 37
+     },
+     {
+      "player": {
+       "id": "50452",
+       "altId": "a58bdf73-89ac-45e7-80ab-e50cd2fbd16b",
+       "name": {
+        "initials": "MJ",
+        "first": {
+         "known": "Malcolm",
+         "official": "Malcolm Justin"
+        },
+        "last": {
+         "known": "Marx",
+         "official": "Marx"
+        },
+        "display": "Malcolm Marx"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Johannesburg, South Africa",
+       "dob": {
+        "millis": 774057600000,
+        "gmtOffset": 0.0,
+        "label": "1994-07-13"
+       },
+       "dod": null,
+       "age": {
+        "years": 32,
+        "months": 4,
+        "days": 14
+       },
+       "country": "South Africa",
+       "height": 185,
+       "weight": 107,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 97,
+       "role": "Player"
+      },
+      "number": "2",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 31
+     },
+     {
+      "player": {
+       "id": "50450",
+       "altId": "3344587d-0656-49f7-88cf-cfde0d2713c2",
+       "name": {
+        "initials": "WM",
+        "first": {
+         "known": "Wilco",
+         "official": "Wilco Mario"
+        },
+        "last": {
+         "known": "Louw",
+         "official": "Louw"
+        },
+        "display": "Wilco Louw"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 774662400000,
+        "gmtOffset": 0.0,
+        "label": "1994-07-20"
+       },
+       "dod": null,
+       "age": {
+        "years": 32,
+        "months": 4,
+        "days": 7
+       },
+       "country": null,
+       "height": 185,
+       "weight": 130,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 39,
+       "role": "Player"
+      },
+      "number": "3",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 33
+     },
+     {
+      "player": {
+       "id": "60618",
+       "altId": "096c0aae-d3a2-405d-8f81-ee14b2b437b2",
+       "name": {
+        "initials": "GC",
+        "first": {
+         "known": "Gerhard",
+         "official": "Gerhardus Cornelius"
+        },
+        "last": {
+         "known": "Steenekamp",
+         "official": "Steenekamp"
+        },
+        "display": "Gerhard Steenekamp"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 860544000000,
+        "gmtOffset": 0.0,
+        "label": "1997-04-09"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 7,
+        "days": 18
+       },
+       "country": "South Africa",
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 26,
+       "role": "Player"
+      },
+      "number": "17",
+      "position": "PR",
+      "positionLabel": "Prop",
+      "order": 1
+     },
+     {
+      "player": {
+       "id": "45550",
+       "altId": "362c985d-a4e3-42e7-95cd-e9ef448b1f1a",
+       "name": {
+        "initials": "PS",
+        "first": {
+         "known": "Pieter-Steph",
+         "official": "Pieter Stephanus"
+        },
+        "last": {
+         "known": "Du Toit",
+         "official": "Du Toit"
+        },
+        "display": "Pieter-Steph Du Toit"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Riebeeck Kasteel, South Africa",
+       "dob": {
+        "millis": 714268800000,
+        "gmtOffset": 0.0,
+        "label": "1992-08-20"
+       },
+       "dod": null,
+       "age": {
+        "years": 34,
+        "months": 3,
+        "days": 7
+       },
+       "country": "South Africa",
+       "height": 200,
+       "weight": 115,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 105,
+       "role": "Player"
+      },
+      "number": "7",
+      "position": "FL",
+      "positionLabel": "Flanker",
+      "order": 11
+     },
+     {
+      "player": {
+       "id": "63244",
+       "altId": "93c2bbd8-b9c8-4b0d-a8ad-87a3c24acab0",
+       "name": {
+        "initials": "R",
+        "first": {
+         "known": "Ruan",
+         "official": "Ruan"
+        },
+        "last": {
+         "known": "Nortje",
+         "official": "Nortje"
+        },
+        "display": "Ruan Nortje"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 901324800000,
+        "gmtOffset": 0.0,
+        "label": "1998-07-25"
+       },
+       "dod": null,
+       "age": {
+        "years": 28,
+        "months": 4,
+        "days": 2
+       },
+       "country": null,
+       "height": null,
+       "weight": null,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 26,
+       "role": "Player"
+      },
+      "number": "5",
+      "position": "SR",
+      "positionLabel": "Lock",
+      "order": 8
+     },
+     {
+      "player": {
+       "id": "50682",
+       "altId": "c3e42555-8bfc-4193-a6c0-94e1779900cf",
+       "name": {
+        "initials": "L",
+        "first": {
+         "known": "Lood",
+         "official": "Lodewyk"
+        },
+        "last": {
+         "known": "De Jager",
+         "official": "De Jager"
+        },
+        "display": "Lodewyk De Jager"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Alberton, South Africa",
+       "dob": {
+        "millis": 724550400000,
+        "gmtOffset": 0.0,
+        "label": "1992-12-17"
+       },
+       "dod": null,
+       "age": {
+        "years": 33,
+        "months": 11,
+        "days": 10
+       },
+       "country": "South Africa",
+       "height": 205,
+       "weight": 122,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 81,
+       "role": "Player"
+      },
+      "number": "4",
+      "position": "SR",
+      "positionLabel": "Lock",
+      "order": 6
+     },
+     {
+      "player": {
+       "id": "2531",
+       "altId": "686895ea-cc01-4ad4-aed2-0da542f8643f",
+       "name": {
+        "initials": "JC",
+        "first": {
+         "known": "Rassie",
+         "official": "Johan"
+        },
+        "last": {
+         "known": "Erasmus",
+         "official": "Erasmus"
+        },
+        "display": "Rassie Erasmus"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Despatch, South Africa",
+       "dob": {
+        "millis": 89769600000,
+        "gmtOffset": 0.0,
+        "label": "1972-11-05"
+       },
+       "dod": null,
+       "age": {
+        "years": 54,
+        "months": 0,
+        "days": 22
+       },
+       "country": "South Africa",
+       "height": 0,
+       "weight": 0,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 36,
+       "role": "Management"
+      },
+      "number": null,
+      "position": null,
+      "positionLabel": "Head Coach",
+      "order": 1
+     },
+     {
+      "player": {
+       "id": "50443",
+       "altId": "28bfba64-6965-452f-83d9-bbef65978475",
+       "name": {
+        "initials": "T",
+        "first": {
+         "known": "Thomas",
+         "official": "Thomas"
+        },
+        "last": {
+         "known": "Du Toit",
+         "official": "Du Toit"
+        },
+        "display": "Thomas Du Toit"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": "Cape Town, South Africa",
+       "dob": {
+        "millis": 799632000000,
+        "gmtOffset": 0.0,
+        "label": "1995-05-05"
+       },
+       "dod": null,
+       "age": {
+        "years": 31,
+        "months": 6,
+        "days": 22
+       },
+       "country": "South Africa",
+       "height": 190,
+       "weight": 136,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": true,
+       "isReplacement": false,
+       "hasLeftSquad": false,
+       "caps": 40,
+       "role": "Player"
+      },
+      "number": "18",
+      "position": "PR",
+      "positionLabel": "Prop",
+      "order": 5
+     },
+     {
+      "player": {
+       "id": "57850",
+       "altId": "2f5691d1-9224-47ee-902b-3f794e88ade7",
+       "name": {
+        "initials": "I",
+        "first": {
+         "known": "Manie",
+         "official": "Immanuel"
+        },
+        "last": {
+         "known": "Libbok",
+         "official": "Libbok"
+        },
+        "display": "Manie Libbok"
+       },
+       "nickname": null,
+       "maiden": null,
+       "pob": null,
+       "dob": {
+        "millis": 868924800000,
+        "gmtOffset": 0.0,
+        "label": "1997-07-15"
+       },
+       "dod": null,
+       "age": {
+        "years": 29,
+        "months": 4,
+        "days": 12
+       },
+       "country": "South Africa",
+       "height": 182,
+       "weight": 80,
+       "gender": "M",
+       "hallOfFameInducted": null,
+       "firstMatch": null,
+       "lastMatch": null,
+       "hasBeenImpactPlayer": false,
+       "hasBeenPlayerOfFinal": false,
+       "isPlayerOfTheMatchNominee": false,
+       "isPlayerOfTheMatch": false,
+       "isForward": false,
+       "isReplacement": true,
+       "hasLeftSquad": false,
+       "caps": 36,
+       "role": "Player"
+      },
+      "number": "23",
+      "position": "Rep",
+      "positionLabel": "Replacement",
+      "order": 38
+     }
+    ],
+    "captainIds": [
+     "939da402-9c57-4ae4-8977-29e21a022bd9"
+    ],
+    "captainAltIds": null
+   },
+   "scoring": {
+    "Con": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1805,
+       "label": "30:05"
+      },
+      "type": "C2",
+      "typeLabel": "Conversion",
+      "group": null,
+      "points": null,
+      "playerId": "71485",
+      "playerAltId": "5131cf4a-a1af-4be9-bdff-683596ac4b1b",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794602405000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 3077,
+       "label": "51:17"
+      },
+      "type": "C2",
+      "typeLabel": "Conversion",
+      "group": null,
+      "points": null,
+      "playerId": "71485",
+      "playerAltId": "5131cf4a-a1af-4be9-bdff-683596ac4b1b",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794603677000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ],
+    "Try": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 1753,
+       "label": "29:13"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "71498",
+      "playerAltId": "bef734d8-b564-48d8-958b-d15a67acec4b",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794602353000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 3034,
+       "label": "50:34"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "53956",
+      "playerAltId": "4cc15ba4-35ad-40f5-a6aa-dd6afad1ba66",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794603634000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     },
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 4280,
+       "label": "71:20"
+      },
+      "type": "T5",
+      "typeLabel": "Try",
+      "group": null,
+      "points": null,
+      "playerId": "50452",
+      "playerAltId": "a58bdf73-89ac-45e7-80ab-e50cd2fbd16b",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794604880000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ]
+   },
+   "disciplinary": {
+    "RC": [
+     {
+      "phase": "L2",
+      "time": {
+       "secs": 2632,
+       "label": "43:52"
+      },
+      "type": "Red",
+      "typeLabel": "Red Card",
+      "group": null,
+      "points": null,
+      "playerId": "71061",
+      "playerAltId": "74216d79-d5a0-415a-ab95-f90ec05059dc",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794603232000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ],
+    "YC": [
+     {
+      "phase": "L1",
+      "time": {
+       "secs": 721,
+       "label": "12:01"
+      },
+      "type": "Yellow",
+      "typeLabel": "Yellow Card",
+      "group": null,
+      "points": null,
+      "playerId": "50682",
+      "playerAltId": "c3e42555-8bfc-4193-a6c0-94e1779900cf",
+      "teamIndex": 0,
+      "position": {
+       "x": null,
+       "y": null,
+       "ex": null,
+       "ey": null,
+       "m": null
+      },
+      "link": null,
+      "info": [],
+      "timestamp": {
+       "millis": 1794601321000,
+       "gmtOffset": 0.0,
+       "label": "2026-11-13"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "officials": [
+  {
+   "official": {
+    "id": "56069",
+    "altId": "9c0061ef-074c-4ee4-a27e-c58df869c8a4",
+    "name": {
+     "initials": "A",
+     "first": {
+      "known": null,
+      "official": "Andrea"
+     },
+     "last": {
+      "known": null,
+      "official": "Piardi"
+     },
+     "display": "Andrea Piardi"
+    },
+    "nickname": null,
+    "maiden": null,
+    "pob": null,
+    "dob": null,
+    "dod": null,
+    "age": null,
+    "country": "Italy",
+    "height": 0,
+    "weight": 0,
+    "gender": "M",
+    "hallOfFameInducted": null,
+    "firstMatch": null,
+    "lastMatch": null,
+    "hasBeenImpactPlayer": false,
+    "hasBeenPlayerOfFinal": false,
+    "isPlayerOfTheMatchNominee": null,
+    "isPlayerOfTheMatch": null,
+    "isForward": null,
+    "isReplacement": null,
+    "hasLeftSquad": null,
+    "caps": null,
+    "role": null
+   },
+   "position": "Referee"
+  },
+  {
+   "official": {
+    "id": "59854",
+    "altId": "087bacf4-e5a5-4264-a1bd-25e9316500e6",
+    "name": {
+     "initials": "C",
+     "first": {
+      "known": null,
+      "official": "Christophe"
+     },
+     "last": {
+      "known": null,
+      "official": "Ridley"
+     },
+     "display": "Christophe Ridley"
+    },
+    "nickname": null,
+    "maiden": null,
+    "pob": null,
+    "dob": null,
+    "dod": null,
+    "age": null,
+    "country": "France",
+    "height": 0,
+    "weight": 0,
+    "gender": "M",
+    "hallOfFameInducted": null,
+    "firstMatch": null,
+    "lastMatch": null,
+    "hasBeenImpactPlayer": false,
+    "hasBeenPlayerOfFinal": false,
+    "isPlayerOfTheMatchNominee": null,
+    "isPlayerOfTheMatch": null,
+    "isForward": null,
+    "isReplacement": null,
+    "hasLeftSquad": null,
+    "caps": null,
+    "role": null
+   },
+   "position": "Assistant Referee 1"
+  },
+  {
+   "official": {
+    "id": "56070",
+    "altId": "1d9b0689-e394-48c4-ac82-90f6bb6c1385",
+    "name": {
+     "initials": "G",
+     "first": {
+      "known": null,
+      "official": "Gianluca"
+     },
+     "last": {
+      "known": null,
+      "official": "Gnecchi"
+     },
+     "display": "Gianluca Gnecchi"
+    },
+    "nickname": null,
+    "maiden": null,
+    "pob": null,
+    "dob": null,
+    "dod": null,
+    "age": null,
+    "country": "Italy",
+    "height": 0,
+    "weight": 0,
+    "gender": "M",
+    "hallOfFameInducted": null,
+    "firstMatch": null,
+    "lastMatch": null,
+    "hasBeenImpactPlayer": false,
+    "hasBeenPlayerOfFinal": false,
+    "isPlayerOfTheMatchNominee": null,
+    "isPlayerOfTheMatch": null,
+    "isForward": null,
+    "isReplacement": null,
+    "hasLeftSquad": null,
+    "caps": null,
+    "role": null
+   },
+   "position": "Assistant Referee 2"
+  },
+  {
+   "official": {
+    "id": "45094",
+    "altId": "2f3f2555-2477-4e1c-a61e-446dab73185d",
+    "name": {
+     "initials": "M",
+     "first": {
+      "known": null,
+      "official": "Matteo"
+     },
+     "last": {
+      "known": null,
+      "official": "Liperini"
+     },
+     "display": "Matteo Liperini"
+    },
+    "nickname": null,
+    "maiden": null,
+    "pob": null,
+    "dob": null,
+    "dod": null,
+    "age": null,
+    "country": "Italy",
+    "height": 0,
+    "weight": 0,
+    "gender": "M",
+    "hallOfFameInducted": null,
+    "firstMatch": null,
+    "lastMatch": null,
+    "hasBeenImpactPlayer": false,
+    "hasBeenPlayerOfFinal": false,
+    "isPlayerOfTheMatchNominee": null,
+    "isPlayerOfTheMatch": null,
+    "isForward": null,
+    "isReplacement": null,
+    "hasLeftSquad": null,
+    "caps": null,
+    "role": null
+   },
+   "position": "TV Match Official"
+  },
+  {
+   "official": {
+    "id": "48513",
+    "altId": "31fb0007-89c8-441e-9446-ca37311a1b38",
+    "name": {
+     "initials": "A",
+     "first": {
+      "known": null,
+      "official": "Andrew"
+     },
+     "last": {
+      "known": null,
+      "official": "Jackson"
+     },
+     "display": "Andrew Jackson"
+    },
+    "nickname": null,
+    "maiden": null,
+    "pob": null,
+    "dob": null,
+    "dod": null,
+    "age": null,
+    "country": null,
+    "height": 0,
+    "weight": 0,
+    "gender": "M",
+    "hallOfFameInducted": null,
+    "firstMatch": null,
+    "lastMatch": null,
+    "hasBeenImpactPlayer": false,
+    "hasBeenPlayerOfFinal": false,
+    "isPlayerOfTheMatchNominee": null,
+    "isPlayerOfTheMatch": null,
+    "isForward": null,
+    "isReplacement": null,
+    "hasLeftSquad": null,
+    "caps": null,
+    "role": null
+   },
+   "position": "Foul Play Review Officer (FPRO)"
+  }
+ ],
+ "motm": {
+  "nominees": [],
+  "motm": null
+ },
+ "mascots": null
+}

@@ -1,0 +1,53 @@
+half,clock,secs,event,team,points,player
+1,00:05,5,Change Match Status,,0,
+1,12:01,721,Yellow Card,South Africa,0,Lodewyk De Jager
+1,14:56,896,Try,France,5,Aaron Grandidier Nkanang
+1,15:53,953,Conversion,France,2,Maxime Lucu
+1,23:03,1383,Try,France,5,Theo Attissogbe
+1,23:19,1399,Conversion,France,2,Maxime Lucu
+1,29:13,1753,Try,South Africa,5,Jan-Hendrik Wessels
+1,30:05,1805,Conversion,South Africa,2,Sacha Feinberg-Mngomezulu
+1,31:36,1896,Try,France,5,Louis Bielle-Biarrey
+1,32:35,1955,Conversion,France,2,Maxime Lucu
+1,34:59,2099,Replacement On,South Africa,0,Ox Nche
+1,34:59,2099,Replacement Off,South Africa,0,Gerhard Steenekamp
+1,35:00,2100,Replacement On,South Africa,0,Malcolm Marx
+1,35:00,2100,Replacement Off,South Africa,0,Jan-Hendrik Wessels
+1,35:01,2101,Replacement On,South Africa,0,Wilco Louw
+1,35:01,2101,Replacement Off,South Africa,0,Thomas Du Toit
+1,38:24,2304,Yellow Card,France,0,Maxime Lucu
+HT,42:39,2559,Change Match Status,,0,
+2,43:52,2632,Red Card,South Africa,0,Jasper Wiese
+2,49:27,2967,Yellow Card,France,0,Aaron Grandidier Nkanang
+2,49:46,2986,Replacement On,France,0,Maxime Lamothe
+2,49:46,2986,Replacement Off,France,0,Peato Mauvaka
+2,49:47,2987,Replacement On,France,0,Regis Montagne
+2,49:47,2987,Replacement Off,France,0,Sipili Falatea
+2,49:48,2988,Replacement On,France,0,Rodrigue Neti
+2,49:48,2988,Replacement Off,France,0,Jean-Baptiste Gros
+2,49:49,2989,Replacement On,France,0,Tom Staniforth
+2,49:49,2989,Replacement Off,France,0,Mickael Guillard
+2,49:50,2990,Replacement On,France,0,Esteban Capilla
+2,49:50,2990,Replacement Off,France,0,Gregory Alldritt
+2,49:51,2991,Replacement On,South Africa,0,Cobus Reinach
+2,49:51,2991,Replacement Off,South Africa,0,Morne van den Berg
+2,50:34,3034,Try,South Africa,5,Cobus Reinach
+2,51:17,3077,Conversion,South Africa,2,Sacha Feinberg-Mngomezulu
+2,56:38,3398,Replacement On,France,0,Charles Ollivon
+2,56:38,3398,Replacement Off,France,0,Florian Verhaeghe
+2,56:39,3399,Replacement On,France,0,Emilien Gailleton
+2,56:39,3399,Replacement Off,France,0,Kalvin Gourgues
+2,56:40,3400,Replacement On,South Africa,0,Paul de Villiers
+2,56:40,3400,Replacement Off,South Africa,0,Siya Kolisi
+2,56:41,3401,Replacement On,South Africa,0,Franco Mostert
+2,56:41,3401,Replacement Off,South Africa,0,Lodewyk De Jager
+2,66:53,4013,Replacement On,South Africa,0,Manie Libbok
+2,66:53,4013,Replacement Off,South Africa,0,Sacha Feinberg-Mngomezulu
+2,68:01,4081,Yellow Card,France,0,Regis Montagne
+2,69:31,4171,Replacement On,France,0,Sipili Falatea
+2,69:31,4171,Replacement Off,France,0,Cameron Woki
+2,71:20,4280,Try,South Africa,5,Malcolm Marx
+2,76:14,4574,Replacement On,South Africa,0,Sacha Feinberg-Mngomezulu
+2,76:14,4574,Replacement Off,South Africa,0,Ethan Hooker
+2,78:12,4692,Replacement On,France,0,Cameron Woki
+2,78:12,4692,Replacement Off,France,0,Sipili Falatea

@@ -1,0 +1,513 @@
+# Hand log from broadcast video (World Rugby full match replay, youtube FRfjtx5npzU), frames every 2-2.5 s.
+# vt = video seconds. team = team in possession / awarded / winning the ball. d = metres from that team's own
+# try line (estimated from pitch markings, roughly +/-10 m). d2 = kick landing, same reference.
+# events: restart, kickrecv, ruck, maul, linebreak, kick, lineout, lineout_steal, scrum, penalty, turnover,
+#         try, conv, pengoal, penmiss, card
+vt,half,team,event,d,d2,note
+0,1,FRA,restart,50,88,France kick off; SA gather deep
+18,1,RSA,ruck,12,,
+24,1,RSA,kick,12,52,exit kick
+32,1,RSA,kick,45,62,SA 15 returns the kick
+36,1,FRA,kickrecv,38,,
+40,1,FRA,ruck,48,,
+44,1,FRA,ruck,50,,
+48,1,FRA,ruck,52,,
+52,1,FRA,ruck,55,,
+60,1,FRA,ruck,60,,
+64,1,FRA,ruck,62,,
+80,1,FRA,penalty,62,,ref arm up for France after SA kick under pressure
+92,1,FRA,kick,62,85,penalty kick to touch
+96,1,FRA,lineout,85,,assumed (not in shot)
+98,1,FRA,ruck,86,,
+102,1,FRA,ruck,88,,
+110,1,RSA,turnover,12,,knock-on by France -> SA scrum
+134,1,RSA,scrum,12,,SA feed; collapsed and reset twice
+200,1,RSA,penalty,12,,scrum penalty to SA
+214,1,RSA,kick,12,30,penalty kick to touch
+236,1,RSA,lineout,30,,thrower SA 16
+240,1,RSA,maul,31,,
+246,1,RSA,ruck,32,,
+250,1,RSA,ruck,33,,
+256,1,RSA,ruck,34,,
+266,1,RSA,ruck,36,,
+274,1,RSA,ruck,38,,
+278,1,RSA,ruck,40,,
+288,1,RSA,ruck,45,,
+294,1,RSA,ruck,50,,
+300,1,RSA,ruck,52,,
+306,1,RSA,kick,52,85,kick into France half
+312,1,FRA,kickrecv,15,,
+326,1,FRA,lineout,18,,quick throw-in by FRA 11
+330,1,FRA,ruck,22,,
+340,1,FRA,linebreak,28,,Dupont carry
+342,1,FRA,ruck,40,,Dupont tackled by SA 5
+344,1,FRA,kick,40,82,likely 50:22 (France throw at next lineout)
+364,1,FRA,lineout,82,,thrower FRA 16 Mauvaka
+370,1,FRA,maul,83,,
+378,1,FRA,ruck,84,,
+382,1,FRA,ruck,86,,
+386,1,FRA,ruck,86,,
+394,1,FRA,ruck,88,,
+398,1,FRA,ruck,90,,
+408,1,RSA,turnover,5,,France carried into touch near SA corner
+432,1,RSA,lineout,6,,SA throw in own 22
+444,1,RSA,ruck,10,,
+450,1,RSA,ruck,12,,
+454,1,RSA,kick,12,55,exit kick
+462,1,FRA,kickrecv,45,,
+470,1,FRA,linebreak,50,,Grandidier-Nkanang (FRA 14) clean break
+472,1,FRA,ruck,94,,tackled near line by SA 9
+484,1,FRA,lineout,90,,uncertain how ball went out
+488,1,FRA,maul,91,,
+496,1,FRA,ruck,92,,
+502,1,FRA,ruck,93,,
+508,1,FRA,ruck,94,,
+512,1,FRA,ruck,94,,
+530,1,FRA,penalty,92,,
+538,1,FRA,maul,93,,
+544,1,FRA,penalty,94,,penalty at maul
+550,1,FRA,lineout,90,,near SA line
+554,1,FRA,ruck,92,,near SA line
+562,1,FRA,ruck,93,,near SA line
+568,1,FRA,ruck,94,,near SA line
+578,1,FRA,ruck,94,,near SA line
+586,1,FRA,ruck,95,,near SA line
+592,1,FRA,ruck,95,,near SA line
+610,1,FRA,lineout,52,,position corrected: midfield
+614,1,FRA,ruck,53,,position corrected: midfield
+624,1,FRA,ruck,54,,position corrected: midfield
+634,1,FRA,ruck,55,,position corrected: midfield
+662,1,FRA,ruck,55,,position corrected: midfield
+668,1,FRA,ruck,56,,position corrected: midfield
+677,1,FRA,ruck,57,,
+680,1,FRA,ruck,58,,
+690,1,FRA,ruck,60,,
+695,1,FRA,ruck,62,,
+702,1,RSA,turnover,38,,SA win ball at ruck
+705,1,RSA,ruck,38,,SA 9 passes
+710,1,RSA,kick,38,80,kick to touch
+715,1,FRA,lineout,20,,quick throw-in by FRA 11
+740,1,FRA,ruck,24,,
+745,1,FRA,ruck,26,,
+752,1,FRA,penalty,30,,penalty to France around 12:25 video; kicked to touch
+756,1,FRA,kick,30,50,penalty kick to touch
+780,1,FRA,lineout,50,,thrower Mauvaka
+785,1,FRA,ruck,52,,
+790,1,FRA,ruck,53,,
+797,1,FRA,ruck,55,,
+800,1,FRA,ruck,55,,
+806,1,FRA,ruck,57,,
+812,1,FRA,kick,57,85,uncertain: possession passes to SA here
+818,1,RSA,kickrecv,15,,uncertain
+822,1,RSA,linebreak,20,,uncertain: SA quickly into France 22
+836,1,RSA,ruck,74,,
+842,1,RSA,ruck,76,,
+848,1,RSA,ruck,77,,
+852,1,RSA,ruck,78,,
+856,1,RSA,ruck,79,,
+1000,1,FRA,penalty,21,,TMO: foul play at ruck (De Jager) -> yellow card shown video 16:10; penalty France
+1002,1,FRA,kick,21,58,penalty kick to touch
+1015,1,FRA,lineout,58,,thrower Mauvaka
+1022,1,FRA,maul,58,,
+1030,1,FRA,ruck,57,,
+1035,1,FRA,ruck,60,,
+1040,1,FRA,ruck,63,,
+1046,1,FRA,ruck,68,,
+1050,1,FRA,ruck,75,,
+1056,1,FRA,ruck,80,,
+1062,1,FRA,ruck,82,,
+1067,1,FRA,ruck,84,,
+1072,1,FRA,ruck,86,,
+1078,1,FRA,ruck,88,,
+1083,1,FRA,ruck,90,,
+1090,1,FRA,ruck,92,,
+1095,1,FRA,ruck,93,,
+1102,1,FRA,ruck,94,,
+1108,1,FRA,ruck,95,,
+1116,1,FRA,ruck,95,,
+1122,1,FRA,ruck,96,,
+1128,1,FRA,ruck,96,,
+1135,1,FRA,try,100,,Grandidier-Nkanang after 16 phases (broadcast phase counter)
+1225,1,RSA,restart,50,,SA kick-off after France try; ref then speaks to SA 10 (possible restart error)
+1262,1,FRA,kickrecv,45,,kick-off retaken
+1270,1,FRA,ruck,50,,
+1275,1,FRA,ruck,55,,
+1280,1,FRA,ruck,60,,
+1287,1,FRA,ruck,66,,
+1292,1,FRA,ruck,72,,
+1297,1,FRA,ruck,74,,
+1298,1,RSA,turnover,26,,SA win ruck near own 22
+1300,1,RSA,kick,26,60,clearance
+1302,1,FRA,kickrecv,40,,France 14 counter
+1305,1,FRA,ruck,52,,
+1310,1,FRA,ruck,58,,
+1312,1,FRA,ruck,72,,
+1315,1,FRA,ruck,76,,
+1320,1,FRA,ruck,78,,
+1322,1,FRA,penalty,78,,SA penalised at ruck; team warning to SA captain; bunker keeps De Jager yellow
+1392,1,FRA,scrum,80,,France choose scrum from the penalty
+1425,1,FRA,penalty,80,,scrum penalty to France
+1452,1,FRA,ruck,70,,uncertain position after the scrum penalty (not clear if kicked to touch)
+1465,1,FRA,ruck,74,,
+1470,1,FRA,ruck,77,,
+1475,1,FRA,ruck,79,,
+1480,1,FRA,ruck,80,,
+1485,1,RSA,turnover,22,,SA win ball and counter
+1490,1,RSA,linebreak,30,,SA 13 / 11 run
+1495,1,RSA,ruck,50,,
+1500,1,FRA,turnover,50,,France regain around halfway (uncertain)
+1502,1,FRA,ruck,52,,
+1507,1,FRA,ruck,55,,
+1512,1,FRA,ruck,57,,
+1517,1,RSA,turnover,42,,France player bundled into touch by SA 11
+1550,1,RSA,lineout,42,,thrower SA 16
+1556,1,RSA,ruck,46,,
+1560,1,RSA,ruck,50,,
+1565,1,RSA,ruck,54,,
+1570,1,RSA,ruck,60,,
+1572,1,FRA,penalty,38,,penalty to France (ref with French player holding ball)
+1580,1,FRA,ruck,40,,
+1590,1,FRA,ruck,44,,
+1597,1,FRA,ruck,46,,
+1602,1,FRA,kick,46,88,50:22 (broadcast graphic)
+1645,1,FRA,lineout,88,,after 50:22; thrower Mauvaka
+1650,1,FRA,maul,89,,
+1662,1,FRA,ruck,92,,
+1667,1,FRA,ruck,94,,
+1672,1,FRA,ruck,95,,
+1676,1,FRA,penalty,95,,advantage to France (broadcast ADVANTAGE graphic)
+1678,1,FRA,ruck,96,,
+1682,1,FRA,ruck,95,,
+1690,1,FRA,try,100,,Attissogbe in corner; TMO check
+1820,1,RSA,restart,50,,SA kick-off after second France try
+1823,1,FRA,kickrecv,30,,uncertain position
+1825,1,FRA,ruck,32,,
+1830,1,FRA,ruck,35,,
+1835,1,FRA,ruck,38,,
+1840,1,FRA,kick,38,75,uncertain: play moves to SA 22 (Apicil posts in shot)
+1847,1,RSA,kickrecv,25,,
+1850,1,RSA,ruck,27,,
+1855,1,RSA,ruck,30,,SA 9 at base
+1858,1,RSA,ruck,33,,
+1862,1,RSA,ruck,38,,
+1866,1,RSA,ruck,42,,
+1872,1,FRA,turnover,55,,ball lost by SA near touch; France kick through
+1880,1,FRA,kick,55,70,chip ahead, knocked on in the chase
+1885,1,RSA,turnover,45,,knock-on -> SA scrum
+1930,1,RSA,scrum,45,,SA feed near touchline
+1965,1,RSA,penalty,45,,scrum penalty to SA
+1995,1,RSA,scrum,47,,SA take scrum option from the penalty
+2038,1,RSA,penalty,47,,broadcast: referee decision France collapsing scrum
+2052,1,RSA,kick,47,86,penalty kick to touch
+2070,1,RSA,lineout,86,,thrower SA 16 Wessels
+2085,1,RSA,maul,89,,maul drives toward line
+2100,1,RSA,ruck,92,,
+2103,1,RSA,penalty,92,,advantage; broadcast: France collapsing the maul
+2125,1,RSA,kick,92,95,penalty kick to touch (5 m lineout)
+2142,1,RSA,lineout,95,,thrower Wessels
+2147,1,RSA,maul,97,,
+2155,1,RSA,try,100,,Wessels from the maul
+2227,1,FRA,restart,50,85,France kick off after SA try
+2244,1,RSA,kickrecv,15,,
+2247,1,RSA,ruck,18,,
+2252,1,RSA,ruck,20,,
+2258,1,RSA,kick,20,52,clearance to touch
+2275,1,FRA,lineout,48,,thrower Mauvaka
+2280,1,FRA,ruck,50,,
+2283,1,FRA,ruck,53,,
+2287,1,FRA,ruck,56,,
+2290,1,FRA,ruck,60,,
+2293,1,FRA,kick,62,97,Dupont kick through for Bielle-Biarrey
+2297,1,FRA,try,100,,Bielle-Biarrey (kick try)
+2387,1,RSA,restart,50,80,SA kick off after Bielle-Biarrey try
+2392,1,FRA,kickrecv,20,,
+2395,1,FRA,ruck,22,,
+2400,1,FRA,ruck,25,,
+2405,1,FRA,ruck,28,,
+2410,1,FRA,ruck,30,,
+2415,1,FRA,ruck,33,,
+2420,1,FRA,ruck,36,,
+2427,1,FRA,ruck,42,,
+2432,1,FRA,ruck,46,,
+2440,1,FRA,kick,50,82,uncertain: France kick to touch before SA injury stoppage
+2520,1,RSA,lineout,20,,thrower SA 16 (after subs)
+2525,1,RSA,ruck,22,,
+2530,1,RSA,ruck,25,,
+2537,1,RSA,ruck,28,,
+2545,1,RSA,ruck,33,,
+2557,1,RSA,penalty,35,,penalty to SA (ref signals)
+2585,1,RSA,kick,35,45,uncertain: quick tap/kick then lineout or scrum
+2612,1,RSA,scrum,45,,uncertain feed; SA ball emerges
+2637,1,RSA,ruck,48,,
+2645,1,RSA,ruck,52,,
+2650,1,RSA,ruck,55,,
+2655,1,RSA,ruck,58,,
+2665,1,RSA,ruck,62,,
+2672,1,RSA,linebreak,62,,SA 15 Willemse carry
+2677,1,RSA,ruck,72,,
+2682,1,RSA,ruck,75,,
+2687,1,RSA,ruck,77,,phase 7 (broadcast counter)
+2692,1,RSA,ruck,79,,phase 8
+2697,1,RSA,ruck,80,,phase 9
+2702,1,RSA,ruck,82,,phase 10
+2712,1,RSA,ruck,84,,phase 11
+2722,1,RSA,ruck,86,,phase 12
+2730,1,RSA,ruck,88,,
+2737,1,RSA,ruck,90,,
+2752,1,RSA,penalty,90,,penalty to SA near France line
+2765,1,RSA,ruck,92,,uncertain: quick tap
+2775,1,FRA,turnover,8,,France win the ball at a ruck on own line
+2790,1,FRA,penalty,8,,penalty to France (Lucu with ball)
+2800,1,FRA,ruck,15,,France tap and run from own 22
+2810,1,FRA,ruck,30,,
+2818,1,FRA,ruck,45,,
+2825,1,RSA,turnover,52,,SA win the ball back near halfway (uncertain)
+2827,1,RSA,penalty,52,,penalty to SA after a ruck; long discussion with captains
+2945,1,RSA,penalty,55,,broadcast: referee decision France high tackle (Lucu); TMO -> yellow
+3030,1,RSA,kick,55,82,penalty kick to touch
+3052,1,RSA,lineout,82,,thrower SA 2 Marx
+3057,1,RSA,ruck,84,,
+3058,1,RSA,linebreak,84,,Arendse break down the wing
+3060,1,RSA,ruck,99,,Arendse grounds in corner; TMO review follows (not in official scores: try disallowed)
+3218,1,FRA,penalty,5,,TMO: try ruled out, penalty to France; Dupont kicks out to end the half (HT 21-7)
+3260,2,RSA,restart,50,85,second-half kick-off (half-time break cut from replay)
+3265,2,FRA,kickrecv,15,,
+3272,2,FRA,ruck,18,,
+3277,2,FRA,ruck,22,,
+3282,2,FRA,ruck,28,,
+3287,2,FRA,ruck,32,,
+3292,2,FRA,penalty,35,,penalty to France at ruck (SA player down)
+3302,2,FRA,kick,35,60,penalty kick to touch
+3330,2,FRA,lineout,60,,thrower Mauvaka
+3335,2,FRA,maul,61,,
+3350,2,FRA,maul,63,,maul driven
+3365,2,FRA,ruck,64,,
+3370,2,FRA,ruck,66,,
+3387,2,FRA,penalty,68,,broadcast: referee decision South Africa offside
+3395,2,FRA,kick,68,80,penalty kick to touch
+3405,2,FRA,lineout,80,,thrower Mauvaka
+3410,2,FRA,maul,81,,
+3425,2,FRA,maul,83,,
+3432,2,FRA,ruck,84,,
+3440,2,FRA,ruck,85,,
+3447,2,FRA,ruck,86,,
+3455,2,FRA,ruck,87,,
+3462,2,FRA,ruck,88,,
+3470,2,FRA,ruck,88,,phase 6
+3478,2,FRA,ruck,90,,phase 7
+3485,2,FRA,ruck,92,,phase 8
+3492,2,FRA,ruck,93,,phase 9
+3495,2,FRA,penalty,93,,foul play by Wiese on French player; TMO -> red card (official 43:52)
+3655,2,FRA,lineout,90,,France lineout after red card penalty (kicked to touch)
+3660,2,FRA,maul,91,,
+3668,2,FRA,ruck,92,,
+3675,2,FRA,ruck,92,,
+3680,2,RSA,turnover,10,,SA turnover near own line; clear upfield
+3682,2,RSA,kick,10,50,
+3685,2,FRA,kickrecv,50,,
+3688,2,FRA,ruck,55,,
+3692,2,FRA,ruck,58,,
+3695,2,FRA,ruck,60,,
+3705,2,FRA,ruck,62,,
+3710,2,FRA,ruck,64,,
+3715,2,FRA,penalty,66,,advantage France; broadcast: referee decision South Africa offside
+3740,2,FRA,kick,66,90,penalty kick to touch (clock 45:24)
+3770,2,FRA,lineout,90,,assumed after penalty kick to touch (not clearly in shot)
+3832,2,RSA,turnover,12,,uncertain: France lose ball -> SA scrum
+3845,2,RSA,scrum,12,,SA feed
+3870,2,RSA,penalty,12,,scrum penalty to SA (another FRA scrum offence)
+3885,2,RSA,kick,12,50,penalty kick to touch
+3910,2,RSA,lineout,50,,thrower Marx
+3915,2,RSA,ruck,53,,
+3920,2,RSA,ruck,56,,
+3925,2,RSA,ruck,58,,
+3930,2,RSA,ruck,60,,
+3940,2,RSA,ruck,72,,
+3945,2,RSA,ruck,82,,SA carry to France 22 (posts in shot)
+3952,2,RSA,ruck,84,,
+3960,2,RSA,ruck,80,,play moves back out
+3965,2,RSA,ruck,76,,
+3975,2,RSA,ruck,74,,
+3982,2,RSA,ruck,78,,
+3995,2,RSA,ruck,86,,
+4000,2,RSA,ruck,85,,
+4010,2,RSA,ruck,80,,
+4015,2,RSA,ruck,70,,uncertain: SA recycle back to halfway area
+4025,2,RSA,ruck,74,,
+4032,2,RSA,ruck,78,,
+4040,2,RSA,ruck,80,,
+4047,2,RSA,ruck,82,,
+4050,2,RSA,ruck,84,,
+4055,2,RSA,ruck,85,,phase 5
+4057,2,RSA,ruck,86,,phase 6
+4060,2,RSA,penalty,90,,Grandidier-Nkanang yellow (TMO, deliberate knock-on in 22); penalty to SA
+4160,2,RSA,kick,90,95,penalty kick to touch
+4255,2,RSA,lineout,92,,thrower Marx; 5 m out
+4262,2,RSA,maul,93,,
+4275,2,RSA,maul,95,,
+4280,2,RSA,ruck,95,,
+4285,2,RSA,ruck,96,,
+4290,2,RSA,ruck,97,,
+4295,2,RSA,ruck,98,,
+4305,2,RSA,try,100,,Reinach (SA 22) sniping from the ruck
+4355,2,FRA,restart,50,,France restart after SA try (not in shot)
+4360,2,RSA,kickrecv,30,,
+4365,2,RSA,ruck,35,,
+4368,2,RSA,ruck,38,,
+4370,2,RSA,scrum,40,,uncertain: scrum after knock-on (Lamothe/replacements on)
+4385,2,RSA,ruck,45,,
+4390,2,RSA,ruck,50,,
+4395,2,RSA,ruck,55,,
+4400,2,RSA,ruck,58,,
+4405,2,RSA,linebreak,58,,SA 15 Willemse
+4410,2,RSA,ruck,72,,
+4430,2,RSA,kick,72,85,SA 15 chip ahead; ball goes into touch
+4447,2,FRA,lineout,15,,thrower Lamothe
+4452,2,FRA,maul,16,,
+4467,2,FRA,penalty,18,,uncertain: ref arm (referee decision graphic: South Africa in at the side) -> penalty France
+4495,2,FRA,lineout,30,,uncertain: France lineout after kick to touch
+4500,2,FRA,maul,31,,
+4505,2,FRA,ruck,33,,
+4512,2,FRA,ruck,36,,
+4515,2,FRA,ruck,38,,
+4520,2,FRA,ruck,40,,
+4525,2,FRA,ruck,42,,
+4530,2,FRA,ruck,44,,
+4540,2,FRA,ruck,46,,
+4545,2,FRA,ruck,47,,
+4550,2,FRA,ruck,48,,
+4558,2,FRA,ruck,50,,
+4570,2,FRA,ruck,52,,
+4580,2,FRA,ruck,54,,
+4592,2,FRA,kick,54,80,France 10 kick
+4605,2,RSA,kickrecv,20,,
+4612,2,RSA,ruck,24,,
+4620,2,RSA,ruck,28,,
+4625,2,RSA,ruck,32,,
+4630,2,RSA,ruck,34,,
+4645,2,RSA,ruck,38,,
+4650,2,RSA,ruck,40,,
+4665,2,RSA,ruck,42,,
+4672,2,RSA,ruck,44,,
+4700,2,RSA,lineout,46,,thrower SA (uncertain how ball went out)
+4705,2,RSA,maul,47,,
+4712,2,RSA,ruck,50,,
+4718,2,RSA,ruck,52,,
+4725,2,RSA,ruck,54,,
+4732,2,RSA,ruck,56,,
+4740,2,RSA,ruck,58,,
+4745,2,RSA,penalty,60,,advantage SA (broadcast graphic)
+4755,2,RSA,ruck,58,,uncertain: SA play on under advantage
+4760,2,RSA,ruck,60,,
+4770,2,RSA,ruck,62,,
+4795,2,RSA,scrum,62,,SA feed after France knock-on (scrum at 58:20 clock)
+4815,2,RSA,ruck,64,,
+4820,2,RSA,penalty,64,,advantage; broadcast: referee decision France collapsing scrum
+4840,2,RSA,kick,64,88,penalty kick to touch
+4865,2,RSA,lineout,88,,thrower Marx
+4870,2,RSA,maul,89,,
+4880,2,RSA,ruck,90,,
+4887,2,RSA,ruck,92,,
+4890,2,RSA,penalty,92,,advantage SA
+4895,2,RSA,ruck,93,,
+4905,2,RSA,ruck,94,,
+4912,2,RSA,ruck,95,,
+4920,2,RSA,ruck,92,,
+4925,2,RSA,ruck,93,,
+4932,2,RSA,ruck,88,,
+4960,2,RSA,penalty,85,,ref signals penalty; talks to France 18 and Dupont (warning)
+4975,2,RSA,ruck,82,,SA play quickly from the mark
+4985,2,RSA,ruck,80,,
+4990,2,RSA,scrum,80,,SA feed after France knock-on
+5032,2,RSA,ruck,82,,
+5033,2,RSA,penalty,82,,advantage SA; ref then talks to SA 7 (penalty reversed? unclear)
+5050,2,RSA,scrum,82,,scrum reset (SA feed)
+5100,2,RSA,scrum,82,,SA feed again; broadcast stat: scrum penalties won FRA 0 / RSA 5
+5110,2,RSA,penalty,82,,scrum penalty to SA
+5120,2,RSA,scrum,82,,SA take another scrum from the penalty
+5165,2,RSA,scrum,84,,SA scrum again (reset)
+5205,2,RSA,scrum,84,,
+5220,2,RSA,penalty,84,,broadcast: referee decision France wheeling the scrum
+5245,2,RSA,scrum,86,,SA choose scrum again
+5300,2,RSA,ruck,90,,scrum wins, SA attack near posts
+5310,2,RSA,ruck,96,,
+5320,2,FRA,turnover,4,,France hold SA up / win ball on own line (Dupont); 22 drop-out follows
+5340,2,FRA,restart,22,60,goal-line drop-out (uncertain)
+5345,2,RSA,kickrecv,40,,
+5350,2,RSA,ruck,45,,
+5365,2,RSA,ruck,50,,
+5370,2,RSA,ruck,53,,
+5375,2,RSA,ruck,56,,
+5380,2,RSA,ruck,58,,
+5398,2,FRA,turnover,50,,France win penalty at ruck (SA not releasing); mark near halfway (frame 90:41: solid line at ball, dashed 10 m line ahead)
+5400,2,FRA,penalty,50,,broadcast: referee decision South Africa not releasing
+5460,2,FRA,penmiss,50,,Lucu penalty from about halfway (~50 m) missed; corrected from 58 after checking frame 90:41
+5490,2,RSA,restart,22,55,22 drop-out after missed penalty
+5495,2,FRA,kickrecv,45,,
+5500,2,FRA,ruck,48,,
+5505,2,FRA,ruck,50,,
+5510,2,RSA,turnover,50,,France knock-on -> SA scrum
+5535,2,RSA,scrum,50,,SA feed in midfield
+5550,2,RSA,penalty,50,,scrum penalty to SA; Montagne yellow card (official 68:01)
+5565,2,RSA,kick,50,78,penalty kick to touch
+5600,2,RSA,lineout,78,,thrower SA
+5605,2,RSA,maul,79,,
+5612,2,RSA,ruck,82,,
+5617,2,RSA,ruck,84,,
+5622,2,RSA,ruck,86,,
+5630,2,RSA,ruck,84,,
+5640,2,RSA,ruck,82,,
+5645,2,RSA,penalty,82,,ref signals penalty SA (France offside)
+5665,2,RSA,ruck,85,,SA tap and go
+5670,2,RSA,turnover,90,,France knock-on in the 22 -> SA scrum
+5705,2,RSA,scrum,90,,SA scrum near France 22 (temporary replacements on)
+5775,2,RSA,ruck,92,,scrum ball, SA attack
+5780,2,RSA,penalty,92,,advantage SA (ref arm, 96:20)
+5790,2,RSA,ruck,88,,SA go wide under advantage
+5800,2,RSA,ruck,90,,
+5805,2,RSA,maul,92,,
+5810,2,RSA,ruck,94,,
+5815,2,RSA,kick,94,97,uncertain: ball goes into touch near France line
+5820,2,RSA,lineout,95,,thrower Marx; 5 m lineout
+5825,2,RSA,maul,96,,maul drives over
+5838,2,RSA,try,100,,Marx from the maul
+5915,2,FRA,restart,50,82,France restart after Marx try (98:35)
+5925,2,RSA,kickrecv,18,,
+5930,2,RSA,ruck,22,,
+5935,2,RSA,ruck,25,,
+5940,2,RSA,kick,25,62,box kick (sheets 98:00-98:20 and 99:00-99:40 not reviewed)
+5995,2,RSA,lineout,62,,thrower Marx (99:57)
+6005,2,RSA,maul,63,,
+6008,2,RSA,ruck,66,,
+6012,2,RSA,ruck,68,,
+6015,2,RSA,ruck,70,,(100:20-100:57 not reviewed)
+6090,2,RSA,kick,70,85,high ball contested (101:30)
+6140,2,RSA,scrum,70,,SA scrum (102:20; 101:40-102:17 not reviewed)
+6155,2,RSA,ruck,72,,
+6160,2,RSA,ruck,74,,
+6162,2,RSA,penalty,74,,broadcast: referee decision France offside
+6175,2,RSA,kick,74,88,penalty kick to touch (assumed; 103:00-103:37 not reviewed)
+6220,2,RSA,lineout,88,,thrower SA (103:40)
+6225,2,RSA,maul,89,,
+6240,2,RSA,maul,91,,
+6245,2,RSA,ruck,92,,
+6250,2,RSA,ruck,90,,
+6255,2,RSA,ruck,88,,(104:20-104:57 not reviewed)
+6300,2,RSA,ruck,86,,phase 9 (broadcast counter)
+6305,2,RSA,ruck,84,,phase 10
+6310,2,RSA,ruck,82,,phase 11
+6315,2,RSA,ruck,78,,phase 12; SA go wide
+6325,2,FRA,penalty,30,,penalty to France (ref arm; SA bench protests) ~78:05
+6335,2,FRA,kick,30,55,penalty kick to touch (uncertain; 105:40-106:17 and 107:00-107:37 not reviewed)
+6400,2,FRA,lineout,55,,uncertain
+6430,2,RSA,turnover,45,,SA win the ball back (uncertain how)
+6460,2,RSA,ruck,48,,(107:40)
+6467,2,RSA,ruck,50,,
+6475,2,RSA,ruck,51,,
+6485,2,RSA,ruck,52,,
+6492,2,RSA,ruck,53,,phase 6 (broadcast counter)
+6500,2,RSA,ruck,54,,
+6540,2,RSA,ruck,55,,phase 12
+6545,2,RSA,ruck,56,,phase 13
+6555,2,RSA,ruck,57,,clock passes 80:00
+6558,2,FRA,turnover,43,,France win the ball at the ruck; ball kicked dead, full time 21-19

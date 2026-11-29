@@ -1,0 +1,49 @@
+team,number,position,player,player_id,height_cm,weight_kg,dob
+France,1.0,Prop,Jean-Baptiste Gros,62406,195.0,105.0,1999-05-29
+France,3.0,Prop,Sipili Falatea,71728,183.0,115.0,1997-06-06
+France,4.0,Lock,Florian Verhaeghe,56944,204.0,107.0,1997-04-27
+France,5.0,Lock,Mickael Guillard,69030,,,2000-12-10
+France,6.0,Flanker,Francois Cros,48774,191.0,108.0,1994-03-25
+France,7.0,Flanker,Cameron Woki,59917,197.0,109.0,1998-11-07
+France,8.0,Number 8,Gregory Alldritt,65538,191.0,111.0,1997-03-23
+France,9.0,Scrum Half,Maxime Lucu,68960,177.0,85.0,1993-01-12
+France,10.0,Fly Half,Antoine Dupont,55619,175.0,85.0,1996-11-15
+France,11.0,Wing,Louis Bielle-Biarrey,74043,185.0,85.0,2003-06-19
+France,12.0,Centre,Yoram Moefana,65778,182.0,97.0,2000-07-18
+France,13.0,Centre,Kalvin Gourgues,124605cc-b380-4d26-97be-5ac9e21dc9a4,,,2005-03-27
+France,14.0,Wing,Aaron Grandidier Nkanang,71076,,,2000-05-18
+France,15.0,Full Back,Theo Attissogbe,75918,,,2004-11-19
+France,16.0,Replacement,Maxime Lamothe,62409,,,1998-10-03
+France,16.0,Hooker,Peato Mauvaka,56995,184.0,116.0,1997-01-10
+France,17.0,Replacement,Rodrigue Neti,69899,,,1995-04-26
+France,18.0,Replacement,Regis Montagne,66968,,,2000-09-30
+France,19.0,Replacement,Charles Ollivon,54574,199.0,114.0,1993-05-11
+France,20.0,Replacement,Tom Staniforth,48598,,,1994-08-13
+France,21.0,Replacement,Esteban Capilla,73029,,,2003-01-05
+France,22.0,Replacement,Axel Desperes-Rigou,75924,,,2004-01-16
+France,23.0,Replacement,Emilien Gailleton,71432,,,2003-07-13
+France,,Head Coach,Fabien Galthié,2325,,,1969-03-20
+South Africa,1.0,Replacement,Ox Nche,55744,173.0,105.0,1995-07-23
+South Africa,2.0,Replacement,Malcolm Marx,50452,185.0,107.0,1994-07-13
+South Africa,3.0,Replacement,Wilco Louw,50450,185.0,130.0,1994-07-20
+South Africa,4.0,Lock,Lodewyk De Jager,50682,205.0,122.0,1992-12-17
+South Africa,5.0,Lock,Ruan Nortje,63244,,,1998-07-25
+South Africa,6.0,Flanker,Siya Kolisi,39774,186.0,99.0,1991-06-16
+South Africa,7.0,Flanker,Pieter-Steph Du Toit,45550,200.0,115.0,1992-08-20
+South Africa,8.0,Number 8,Jasper Wiese,71061,189.0,110.0,1995-10-21
+South Africa,9.0,Scrum Half,Morne van den Berg,71665,,,1997-10-24
+South Africa,10.0,Fly Half,Sacha Feinberg-Mngomezulu,71485,,,2002-02-22
+South Africa,11.0,Wing,Ethan Hooker,c6a3108c-0ca8-42f7-81b5-5bc102f6a7d2,,,2003-01-20
+South Africa,12.0,Centre,Damian de Allende,50681,189.0,101.0,1991-11-25
+South Africa,13.0,Centre,Jesse Kriel,49029,186.0,96.0,1994-02-15
+South Africa,14.0,Wing,Kurt-Lee Arendse,66060,177.0,80.0,1996-06-17
+South Africa,15.0,Full Back,Damian Willemse,60620,183.0,86.0,1998-05-07
+South Africa,16.0,Hooker,Jan-Hendrik Wessels,71498,,,2001-05-08
+South Africa,17.0,Prop,Gerhard Steenekamp,60618,,,1997-04-09
+South Africa,18.0,Prop,Thomas Du Toit,50443,190.0,136.0,1995-05-05
+South Africa,19.0,Replacement,Franco Mostert,58426,198.0,112.0,1990-11-27
+South Africa,20.0,Replacement,Cameron Hanekom,74031,,,2002-05-10
+South Africa,21.0,Replacement,Paul de Villiers,74033,,,2003-01-13
+South Africa,22.0,Replacement,Cobus Reinach,53956,175.0,84.0,1990-02-07
+South Africa,23.0,Replacement,Manie Libbok,57850,182.0,80.0,1997-07-15
+South Africa,,Head Coach,Rassie Erasmus,2531,,,1972-11-05

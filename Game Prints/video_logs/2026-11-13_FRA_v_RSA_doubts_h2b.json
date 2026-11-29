@@ -1,0 +1,58 @@
+[
+ {
+  "id": 21,
+  "vt": 4598,
+  "clock": "55:30",
+  "q": "France kick at ~55:22. Who had the ball 55:32-56:39 (South Africa running it back, phases toward halfway)?",
+  "options": [
+   "France kicked; South Africa ran it back",
+   "France kept it (no kick)",
+   "France knock-on; South Africa scrum"
+  ],
+  "dense": true
+ },
+ {
+  "id": 22,
+  "vt": 4995,
+  "clock": "60:27",
+  "q": "Penalty to South Africa near France's line at 60:27 (ref talks to France 1 and Dupont). Then a South Africa scrum near the line. What did South Africa do with the penalty?",
+  "options": [
+   "Chose a scrum",
+   "Tapped and went; France knock-on led to a scrum",
+   "Kicked to touch; lineout"
+  ]
+ },
+ {
+  "id": 23,
+  "vt": 5058,
+  "clock": "61:00",
+  "q": "Advantage South Africa at 61:00 then the ref talks to SA 7 and France. Was there a second South Africa penalty here, or the same one?",
+  "options": [
+   "Second penalty to South Africa; they took another scrum",
+   "Same penalty; just a warning",
+   "Penalty reversed to France"
+  ]
+ },
+ {
+  "id": 24,
+  "vt": 5167,
+  "clock": "62:35",
+  "q": "Scrum goes down at 62:35 after resets. Penalty to South Africa, or just another reset?",
+  "options": [
+   "Reset only",
+   "Penalty to South Africa (took the scrum again)"
+  ]
+ },
+ {
+  "id": 25,
+  "vt": 5332,
+  "clock": "64:35",
+  "q": "South Africa attack France's line after the 63:11 scrum penalty. How did it end?",
+  "options": [
+   "Held up over the line: goal-line drop-out to France",
+   "France turnover; France kicked out",
+   "South Africa knock-on: France scrum"
+  ],
+  "dense": true
+ }
+]

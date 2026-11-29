@@ -1,0 +1,68 @@
+[
+ {
+  "id": 15,
+  "vt": 3655,
+  "clock": "44:08",
+  "q": "After Wiese's red card (penalty to France near South Africa's line at 43:56), how did France restart?",
+  "options": [
+   "France kicked to touch: France lineout near South Africa's 22",
+   "France tapped and ran",
+   "France took a scrum"
+  ],
+  "dense": true
+ },
+ {
+  "id": 16,
+  "vt": 3745,
+  "clock": "45:22",
+  "q": "France won a penalty at 45:18 (South Africa off feet). How did South Africa end up with a scrum at 46:02?",
+  "options": [
+   "France kicked to touch, France lineout, France knock-on: South Africa scrum",
+   "France kicked at touch but the kick stayed in play; knock-on later",
+   "France tapped; knock-on: South Africa scrum"
+  ]
+ },
+ {
+  "id": 17,
+  "vt": 3897,
+  "clock": "47:44",
+  "q": "South Africa reach France's 22 at 47:39, then play goes back out to midfield. Same South Africa possession?",
+  "options": [
+   "Yes, South Africa kept it and went back out wide",
+   "No, France won it and kicked; South Africa ran it back"
+  ]
+ },
+ {
+  "id": 18,
+  "vt": 322,
+  "clock": "05:15",
+  "q": "France quick throw-in at 05:15, then a France lineout (Mauvaka) at 05:25 after a stoppage. Are these two lineouts, or one (quick throw not allowed / retaken)? The official count says I have too many France lineouts.",
+  "options": [
+   "One lineout: the quick throw was not allowed, retaken as a normal lineout",
+   "Two separate lineouts",
+   "The 05:25 one was a South Africa throw"
+  ]
+ },
+ {
+  "id": 19,
+  "vt": 712,
+  "clock": "11:09",
+  "q": "Same pattern: Bielle-Biarrey quick throw at 11:09, then a France lineout (Mauvaka) at 11:28 after a stoppage. One lineout or two?",
+  "options": [
+   "One lineout: quick throw not allowed, retaken",
+   "Two separate lineouts",
+   "The 11:28 one was a South Africa throw"
+  ]
+ },
+ {
+  "id": 20,
+  "vt": 1572,
+  "clock": "21:05",
+  "q": "I logged a penalty to France at 21:05 (Grandidier-Nkanang holding the ball). South Africa's logged penalties are already at their full-match total, so one of mine is probably wrong. Was this a penalty?",
+  "options": [
+   "Penalty to France",
+   "Free kick to France",
+   "No penalty: France just won the ball back"
+  ]
+ }
+]
