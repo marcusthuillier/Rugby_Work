@@ -1,7 +1,7 @@
 """Rugby game print: every possession of a match, and how it ended.
 
 Usage:
-    python build_print.py <match_id> [--title "..."] [--tagline "..."]
+    python build_print.py <match_id> [--title "..."] [--tagline "..." (default: final score and venue)]
                           [--colors "#E9E9E6,#FFB81C"] [--out NAME]
 
 One row per possession, top to bottom in match order. The home team always attacks to the right,
@@ -36,16 +36,16 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache"
 OUT = HERE / "output"
 
-BG = "#121820"
-INK = "#F2F2F0"
-MUTED = "#8A93A0"
-GRID = "#FFFFFF"
+BG = "#F2EDE3"      # off-white paper
+INK = "#1E2228"
+MUTED = "#6B6F76"
+GRID = "#1E2228"
 FONT = "Bahnschrift"
-TEAM_COLORS = {   # kit colours that read on the dark background
-    "England": "#E9E9E6", "South Africa": "#FFB81C", "New Zealand": "#E9E9E6",
-    "Australia": "#FFC72C", "France": "#4C9BFF", "Ireland": "#3DBE6E",
-    "Wales": "#FF5A5F", "Scotland": "#4C9BFF", "Argentina": "#7CC4F2",
-    "Italy": "#4C9BFF", "Japan": "#FF5A5F", "Fiji": "#E9E9E6",
+TEAM_COLORS = {   # kit colours that hold 3:1 contrast on the paper background (check pairs with the validator)
+    "England": "#C8102E", "South Africa": "#007A4D", "New Zealand": "#1E2228",
+    "Australia": "#B8860B", "France": "#2456B8", "Ireland": "#00704A",
+    "Wales": "#C8102E", "Scotland": "#1F3A93", "Argentina": "#3A7CA5",
+    "Italy": "#2456B8", "Japan": "#C8102E", "Fiji": "#1E2228",
 }
 SCORES = {"Try": 5, "Penalty Try": 7, "Penalty": 3, "Drop goal": 3}
 KICKS_AT_GOAL = ("Penalty", "Missed Penalty", "Drop goal")
@@ -290,7 +290,7 @@ def build(match_id, title=None, tagline=None, colors=None, out=None):
                          "log it from video first (video_to_timeline.py).")
     teams = [t["name"] for t in m["teams"]]
     abbr = [t.get("abbreviation") or t["name"][:3].upper() for t in m["teams"]]
-    cols = colors or [TEAM_COLORS.get(n, c) for n, c in zip(teams, ("#FF5A5F", "#4C9BFF"))]
+    cols = colors or [TEAM_COLORS.get(n, c) for n, c in zip(teams, ("#C8102E", "#2456B8"))]
     names = {}
     for t in summ.get("teams", []):
         for e in (t.get("teamList") or {}).get("list") or []:
@@ -333,7 +333,7 @@ def build(match_id, title=None, tagline=None, colors=None, out=None):
     for dd in (0, 22, 40, 50, 60, 78, 100):
         xx = X0 + (X1 - X0) * dd / 100
         ax.plot([xx, xx], [bot, top], color=GRID, lw=1.4 if dd in (0, 100, 50) else 0.8,
-                alpha=0.55 if dd in (0, 100) else 0.28, ls=(0, (2, 3)) if dd in (40, 60) else "-", zorder=1)
+                alpha=0.5 if dd in (0, 100) else 0.2, ls=(0, (2, 3)) if dd in (40, 60) else "-", zorder=1)
         lab = {0: "", 100: "", 22: "22", 78: "22", 40: "10", 60: "10", 50: "50"}[dd]
         for yy, va in ((top + 0.12, "bottom"), (bot - 0.12, "top")):
             ax.text(xx, yy, lab, fontsize=10, ha="center", va=va, color=MUTED, family=FONT)
@@ -405,9 +405,10 @@ def build(match_id, title=None, tagline=None, colors=None, out=None):
     ax.text(W / 2, ly - 0.42, "POSITIONS ESTIMATED FROM BROADCAST VIDEO" if video
             else "PITCH POSITIONS: WORLD RUGBY EVENT FEED", fontsize=8, ha="center", va="top", color=MUTED,
             family=FONT)
-    if tagline:
-        ax.text(W / 2, 1.55, tagline.upper(), fontsize=30, weight="bold", ha="center", va="center",
-                family=FONT, color=cols[0])
+    if not tagline:
+        tagline = f"{teams[0]} {final[0]} · {teams[1]} {final[1]} · {venue.get('name', '')}"
+    ax.text(W / 2, 1.55, tagline.upper(), fontsize=24, weight="bold", ha="center", va="center",
+            family=FONT, color=INK)
     ax.text(W - 1.6, 0.6, "DATA: WORLD RUGBY" + (" · VIDEO LOG" if video else ""), fontsize=7.5, ha="right",
             color=MUTED, family=FONT)
     ax.text(1.6, 0.6, f"{abbr[0]} ATTACKS RIGHT  ·  {abbr[1]} ATTACKS LEFT", fontsize=8.5, ha="left",
@@ -444,21 +445,21 @@ def write_html(path, svg, tips, teams, abbr, final, comp, video):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <style>
-  :root {{ color-scheme: dark; }}
+  :root {{ color-scheme: light; }}
   body {{ margin: 0; background: {BG}; color: {INK}; font-family: Bahnschrift, "DIN Alternate", "Segoe UI", sans-serif; }}
   main {{ max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }}
   .print svg {{ width: 100%; height: auto; display: block; }}
   .print [id^="pos"] {{ cursor: pointer; }}
   .print.hovering [id^="pos"] {{ opacity: .35; transition: opacity .12s; }}
   .print.hovering [id^="pos"].on {{ opacity: 1; }}
-  #tip {{ position: fixed; pointer-events: none; background: #1E2630; border: 1px solid #2E3844;
+  #tip {{ position: fixed; pointer-events: none; background: #FFFFFF; border: 1px solid #D8D2C6;
          border-radius: 6px; padding: 10px 12px; font-size: 13px; line-height: 1.45; max-width: 280px;
-         box-shadow: 0 6px 20px rgba(0,0,0,.4); display: none; z-index: 10; }}
+         box-shadow: 0 6px 20px rgba(0,0,0,.12); display: none; z-index: 10; }}
   #tip .k {{ color: {MUTED}; }}
   details {{ margin-top: 28px; }}
   summary {{ cursor: pointer; color: {MUTED}; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }}
   table {{ width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }}
-  th, td {{ text-align: left; padding: 6px 8px; border-bottom: 1px solid #232C37; }}
+  th, td {{ text-align: left; padding: 6px 8px; border-bottom: 1px solid #DDD6C9; }}
   th {{ color: {MUTED}; font-weight: 600; }}
   p.note {{ color: {MUTED}; font-size: 13px; line-height: 1.5; }}
 </style></head>

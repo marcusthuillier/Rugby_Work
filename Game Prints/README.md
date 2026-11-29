@@ -1,6 +1,6 @@
 # Game Prints
 
-Poster-style prints of a rugby match: every possession, top to bottom in match order, each drawn as a bar of
+Poster-style prints (18x24 in, off-white paper) of a rugby match: every possession, top to bottom in match order, each drawn as a bar of
 ground gained with one symbol for how it ended (try + conversion, goal, missed goal, kicked away, penalty
 conceded, knock-on/error, turned over). Output is a print PDF, a PNG preview and an interactive HTML page
 (hover a row for details; table view).
