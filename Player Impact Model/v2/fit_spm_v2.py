@@ -117,6 +117,9 @@ def main():
     play["over"] = play.impact - play.pos_match.map(base) * play.minutes / 80     # points above position average
     kbase = play.groupby("pos_match").kick_value.sum() / play.groupby("pos_match").minutes.sum() * 80
     play["kick_over"] = play.kick_value - play.pos_match.map(kbase) * play.minutes / 80
+    # per-match table, read by opponent_adjust_v2.py
+    play[["match_id", "date", "competition", "team", "opponent", "is_home", "player_id", "player", "pos_match",
+          "minutes", "impact", "over", "kick_over"]].to_csv(OUT / "player_match_v2.csv", index=False)
     mins_pos = play.groupby(["player_id", "pos_match"]).minutes.sum().reset_index()
     main_pos = mins_pos.sort_values("minutes").groupby("player_id").pos_match.last()
     agg = play.groupby("player_id").agg(player=("player", "last"), team=("team", "last"),

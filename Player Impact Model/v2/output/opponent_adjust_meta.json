@@ -1,0 +1,48 @@
+{
+  "n_player_matches": 102444,
+  "n_players_rated": 3441,
+  "n_movers": 1854,
+  "b_opp_per100elo": -0.1320512972756756,
+  "b_opp_ci": [
+    -0.14281588308168008,
+    -0.12274412648114442
+  ],
+  "b_own_per100elo": 0.0018026656569321252,
+  "b_home": 0.29720586298857316,
+  "split_half_raw": 0.5622701770491503,
+  "split_half_opp_adj": 0.5692563902444283,
+  "spearman_raw_vs_adj": 0.9611725551250162,
+  "validation": {
+    "n_players": 757,
+    "mae_raw": 0.7121131286300005,
+    "mae_adj": 0.6640021132484987,
+    "bias_raw": 0.1905881226805448,
+    "bias_adj": 0.035898480273477175,
+    "r_raw": 0.4772325631750969,
+    "r_adj": 0.5180669164684416
+  },
+  "n_boot": 200,
+  "match_noise_s2": 3.399184595695152,
+  "tau2_by_position": {
+    "Back row": 0.6007486418985589,
+    "Centre": 0.5673595370270352,
+    "Fly half": 0.5592783206788721,
+    "Full back": 0.8518409956245552,
+    "Hooker": 0.8167954702738667,
+    "Lock": 0.06492381848384188,
+    "Prop": 0.08375708005450261,
+    "Scrum half": 0.9036480905835531,
+    "Wing": 1.16663429531101
+  },
+  "shrinkage_validation": {
+    "n_players": 3441,
+    "rmse_unshrunk": 0.8397919092020558,
+    "rmse_shrunk": 0.7843468579477441,
+    "top_n": 180,
+    "top_mean_odd": 2.1076108764554857,
+    "top_mean_odd_shrunk": 1.1108238979897456,
+    "top_mean_even": 1.1373878422664474
+  },
+  "spearman_raw_vs_final": 0.9353540472786444,
+  "note": "Competition effects identified only through players in 2+ competitions; Tests = 0."
+}

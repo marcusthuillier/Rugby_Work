@@ -1,0 +1,12 @@
+competition,effect_per80,ci_low,ci_high,player_matches,linking_players
+Japan League One,0.5,0.325,0.7,7093.0,115.0
+Pro D2,0.388,0.277,0.527,19916.0,256.0
+Currie Cup,0.319,0.096,0.572,2094.0,69.0
+Bunnings Warehouse NPC,0.314,0.188,0.465,6038.0,238.0
+English Premiership,0.136,0.018,0.242,7183.0,322.0
+EPCR Challenge Cup,0.12,0.025,0.217,3884.0,476.0
+Super Rugby,0.009,-0.113,0.117,7592.0,349.0
+Tests,0.0,0.0,0.0,14300.0,757.0
+Top 14,-0.014,-0.1,0.079,15694.0,555.0
+EPCR Champions Cup,-0.04,-0.143,0.048,6255.0,732.0
+URC,-0.144,-0.236,-0.069,12395.0,537.0
