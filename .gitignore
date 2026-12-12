@@ -74,3 +74,9 @@ Game Prints/review/
 Game Prints/video_logs/*_commentary*.csv
 # World Rugby API per-match raw cache (bulk_fetch_wr_stats.py) -- large, reproducible from the coverage index
 rugby_data/raw/world_rugby_api/matches/
+
+# Large data files (over GitHub limits); regenerate with the rugby_data pipeline, kept locally only
+rugby_data/processed/players_stats_normalized.csv
+rugby_data/processed/rugbypass_player_match_stats.csv
+rugby_data/raw/rugbypass/urc_player_stats.json
+rugby_data/raw/rugbypass/top14_player_stats.json
