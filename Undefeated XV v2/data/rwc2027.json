@@ -4,109 +4,109 @@
     "A": [
       {
         "nation": "New Zealand",
-        "elo": 2432
+        "elo": 2452
       },
       {
         "nation": "Australia",
-        "elo": 2048
+        "elo": 2083
       },
       {
         "nation": "Chile",
-        "elo": 1606
+        "elo": 1642
       },
       {
         "nation": "Hong Kong China",
-        "elo": 1583
+        "elo": 1481
       }
     ],
     "B": [
       {
         "nation": "South Africa",
-        "elo": 2543
+        "elo": 2476
       },
       {
         "nation": "Italy",
-        "elo": 1891
+        "elo": 1856
       },
       {
         "nation": "Georgia",
-        "elo": 1939
+        "elo": 2002
       },
       {
         "nation": "Romania",
-        "elo": 1482
+        "elo": 1441
       }
     ],
     "C": [
       {
         "nation": "Argentina",
-        "elo": 2116
+        "elo": 2111
       },
       {
         "nation": "Fiji",
-        "elo": 2046
+        "elo": 1972
       },
       {
         "nation": "Spain",
-        "elo": 1700
+        "elo": 1667
       },
       {
         "nation": "Canada",
-        "elo": 1428
+        "elo": 1491
       }
     ],
     "D": [
       {
         "nation": "Ireland",
-        "elo": 2384
+        "elo": 2396
       },
       {
         "nation": "Scotland",
-        "elo": 2175
+        "elo": 2157
       },
       {
         "nation": "Uruguay",
-        "elo": 1698
+        "elo": 1688
       },
       {
         "nation": "Portugal",
-        "elo": 1764
+        "elo": 1767
       }
     ],
     "E": [
       {
         "nation": "France",
-        "elo": 2332
+        "elo": 2400
       },
       {
         "nation": "Japan",
-        "elo": 1864
+        "elo": 1822
       },
       {
         "nation": "USA",
-        "elo": 1707
+        "elo": 1690
       },
       {
         "nation": "Samoa",
-        "elo": 1720
+        "elo": 1809
       }
     ],
     "F": [
       {
         "nation": "England",
-        "elo": 2182
+        "elo": 2266
       },
       {
         "nation": "Wales",
-        "elo": 1899
+        "elo": 1941
       },
       {
         "nation": "Tonga",
-        "elo": 1638
+        "elo": 1628
       },
       {
         "nation": "Zimbabwe",
-        "elo": 1691
+        "elo": 1574
       }
     ]
   }
